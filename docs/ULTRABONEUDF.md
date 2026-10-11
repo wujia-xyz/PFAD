@@ -1,15 +1,29 @@
-# Optional UltraBoneUDF compatibility experiment
+# UltraBoneUDF comparisons
 
-This experiment uses the official UltraBoneUDF implementation at commit `b345daee9b6f01b625c979748745cf026bc5a9e9`:
+The adapter uses the official UltraBoneUDF implementation at commit `b345daee9b6f01b625c979748745cf026bc5a9e9`:
 
 ```bash
 git clone https://github.com/luohwu/UltraBoneUDF.git third_party/UltraBoneUDF
 git -C third_party/UltraBoneUDF checkout b345daee9b6f01b625c979748745cf026bc5a9e9
 ```
 
-Follow that repository's installation instructions, including its CUDA extensions and DualMesh-UDF dependencies. The official network, loss, configuration, and 30,000 fitting iterations are retained. The PFAD adapter prepares frozen point inputs and evaluates the resulting meshes; it does not modify the official model.
+Follow that repository's installation instructions, including its CUDA extensions and DualMesh-UDF dependencies. The official network, loss, configuration, and 30,000 fitting iterations are retained. The PFAD adapter prepares the point inputs, invokes the official fitting pipeline and evaluates its meshes.
 
-For one specimen, export the frozen fibula predictions:
+## Current geometric-utility comparisons
+
+The manuscript compares UltraBoneUDF with acquisition-topology reconstruction using identical utility-selected observations. The cohort coordinators also cover raw and multihead Set Transformer inputs:
+
+```bash
+python scripts/run_pfad_utility_sota.py all
+python scripts/run_pfad_utility_sota.py run-source
+python scripts/run_pfad_utility_sota.py evaluate-source
+```
+
+Results are packaged in `paper_results/hip/official/` and `paper_results/lower_limb/official/`. See [the reproduction guide](REPRODUCIBILITY.md#official-reconstruction-comparisons) for environment configuration and support-gate settings.
+
+## Earlier single-record support experiment
+
+This configuration evaluates a post-hoc support gate on the first fibula record of each lower-limb specimen. For one specimen, export the frozen fibula predictions:
 
 ```bash
 python scripts/run_ultraboneudf_downstream.py export \
@@ -33,6 +47,6 @@ python scripts/run_ultraboneudf_downstream.py evaluate \
   --output outputs/udf/specimen01_fibula/official_i30000_d9/evaluation_first_record_support_gate_2mm.json
 ```
 
-Repeat the first-record selection for all 14 specimens before aggregation. The evaluated comparison is the original raw mesh versus its post-hoc PFAD support gate. Fitting a second implicit field to the selected point set is a separate experiment and is not the reported compatibility result.
+Repeat the first-record selection for all 14 specimens before aggregation. This comparison measures the effect of a post-hoc PFAD support gate on the same fitted raw mesh.
 
-The archive of paper results contains the completed per-specimen evaluations. A full rerun of the optional official model needs its own CUDA toolchain and can take substantially longer than the PFAD inference example.
+The saved per-specimen measurements are included with the earlier study results in `paper_results/`.

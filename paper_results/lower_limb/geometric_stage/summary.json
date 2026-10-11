@@ -1,0 +1,638 @@
+{
+  "n_independent": 14,
+  "independent_unit": "specimen",
+  "statistics": "equal anatomy means within specimen; specimen SD and paired effects",
+  "methods": {
+    "pointset": {
+      "pfad_selection": {
+        "chamfer_l1_mm": {
+          "mean": 1.3896184468563182,
+          "sd": 0.5763264384964782
+        },
+        "hd95_mm": {
+          "mean": 9.392950360982626,
+          "sd": 5.233503356882429
+        },
+        "fscore_1mm": {
+          "mean": 0.7327818234698025,
+          "sd": 0.11090155207415343
+        },
+        "coverage_1mm": {
+          "mean": 0.8108591982566885,
+          "sd": 0.12013220971863821
+        },
+        "normal_consistency": {
+          "mean": 0.8702550410559204,
+          "sd": 0.018867135591152155
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      },
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 2.061527516695227,
+          "sd": 0.635568735867453
+        },
+        "hd95_mm": {
+          "mean": 17.347481212157383,
+          "sd": 6.2319910956847355
+        },
+        "fscore_1mm": {
+          "mean": 0.7060952950485584,
+          "sd": 0.10516786111154636
+        },
+        "coverage_1mm": {
+          "mean": 0.8345794903741633,
+          "sd": 0.11663572312455314
+        },
+        "normal_consistency": {
+          "mean": 0.8289136231462265,
+          "sd": 0.018266603208365963
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "risk_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.090439619484116,
+          "sd": 0.44656991586200406
+        },
+        "hd95_mm": {
+          "mean": 4.615639428145825,
+          "sd": 2.5969017996844346
+        },
+        "fscore_1mm": {
+          "mean": 0.7414837646999859,
+          "sd": 0.10876599332534458
+        },
+        "coverage_1mm": {
+          "mean": 0.8160163352614325,
+          "sd": 0.12331412583103667
+        },
+        "normal_consistency": {
+          "mean": 0.8711237324012029,
+          "sd": 0.02058773798245807
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_set_transformer_binary": {
+        "chamfer_l1_mm": {
+          "mean": 1.0932359502968985,
+          "sd": 0.4787223697241385
+        },
+        "hd95_mm": {
+          "mean": 4.4355902596936065,
+          "sd": 2.662463121488971
+        },
+        "fscore_1mm": {
+          "mean": 0.7446004012437547,
+          "sd": 0.10869877671170511
+        },
+        "coverage_1mm": {
+          "mean": 0.810770164281109,
+          "sd": 0.11924382766775563
+        },
+        "normal_consistency": {
+          "mean": 0.8773893124441157,
+          "sd": 0.022050827125004925
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.0786806932977708,
+          "sd": 0.4549763677208798
+        },
+        "hd95_mm": {
+          "mean": 5.476401159165233,
+          "sd": 4.574912996592532
+        },
+        "fscore_1mm": {
+          "mean": 0.74168912037394,
+          "sd": 0.10930945180481255
+        },
+        "coverage_1mm": {
+          "mean": 0.8108261583050469,
+          "sd": 0.12126208554324777
+        },
+        "normal_consistency": {
+          "mean": 0.8737516007721245,
+          "sd": 0.019420008654404852
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.826481829393105,
+          "sd": 0.5891055285721505
+        },
+        "hd95_mm": {
+          "mean": 13.949831441566314,
+          "sd": 5.801224216774456
+        },
+        "fscore_1mm": {
+          "mean": 0.7193634933396508,
+          "sd": 0.1104225933498531
+        },
+        "coverage_1mm": {
+          "mean": 0.7978468056707326,
+          "sd": 0.12410272169266687
+        },
+        "normal_consistency": {
+          "mean": 0.8590523110651528,
+          "sd": 0.016995416609658663
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 2.0480849845562696,
+          "sd": 0.6112195485610142
+        },
+        "hd95_mm": {
+          "mean": 17.123527223155612,
+          "sd": 6.136045564835506
+        },
+        "fscore_1mm": {
+          "mean": 0.7025146946421492,
+          "sd": 0.1067117246813384
+        },
+        "coverage_1mm": {
+          "mean": 0.8222712381963119,
+          "sd": 0.12135507708586919
+        },
+        "normal_consistency": {
+          "mean": 0.8387058098146142,
+          "sd": 0.016803951749273568
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.9397376710347682,
+          "sd": 0.7586881194364541
+        },
+        "hd95_mm": {
+          "mean": 13.56700780800071,
+          "sd": 6.430636782382815
+        },
+        "fscore_1mm": {
+          "mean": 0.711038746982265,
+          "sd": 0.1096162935629198
+        },
+        "coverage_1mm": {
+          "mean": 0.7797731748452489,
+          "sd": 0.11910210780619793
+        },
+        "normal_consistency": {
+          "mean": 0.8461813719441454,
+          "sd": 0.018214172469249532
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "set_transformer": {
+        "chamfer_l1_mm": {
+          "mean": 1.391899271464008,
+          "sd": 0.5705077881073912
+        },
+        "hd95_mm": {
+          "mean": 9.277564891975098,
+          "sd": 5.163772620157475
+        },
+        "fscore_1mm": {
+          "mean": 0.7326885593828544,
+          "sd": 0.11090507340897035
+        },
+        "coverage_1mm": {
+          "mean": 0.8100018809444046,
+          "sd": 0.120127197027445
+        },
+        "normal_consistency": {
+          "mean": 0.870770454778864,
+          "sd": 0.01941726184609324
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      }
+    },
+    "surface": {
+      "pfad_selection": {
+        "chamfer_l1_mm": {
+          "mean": 1.310198471413644,
+          "sd": 0.571001405482794
+        },
+        "hd95_mm": {
+          "mean": 8.323624898408905,
+          "sd": 4.952368311479161
+        },
+        "fscore_1mm": {
+          "mean": 0.7592328083977603,
+          "sd": 0.10787530402005961
+        },
+        "coverage_1mm": {
+          "mean": 0.8137637667987585,
+          "sd": 0.10706432400972803
+        },
+        "normal_consistency": {
+          "mean": 0.8942335234355481,
+          "sd": 0.02015709934855614
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      },
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 1.92063515824878,
+          "sd": 0.6616692287579715
+        },
+        "hd95_mm": {
+          "mean": 14.991516593001995,
+          "sd": 6.134022206060158
+        },
+        "fscore_1mm": {
+          "mean": 0.7346798409846983,
+          "sd": 0.10278562823131296
+        },
+        "coverage_1mm": {
+          "mean": 0.8361652345314885,
+          "sd": 0.10324951843703134
+        },
+        "normal_consistency": {
+          "mean": 0.8564801454288353,
+          "sd": 0.02051930006968727
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "risk_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.071946280626771,
+          "sd": 0.4641703288274754
+        },
+        "hd95_mm": {
+          "mean": 4.451776700773374,
+          "sd": 2.454915587163135
+        },
+        "fscore_1mm": {
+          "mean": 0.7657676033949087,
+          "sd": 0.1052600522210264
+        },
+        "coverage_1mm": {
+          "mean": 0.8190914056614048,
+          "sd": 0.109822042131187
+        },
+        "normal_consistency": {
+          "mean": 0.8888511195540332,
+          "sd": 0.017562360238487427
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_set_transformer_binary": {
+        "chamfer_l1_mm": {
+          "mean": 1.08574068634578,
+          "sd": 0.5133212038594407
+        },
+        "hd95_mm": {
+          "mean": 4.984709130178847,
+          "sd": 4.420689119089677
+        },
+        "fscore_1mm": {
+          "mean": 0.767320245713365,
+          "sd": 0.10597396763319761
+        },
+        "coverage_1mm": {
+          "mean": 0.8113700489894847,
+          "sd": 0.10615895835130867
+        },
+        "normal_consistency": {
+          "mean": 0.8917921504824321,
+          "sd": 0.018978487464879495
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.0986252214660737,
+          "sd": 0.5149742054581169
+        },
+        "hd95_mm": {
+          "mean": 5.079470528816344,
+          "sd": 4.911847338134718
+        },
+        "fscore_1mm": {
+          "mean": 0.7646078907378463,
+          "sd": 0.10603207117355079
+        },
+        "coverage_1mm": {
+          "mean": 0.8129257944669585,
+          "sd": 0.10814836013656348
+        },
+        "normal_consistency": {
+          "mean": 0.8890521015425383,
+          "sd": 0.018812174693960754
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.72608007808611,
+          "sd": 0.6101696188188206
+        },
+        "hd95_mm": {
+          "mean": 12.181736100446779,
+          "sd": 5.165382360570568
+        },
+        "fscore_1mm": {
+          "mean": 0.7430342035918989,
+          "sd": 0.10681772587158078
+        },
+        "coverage_1mm": {
+          "mean": 0.7950076878983826,
+          "sd": 0.11015581974925968
+        },
+        "normal_consistency": {
+          "mean": 0.8733389086239345,
+          "sd": 0.023084575015573403
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.879621147259082,
+          "sd": 0.6354133189304061
+        },
+        "hd95_mm": {
+          "mean": 14.268663063120375,
+          "sd": 6.156532749391871
+        },
+        "fscore_1mm": {
+          "mean": 0.7297552547171149,
+          "sd": 0.10470956582934693
+        },
+        "coverage_1mm": {
+          "mean": 0.8246001100148108,
+          "sd": 0.1088823949813014
+        },
+        "normal_consistency": {
+          "mean": 0.8553060575736247,
+          "sd": 0.021348619224074127
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.8158578417873343,
+          "sd": 0.7650183668204871
+        },
+        "hd95_mm": {
+          "mean": 12.13780504896854,
+          "sd": 5.66040881250787
+        },
+        "fscore_1mm": {
+          "mean": 0.7385142149435426,
+          "sd": 0.10678461240215975
+        },
+        "coverage_1mm": {
+          "mean": 0.7762762870823351,
+          "sd": 0.10548998148157937
+        },
+        "normal_consistency": {
+          "mean": 0.868277422591303,
+          "sd": 0.025540471728837222
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "set_transformer": {
+        "chamfer_l1_mm": {
+          "mean": 1.3136750344464154,
+          "sd": 0.55008006520681
+        },
+        "hd95_mm": {
+          "mean": 8.523718266388126,
+          "sd": 4.980554582362913
+        },
+        "fscore_1mm": {
+          "mean": 0.7585311671915836,
+          "sd": 0.10712331228269137
+        },
+        "coverage_1mm": {
+          "mean": 0.8122511753149472,
+          "sd": 0.10735911503105157
+        },
+        "normal_consistency": {
+          "mean": 0.8938347936690914,
+          "sd": 0.02062659965926355
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      }
+    }
+  },
+  "paired_surface_effects": {
+    "risk_set_transformer_capped_8_vs_risk_set_transformer_binary": {
+      "mean_chamfer_reduction_mm": -0.01288453512029383,
+      "sd_paired_reduction_mm": 0.07760645821512005,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.05198142955184523,
+        0.025927440770219596
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.5443115234375,
+      "standardized_paired_effect_dz": -0.16602400646320872,
+      "specimens_improved": 6,
+      "n_specimens": 14
+    },
+    "risk_set_transformer_capped_8_vs_risk_capped_8": {
+      "mean_chamfer_reduction_mm": -0.026678940839302445,
+      "sd_paired_reduction_mm": 0.09206608420951146,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.07439322898517507,
+        0.018567574380364084
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.29833984375,
+      "standardized_paired_effect_dz": -0.28978033624836425,
+      "specimens_improved": 7,
+      "n_specimens": 14
+    },
+    "risk_set_transformer_capped_8_vs_raw": {
+      "mean_chamfer_reduction_mm": 0.8220099367827063,
+      "sd_paired_reduction_mm": 0.25275142874197604,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.6928684759953989,
+        0.948508609115529
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 3.2522464497000483,
+      "specimens_improved": 14,
+      "n_specimens": 14
+    },
+    "risk_set_transformer_capped_8_vs_pfad_selection": {
+      "mean_chamfer_reduction_mm": 0.21157324994757043,
+      "sd_paired_reduction_mm": 0.13191699909467833,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.14503217517279435,
+        0.2785986505913268
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+      "standardized_paired_effect_dz": 1.6038361348390127,
+      "specimens_improved": 13,
+      "n_specimens": 14
+    },
+    "risk_set_transformer_capped_8_vs_set_transformer": {
+      "mean_chamfer_reduction_mm": 0.21504981298034212,
+      "sd_paired_reduction_mm": 0.12592547395859932,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.15076380155659017,
+        0.27884648151953595
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+      "standardized_paired_effect_dz": 1.7077546442354017,
+      "specimens_improved": 13,
+      "n_specimens": 14
+    },
+    "risk_set_transformer_capped_8_vs_risk_set_transformer_capped_8_sor_count_matched": {
+      "mean_chamfer_reduction_mm": 0.7172326203212609,
+      "sd_paired_reduction_mm": 0.3426115420201059,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.5424469329123554,
+        0.8889911219513447
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 2.0934280733576998,
+      "specimens_improved": 14,
+      "n_specimens": 14
+    }
+  },
+  "probability_metrics": {
+    "target": "target CT surface distance greater than the fixed 2-mm tolerance",
+    "selection_or_calibration_fitted_on_test": false,
+    "independent_unit": "specimen",
+    "methods": {
+      "risk_set_transformer_binary": {
+        "brier": {
+          "mean": 0.09842016138472841,
+          "sd": 0.041441779061920175
+        },
+        "log_loss": {
+          "mean": 0.40010511855119246,
+          "sd": 0.19632818079464212
+        },
+        "ece_10_equal_width_bins": {
+          "mean": 0.0852960140107859,
+          "sd": 0.04077969443488001
+        },
+        "auroc": {
+          "mean": 0.8799292942492761,
+          "sd": 0.04471194180191386
+        },
+        "valid_average_precision": {
+          "mean": 0.9582868598105188,
+          "sd": 0.04094168924634407
+        }
+      }
+    }
+  },
+  "utility_metrics": {
+    "target": "fixed-cap clipped CT distance divided by the cap; not a hard-event probability",
+    "method_caps_mm": {
+      "risk_set_transformer_capped_8": 8.0,
+      "risk_capped_8": 8.0
+    },
+    "calibration_fitted_on_test": false,
+    "independent_unit": "specimen",
+    "n_independent": 14,
+    "methods": {
+      "risk_capped_8": {
+        "scaled_target_mse": {
+          "mean": 0.03797718154690487,
+          "sd": 0.023631688122752438
+        },
+        "clipped_distance_mae_mm": {
+          "mean": 0.8102169674022577,
+          "sd": 0.24661699782132726
+        },
+        "conditional_mean_calibration_gap": {
+          "mean": 0.0553813402718834,
+          "sd": 0.03287588025000748
+        },
+        "validity_auroc": {
+          "mean": 0.8627332837414033,
+          "sd": 0.05877132035698917
+        },
+        "valid_average_precision": {
+          "mean": 0.9472096725216117,
+          "sd": 0.05106390401810234
+        }
+      },
+      "risk_set_transformer_capped_8": {
+        "scaled_target_mse": {
+          "mean": 0.04084251573376544,
+          "sd": 0.02582528005173626
+        },
+        "clipped_distance_mae_mm": {
+          "mean": 0.8300715233107955,
+          "sd": 0.26704177593543044
+        },
+        "conditional_mean_calibration_gap": {
+          "mean": 0.058052977619805934,
+          "sd": 0.03479955795777886
+        },
+        "validity_auroc": {
+          "mean": 0.8591274277949497,
+          "sd": 0.06181582178597808
+        },
+        "valid_average_precision": {
+          "mean": 0.9461556700139538,
+          "sd": 0.052728775876768184
+        }
+      }
+    }
+  }
+}

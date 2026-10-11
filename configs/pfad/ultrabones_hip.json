@@ -1,0 +1,89 @@
+{
+  "dataset_root": "data/public/UltraBonesHip",
+  "output_root": "results/pfad_hip",
+  "specimens": [
+    "specimen00",
+    "specimen01",
+    "specimen02",
+    "specimen03",
+    "specimen04"
+  ],
+  "anatomies": [
+    "left_femur",
+    "right_femur",
+    "pelvis"
+  ],
+  "merge_map": {
+    "left_femur": [
+      "left_femur_axial",
+      "left_femur_coronal"
+    ],
+    "right_femur": [
+      "right_femur_axial",
+      "right_femur_coronal"
+    ],
+    "pelvis": [
+      "left_pelvis_axial",
+      "left_pelvis_coronal",
+      "right_pelvis_axial",
+      "right_pelvis_coronal"
+    ]
+  },
+  "upstream_checkpoint": "cache/models/epoch_30_leave_12_out.pth",
+  "upstream_checkpoint_url": "https://huggingface.co/luohwu/UltraBones100k_segmentation/resolve/main/epoch_30_leave_12_out.pth",
+  "segmentation_batch_size": 32,
+  "segmentation_workers": 4,
+  "surface_sample_points": 50000,
+  "normal_neighbours": 32,
+  "source_column_stride": 8,
+  "source_column_offset": 0,
+  "query_column_stride": 32,
+  "query_column_offset": 4,
+  "frame_stride": 1,
+  "score": "factor",
+  "retained_fraction": 0.9,
+  "depth_correction_mm": 0.5,
+  "epochs": 12,
+  "comparator_epochs": 24,
+  "diagnostic_ranking_weight": 0.1,
+  "policy_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "policy_score_options": [
+    "anatomy",
+    "surface",
+    "joint",
+    "factor"
+  ],
+  "policy_retention_floors": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "sota_udf_iterations": 30000,
+  "sota_funsr_iterations": 15000,
+  "sota_support_radius_mm": 2.0,
+  "batch_size": 8192,
+  "learning_rate": 0.001,
+  "seed": 17,
+  "primary_endpoint": "uncorrected_selected_support",
+  "evaluation_reference": "image_bounded_unoccluded_CT_first_interface",
+  "independent_unit": "specimen",
+  "zero_shot_requires_anatomy_free_source_model": true,
+  "within_hip_evaluation": "nested_leave_one_specimen_out_with_training_selected_support_policy",
+  "in_vivo": false,
+  "baseline_evaluation_root": "paper_results/hip/legacy_baseline",
+  "sota_prediction_roots": {
+    "utility_spatial": "paper_results/hip/geometric_utility/predictions",
+    "hip_loso": "paper_results/hip/legacy_predictions/hip_loso",
+    "hip_loso_set_transformer": "paper_results/hip/legacy_predictions/hip_loso_set_transformer",
+    "hip_loso_calibrated_policy": "paper_results/hip/legacy_predictions/hip_loso_calibrated_policy",
+    "hip_loso_calibrated_policy_set_transformer": "paper_results/hip/legacy_predictions/hip_loso_calibrated_policy_set_transformer",
+    "hip_loso_inner_policy": "paper_results/hip/legacy_predictions/hip_loso_inner_policy",
+    "hip_loso_inner_policy_set_transformer": "paper_results/hip/legacy_predictions/hip_loso_inner_policy_set_transformer",
+    "hip_loso_inner_policy_controls": "paper_results/hip/legacy_predictions/hip_loso_inner_policy_controls"
+  }
+}

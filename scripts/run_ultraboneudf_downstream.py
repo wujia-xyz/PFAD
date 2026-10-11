@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Run UltraBoneUDF downstream of frozen CT-free selector predictions.
 
-This adapter keeps the official UltraBoneUDF network, data preparation, loss,
-optimizer schedule, and DualMesh-UDF extraction unchanged.  It changes only
-the experiment plumbing that the official entry point hard-codes:
+This adapter uses the official UltraBoneUDF network, sampling, intended scalar
+losses, optimizer schedule, and DualMesh-UDF extraction. It supplies cached
+ultrasound inputs and resumable scientific fits:
 
 * frozen anatomy-level predictions are split back into acquisition records;
 * raw and deployed point clouds are supplied as two matched inputs; and
 * both outputs are evaluated against one fixed ray-visible CT reference.
 
+The sparse-grid target is reshaped to match its scalar prediction, avoiding
+an unintended all-pairs broadcast in the released entry point.
 The CT reference is opened only by ``evaluate``.  It is never used while
 exporting inputs or fitting the per-record unsigned-distance network.
 """
@@ -238,6 +240,11 @@ def train_record(
         if result.get("status") == "complete":
             print(f"reuse {result_path}", flush=True)
             return result
+    initial_invalid_fit = None
+    if result_path.is_file():
+        existing_result = read_json(result_path)
+        if existing_result.get("status", "").startswith("invalid_"):
+            initial_invalid_fit = existing_result.get("initial_invalid_fit", existing_result)
 
     if not input_xyz.is_file():
         raise FileNotFoundError(input_xyz)
@@ -280,6 +287,11 @@ def train_record(
         network.parameters(), lr=conf.get_float("train.learning_rate")
     )
     chamfer = ChamferDistance().to(device)
+    probe_query = torch.tensor([[[0., 0., 0.], [2., 0., 0.]]], device=device)
+    probe_target = torch.tensor([[[2.1, 0., 0.], [.1, 0., 0.]]], device=device)
+    _, probe_index, _ = chamfer(probe_query, probe_target)
+    if probe_index.detach().cpu().tolist() != [[1, 0]]:
+        raise RuntimeError("The released Chamfer CUDA kernel is incompatible with this GPU; refusing invalid training")
     lambda_nc = conf.get_float("train.lambda_NC")
     lambda_gs = conf.get_float("train.lambda_GS")
     initial_lr = conf.get_float("train.learning_rate")
@@ -289,13 +301,32 @@ def train_record(
     grid_target = dataset.grid_sparse_udf_gt
     valid_grid = grid_target > 0.1
     grid = grid[valid_grid]
-    grid_target = grid_target[valid_grid]
+    grid_target = grid_target[valid_grid].reshape(-1, 1)
+
+    checkpoint_path = output_dir / "checkpoint.pt"
+    fit_settings = {"input_xyz": str(input_xyz.resolve()), "seed": seed,
+                    "maximum_iterations": maximum_iterations, "batch_size": batch_size}
+    completed_before = 0
+    previous_training_seconds = 0.0
+    if checkpoint_path.exists() and not overwrite:
+        checkpoint = torch.load(checkpoint_path, map_location=device, weights_only=False)
+        if checkpoint["fit_settings"] != fit_settings:
+            raise ValueError(f"Existing UDF checkpoint belongs to different fitting settings: {checkpoint_path}")
+        network.load_state_dict(checkpoint["network"])
+        optimizer.load_state_dict(checkpoint["optimizer"])
+        completed_before = int(checkpoint["iteration"])
+        previous_training_seconds = float(checkpoint.get("training_seconds", 0.0))
+        random.setstate(checkpoint["python_rng"])
+        np.random.set_state(checkpoint["numpy_rng"])
+        torch.set_rng_state(checkpoint["torch_rng"].cpu())
+        torch.cuda.set_rng_state(checkpoint["cuda_rng"].cpu(), device)
+        print(f"Resume UDF at {completed_before}/{maximum_iterations}", flush=True)
 
     training_start = time.perf_counter()
-    final_loss = float("nan")
-    final_nc = float("nan")
-    final_gs = float("nan")
-    for iteration in range(maximum_iterations):
+    final_loss = float(checkpoint["final_loss"]) if completed_before else float("nan")
+    final_nc = float(checkpoint["final_nc"]) if completed_before else float("nan")
+    final_gs = float(checkpoint["final_gs"]) if completed_before else float("nan")
+    for iteration in range(completed_before, maximum_iterations):
         learning_rate = update_learning_rate(
             optimizer,
             iteration,
@@ -330,6 +361,16 @@ def train_record(
         final_nc = float(normal_constraint.detach().cpu())
         final_gs = float(grid_loss.detach().cpu())
         completed = iteration + 1
+        if completed % conf.get_int("train.save_freq") == 0 or completed == maximum_iterations:
+            temporary_checkpoint = checkpoint_path.with_suffix(".pt.part")
+            torch.save({"network": network.state_dict(), "optimizer": optimizer.state_dict(),
+                        "iteration": completed, "fit_settings": fit_settings,
+                        "training_seconds": previous_training_seconds + time.perf_counter() - training_start,
+                        "final_loss": final_loss, "final_nc": final_nc, "final_gs": final_gs,
+                        "python_rng": random.getstate(), "numpy_rng": np.random.get_state(),
+                        "torch_rng": torch.get_rng_state(), "cuda_rng": torch.cuda.get_rng_state(device)},
+                       temporary_checkpoint)
+            temporary_checkpoint.replace(checkpoint_path)
         if completed % report_frequency == 0 or completed == maximum_iterations:
             elapsed = time.perf_counter() - training_start
             print(
@@ -337,7 +378,7 @@ def train_record(
                 f"lr={learning_rate:.3e} elapsed={elapsed:.1f}s",
                 flush=True,
             )
-    training_seconds = time.perf_counter() - training_start
+    training_seconds = previous_training_seconds + time.perf_counter() - training_start
 
     extraction_start = time.perf_counter()
     vertices, faces = extract_mesh_from_udf(
@@ -390,11 +431,138 @@ def train_record(
             "optimizer": "official_Adam_cosine_schedule",
             "CT_used_during_fit": False,
             "intermediate_CT_validation_removed": True,
+            "sparse_grid_target_shape": "one scalar target per grid point; no all-pairs broadcast",
         },
     }
+    if initial_invalid_fit is not None:
+        result["initial_invalid_fit"] = initial_invalid_fit
     write_json(result_path, result)
     print(result_path, flush=True)
     return result
+
+
+def train_funsr_command(args: argparse.Namespace) -> None:
+    """Released FUNSR networks, sampling, pull/SCC/adversarial losses and budget."""
+    from pyhocon import ConfigFactory
+    import mcubes
+
+    output = Path(args.output_dir).resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    result_path = output / "run.json"
+    mesh_path = output / "mesh.obj"
+    if result_path.exists() and mesh_path.exists() and read_json(result_path).get("status") == "complete":
+        print(f"reuse {result_path}", flush=True)
+        return
+    official = PROJECT_ROOT / "third_party" / "FUNSR"
+    dataset_path = official / "models/dataset_NormalizeSpace.py"
+    dataset_source = dataset_path.read_text(encoding="utf-8")
+    if "query_points.shape[0] % POINT_NUM" not in dataset_source:
+        anchor = "        query_points_nn = torch.reshape(query_points, (-1, POINT_NUM, 3))"
+        guard = ("        if query_points.shape[0] % POINT_NUM:\n"
+                 "            query_points = query_points[:-(query_points.shape[0] % POINT_NUM)]\n")
+        if anchor not in dataset_source:
+            raise ValueError("FUNSR dataset batching has changed; apply the partial-batch compatibility fix to this release")
+        dataset_path.write_text(dataset_source.replace(anchor, guard + anchor, 1), encoding="utf-8")
+    sys.path.insert(0, str(official))
+    from models.dataset_NormalizeSpace import Dataset
+    from models.funsr import funsr
+    from models.discriminator import Discriminator
+
+    torch.cuda.set_device(int(args.gpu))
+    set_official_seed(int(args.seed))
+    torch.set_default_tensor_type("torch.cuda.FloatTensor")
+    device = torch.device("cuda")
+    conf = ConfigFactory.parse_file(str(official / "confs/conf.conf"))
+    source = Path(args.input_xyz).resolve()
+    input_ply = output / "input.ply"
+    if not input_ply.exists():
+        trimesh.points.PointCloud(np.loadtxt(source)).export(input_ply)
+    raw = np.asarray(trimesh.load(input_ply).vertices)
+    shape_scale = float(np.ptp(raw, axis=0).max())
+    shape_center = (raw.max(axis=0) + raw.min(axis=0)) / 2
+    conf.put("dataset.data_dir", str(output))
+    captured = io.StringIO()
+    with contextlib.redirect_stdout(captured):
+        dataset = Dataset(conf["dataset"], "input")
+    network = funsr(**conf["model.sdf_network"]).to(device)
+    discriminator = Discriminator(**conf["model.discriminator"]).to(device)
+    optimizer = torch.optim.Adam(network.parameters(), lr=conf.get_float("train.learning_rate"))
+    dis_optimizer = torch.optim.Adam(discriminator.parameters(), lr=conf.get_float("train.learning_rate"), betas=(.9, .999))
+    maximum = int(args.maxiter)
+    batch_size = int(args.batch_size)
+    checkpoint_path = output / "checkpoint.pt"
+    settings = {"method": "FUNSR", "input_xyz": str(source), "iterations": maximum,
+                "batch_size": batch_size, "seed": int(args.seed)}
+    start_iteration = 0
+    if checkpoint_path.exists():
+        checkpoint = torch.load(checkpoint_path, map_location=device, weights_only=False)
+        if checkpoint["settings"] != settings:
+            raise ValueError("FUNSR checkpoint does not match requested fitting settings")
+        network.load_state_dict(checkpoint["network"])
+        discriminator.load_state_dict(checkpoint["discriminator"])
+        optimizer.load_state_dict(checkpoint["optimizer"])
+        dis_optimizer.load_state_dict(checkpoint["dis_optimizer"])
+        start_iteration = int(checkpoint["iteration"])
+        np.random.set_state(checkpoint["numpy_rng"])
+        torch.set_rng_state(checkpoint["torch_rng"].cpu())
+        torch.cuda.set_rng_state(checkpoint["cuda_rng"].cpu(), device)
+    final_loss = float(checkpoint["loss"]) if start_iteration else float("nan")
+    start_time = time.perf_counter()
+    for iteration in range(start_iteration, maximum):
+        update_learning_rate(optimizer, iteration, maximum, conf.get_int("train.warm_up_end"), conf.get_float("train.learning_rate"))
+        points, samples, _ = dataset.np_train_data(batch_size)
+        optimizer.zero_grad(set_to_none=True)
+        samples.requires_grad_(True)
+        gradient = F.normalize(network.gradient(samples).squeeze(), dim=1)
+        sdf = network.sdf(samples)
+        moved = samples - gradient * sdf
+        pull_loss = torch.linalg.vector_norm(points - moved, dim=-1).mean()
+        direction = F.normalize(moved - points, dim=1)
+        sign_loss = (1 - F.cosine_similarity(gradient, direction, dim=1)).mean()
+        dis_optimizer.zero_grad(set_to_none=True)
+        dis_loss = (discriminator.sdf(sdf.detach()) ** 2).mean() + ((discriminator.sdf(torch.zeros_like(sdf)) - 1) ** 2).mean()
+        dis_loss.backward()
+        dis_optimizer.step()
+        adversarial_loss = ((discriminator.sdf(sdf) - 1) ** 2).mean()
+        loss = pull_loss + conf.get_float("train.labmda_scc") * sign_loss + conf.get_float("train.labmda_adl") * adversarial_loss
+        loss.backward()
+        optimizer.step()
+        final_loss = float(loss.detach().cpu())
+        if not math.isfinite(final_loss):
+            raise FloatingPointError("Nonfinite FUNSR fitting loss")
+        completed = iteration + 1
+        if completed % 5000 == 0 or completed == maximum:
+            temporary = checkpoint_path.with_suffix(".pt.part")
+            torch.save({"network": network.state_dict(), "discriminator": discriminator.state_dict(),
+                        "optimizer": optimizer.state_dict(), "dis_optimizer": dis_optimizer.state_dict(),
+                        "iteration": completed, "settings": settings, "loss": final_loss,
+                        "numpy_rng": np.random.get_state(), "torch_rng": torch.get_rng_state(),
+                        "cuda_rng": torch.cuda.get_rng_state(device)}, temporary)
+            temporary.replace(checkpoint_path)
+        if completed % int(args.report_frequency) == 0 or completed == maximum:
+            print(f"FUNSR iter {completed}/{maximum}, loss {final_loss:.6f}, elapsed {time.perf_counter()-start_time:.1f}s", flush=True)
+    resolution = 256
+    field = np.empty(resolution ** 3, dtype=np.float32)
+    with torch.no_grad():
+        for start in range(0, len(field), 65536):
+            index = np.arange(start, min(start + 65536, len(field)), dtype=np.int64)
+            coordinates = np.column_stack([index // (resolution ** 2), (index // resolution) % resolution, index % resolution])
+            coordinates = (coordinates * (2.0 / (resolution - 1)) - 1).astype(np.float32)
+            field[start:start + len(index)] = -network.sdf(torch.from_numpy(coordinates).to(device)).squeeze().cpu().numpy()
+    vertices, faces = mcubes.marching_cubes(field.reshape((resolution,) * 3), 0.0)
+    world = (vertices * (2.0 / (resolution - 1)) - 1) * shape_scale + shape_center
+    mesh = trimesh.Trimesh(world, faces)
+    if not len(mesh.faces):
+        raise ValueError("FUNSR extraction yielded an empty mesh")
+    mesh.export(mesh_path)
+    write_json(result_path, {"status": "complete", "method": "official_FUNSR", "input_xyz": str(source),
+                             "mesh": str(mesh_path), "iterations": maximum, "batch_size": batch_size,
+                             "seed": int(args.seed), "final_loss": final_loss,
+                             "sampling": "released FPS and 20 local Gaussian queries per point plus 30000 grid queries",
+                             "loss": "released pull plus sign-consistency plus adversarial loss",
+                             "extraction": "zero-level marching cubes at released resolution 256 on an integer Cartesian lattice",
+                             "CT_used_during_fit": False, "vertices": len(mesh.vertices), "faces": len(mesh.faces)})
+    print(result_path, flush=True)
 
 
 def train_record_command(args: argparse.Namespace) -> None:
@@ -536,10 +704,9 @@ def evaluate(args: argparse.Namespace) -> None:
     methods = tuple(args.method or ("raw", "deployed"))
     records = tuple(args.record or manifest["records"])
 
-    scripts_root = PROJECT_ROOT / "scripts"
-    if str(scripts_root) not in sys.path:
-        sys.path.insert(0, str(scripts_root))
-    import run_first_arrival_refinement as core
+    package_root = PROJECT_ROOT / "src" if (PROJECT_ROOT / "src" / "pfad").exists() else PROJECT_ROOT / "deliverables" / "PFAD" / "src"
+    sys.path.insert(0, str(package_root))
+    from pfad import core
 
     with np.load(prediction_path) as prediction:
         slices = record_slices(prediction)
@@ -785,6 +952,12 @@ def build_parser() -> argparse.ArgumentParser:
     record.add_argument("--output-dir", required=True)
     add_training_arguments(record)
     record.set_defaults(function=train_record_command)
+
+    funsr = subparsers.add_parser("train-funsr", help="fit the released FUNSR baseline to the same unfiltered candidates")
+    funsr.add_argument("--input-xyz", required=True)
+    funsr.add_argument("--output-dir", required=True)
+    add_training_arguments(funsr)
+    funsr.set_defaults(function=train_funsr_command, maxiter=15000)
 
     run = subparsers.add_parser(
         "run-manifest", help="fit selected entries from an exported manifest"

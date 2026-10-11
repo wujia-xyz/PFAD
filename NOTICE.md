@@ -12,10 +12,20 @@ The original PFAD implementation, experiment adapters, and documentation are lic
 
 The dataset belongs to its original authors and is distributed under Creative Commons Attribution 4.0: https://github.com/luohwu/UltraBones100k and https://creativecommons.org/licenses/by/4.0/ .
 
-The released prediction archives and the ultrasound/CT examples in `assets/pfad_overview.png` derive from this dataset. These materials are distributed with attribution under CC BY 4.0. The predictions contain PFAD processing of the upstream released response masks and tracked geometry; the overview illustrates the PFAD training and reconstruction paths. The PFAD MIT license does not replace the dataset's terms.
+The released prediction archives derive from this dataset and are distributed with attribution under CC BY 4.0. The predictions contain PFAD processing of the upstream released response masks and tracked geometry. The method illustration uses the stored geometric-utility labels, ultrasound predictions and reconstructed surfaces. Dataset-derived material retains the dataset license.
 
 Dataset citation: L. Wu et al., “UltraBones100k: A reliable automated labeling method and large-scale dataset for ultrasound-based bone surface extraction,” *Computers in Biology and Medicine*, vol. 194, 2025, article 110435.
 
 ## UltraBoneUDF
 
-The optional downstream adapter invokes an independently downloaded UltraBoneUDF installation. Its official code and license are at https://github.com/luohwu/UltraBoneUDF . That implementation is not redistributed as PFAD code.
+The optional downstream adapter invokes an independently downloaded UltraBoneUDF installation. Its official code and license are at https://github.com/luohwu/UltraBoneUDF . Install it from the official repository under its license.
+
+## UltraBonesHip and FUNSR
+
+UltraBonesHip belongs to its authors and is distributed under CC BY-NC 4.0 at https://huggingface.co/datasets/luohwu/UltraBonesHip . Cite L. Wu et al., “NeuralBoneReg: An instance-specific label-free point cloud-based method for multi-modal bone surface registration,” *Medical Image Analysis*, 2026, doi:10.1016/j.media.2026.104133, for this dataset.
+
+The Hip adapter invokes separately downloaded NeuralBoneReg reconstruction utilities and FUNSR code. Their official sources are https://github.com/luohwu/NeuralBoneReg-implementation and https://github.com/chenhbo/FUNSR . Their original terms apply to the separately installed implementations and dataset-derived Hip artifacts.
+
+## RoCoSDF
+
+The optional RoCoSDF adapter invokes its independently installed networks and fitting code from https://github.com/chenhbo/RoCoSDF . Its original source and license remain with that project. The PFAD package supplies the observation grouping and experiment adapter.

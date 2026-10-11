@@ -1,0 +1,53 @@
+{
+  "base_config": "configs/pfad/ultrabones_hip.json",
+  "input_protocols": [
+    null,
+    "hip_loso_inner_policy_set_transformer",
+    "utility_spatial"
+  ],
+  "prediction_roots": {
+    "utility_spatial": "paper_results/hip/geometric_utility/predictions"
+  },
+  "utility_input_protocol": "utility_spatial",
+  "support_gate": "utility_gate",
+  "support_radius_mm": 2.0,
+  "iterations_per_phase": 10000,
+  "phases": [
+    "axial",
+    "coronal",
+    "refined"
+  ],
+  "batch_size": 5000,
+  "seed": 42,
+  "resolution": 256,
+  "runtime_pythonpath": "/home/w/.local/lib/pfad-hip-rocosdf",
+  "coordinates": "same original observations, shared input-only normalization for both acquisition directions",
+  "grouping": "released axial/coronal sweep labels, both pelvis sides included",
+  "first_case": "specimen00_left_femur",
+  "utility_input_new_fits": 15,
+  "total_input_fits": 45,
+  "new_utility_gate_conditions_on_original_inputs": 30,
+  "schedule": "After the completed Hip matched-input UDF/FUNSR summaries, run one RoCoSDF fitting slot alongside the source queues; use two slots after the four original-source summaries exist. All slots use RTX4090 cuda:0. Official budgets, seeds and serial first surface evaluations are preserved; complete fits and phases are reused.",
+  "wait_for_original_source": false,
+  "before_fit_wait_for": [
+    "paper_results/hip/official/ultraboneudf_utility_spatial/summary.json",
+    "paper_results/hip/official/funsr_utility_spatial/summary.json"
+  ],
+  "CT_during_fit": false,
+  "max_fitting_workers": 2,
+  "frozen_field_controls": {
+    "input_protocol": "utility_spatial",
+    "operators": [
+      "axial",
+      "coronal",
+      "csg_max"
+    ],
+    "cases": 15,
+    "support_conditions": [
+      "full",
+      "utility_gate_2mm"
+    ],
+    "new_fitting": false,
+    "selection": "fixed fields for every case; no per-case test-target choice"
+  }
+}

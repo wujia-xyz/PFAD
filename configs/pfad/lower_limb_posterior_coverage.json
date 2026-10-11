@@ -1,0 +1,44 @@
+{
+  "base_config": "configs/pfad/lower_limb_utility_base.json",
+  "policy_config": "configs/pfad/lower_limb_geometric_utility.json",
+  "output_root": "results/pfad_lower_limb_posterior_coverage",
+  "methods": [
+    "risk_set_transformer_capped_8",
+    "risk_set_transformer_binary",
+    "risk_capped_8"
+  ],
+  "primary_source": "risk_set_transformer_capped_8",
+  "hypothesis": "Spatial allocation improves bounded geometric utility at the identical per-sweep count; hard-label and compact controls receive the same mechanism",
+  "voxel_mm": 1.0,
+  "radii_mm": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "confidence_weights": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "operators": [
+    "posterior",
+    "uniform"
+  ],
+  "uniform_ablation": "same training-selected radius, coefficient and point counts; omit the demand utility weights only",
+  "workers": 4,
+  "reference_neighbours": 16,
+  "runtime_distribution": "Ubuntu",
+  "engine": ".cache/pfad_posterior_coverage",
+  "engine_source": "scripts/pfad_posterior_coverage.cpp",
+  "inner_criterion": "training-only specimen-macro point Chamfer; identity included",
+  "reuse_evaluation_root": "results/pfad_lower_limb_geometric_utility/evaluation",
+  "reuse_prediction_roots": {
+    "risk_set_transformer_capped_8": "results/pfad_lower_limb_geometric_utility/predictions/risk_set_transformer_capped_8",
+    "risk_set_transformer_binary": "results/pfad_lower_limb_geometric_utility/predictions/risk_set_transformer_binary",
+    "risk_capped_8": "results/pfad_lower_limb_geometric_utility/predictions/risk_capped_8"
+  },
+  "coordinates": "unchanged ultrasound observations",
+  "new_model_training": false,
+  "test_CT_used_for_selection": false,
+  "wait_for": "results/pfad_lower_limb_geometric_utility/evaluation/summary.json"
+}

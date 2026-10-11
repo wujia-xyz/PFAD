@@ -1,0 +1,45 @@
+{
+  "base_config": "configs/pfad/ultrabones_hip.json",
+  "prediction_roots": {
+    "utility_spatial": "paper_results/hip/geometric_utility/predictions"
+  },
+  "input_protocol": "utility_spatial",
+  "existing_input_protocols": [
+    null,
+    "hip_loso_inner_policy_set_transformer"
+  ],
+  "reconstructors": [
+    "ultraboneudf",
+    "funsr"
+  ],
+  "support_gate": "utility_gate",
+  "output_root": "results/pfad_hip/sota/utility_input",
+  "hypothesis": "Hold the new continuous-utility selected observations fixed across topology meshing, official UDF and official FUNSR; separately measure its new gate on the completed raw and ST fits",
+  "new_fits": 30,
+  "iterations": {
+    "ultraboneudf": 30000,
+    "funsr": 15000
+  },
+  "support_radius_mm": 2.0,
+  "coordinates": "unchanged acquired ultrasound points",
+  "test_CT_during_selection_or_fit": false,
+  "source_config": "configs/pfad/lower_limb_sota.json",
+  "source_utility_predictions": "paper_results/lower_limb/geometric_utility/predictions",
+  "source_utility_dependency": "paper_results/lower_limb/geometric_utility/summary.json",
+  "source_new_fits": 84,
+  "source_utility_input_condition": "utility_spatial",
+  "source_new_input_gate_conditions": 252,
+  "source_fit_wait_for": [
+    "paper_results/hip/official/ultraboneudf_utility_spatial/summary.json",
+    "paper_results/hip/official/funsr_utility_spatial/summary.json"
+  ],
+  "source_new_gate_conditions": 168,
+  "wait_for": [
+    "results/pfad_lower_limb_sota/evaluation/ultraboneudf_raw/summary.json",
+    "results/pfad_lower_limb_sota/evaluation/ultraboneudf_set_transformer_selected/summary.json",
+    "results/pfad_lower_limb_sota/evaluation/funsr_raw/summary.json",
+    "results/pfad_lower_limb_sota/evaluation/funsr_set_transformer_selected/summary.json"
+  ],
+  "hip_fit_wait_for": [],
+  "execution_schedule": "Matched Hip inputs are complete; their pipeline continues with the 84 matched source fits beside the original source raw/ST fits on RTX4090. At most two active fitting pipelines. CPU adds each first source utility gate as its original case finishes. Full source gate statistics wait for all original official summaries. RoCoSDF fitting follows the complete matched-input comparisons."
+}

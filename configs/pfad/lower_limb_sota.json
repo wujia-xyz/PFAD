@@ -1,0 +1,52 @@
+{
+  "output_root": "results/pfad_lower_limb_sota",
+  "dataset_root": "data/UltraBones100k",
+  "feature_root": "results/first_arrival_refinement/rebuild_v2/features",
+  "reference_archive_root": "paper_results/lower_limb/reference",
+  "pfad_predictions": "paper_results/lower_limb/legacy_predictions/pfad",
+  "set_transformer_predictions": "paper_results/lower_limb/legacy_predictions/set_transformer",
+  "specimens": [
+    "specimen01",
+    "specimen02",
+    "specimen03",
+    "specimen04",
+    "specimen05",
+    "specimen06",
+    "specimen07",
+    "specimen08",
+    "specimen09",
+    "specimen10",
+    "specimen11",
+    "specimen12",
+    "specimen13",
+    "specimen14"
+  ],
+  "anatomies": [
+    "foot",
+    "tibia",
+    "fibula"
+  ],
+  "input_conditions": [
+    "raw",
+    "set_transformer_selected"
+  ],
+  "reconstructors": [
+    "ultraboneudf",
+    "funsr"
+  ],
+  "iterations": {
+    "ultraboneudf": 30000,
+    "funsr": 15000
+  },
+  "surface_sample_points": 50000,
+  "normal_neighbours": 24,
+  "support_radius_mm": 2.0,
+  "reference_policy": "existing original-cohort target CT first intersections on all cached acquisition rays",
+  "coordinate_policy": "raw observations; selected-input condition uses the shared frozen bounded geometric correction from the original experiment",
+  "sota_wsl_distribution": "Ubuntu",
+  "sota_runtime_python": "/home/w/miniconda3/envs/tiibeam/bin/python",
+  "sota_runtime_pythonpath": "/home/w/.local/lib/pfad-hip-udf",
+  "fit_seed": 42,
+  "surface_sample_seed": 260831,
+  "GPU": "local RTX4090 cuda:0; server37 excluded"
+}

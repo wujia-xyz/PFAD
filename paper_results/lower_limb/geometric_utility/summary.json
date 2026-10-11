@@ -1,0 +1,2509 @@
+{
+  "n_independent": 14,
+  "independent_unit": "specimen",
+  "statistics": "equal anatomy means within specimen; specimen SD and paired effects",
+  "methods": {
+    "pointset": {
+      "pfad_selection": {
+        "chamfer_l1_mm": {
+          "mean": 1.3896184468563182,
+          "sd": 0.5763264384964782
+        },
+        "hd95_mm": {
+          "mean": 9.392950360982626,
+          "sd": 5.233503356882429
+        },
+        "fscore_1mm": {
+          "mean": 0.7327818234698025,
+          "sd": 0.11090155207415343
+        },
+        "coverage_1mm": {
+          "mean": 0.8108591982566885,
+          "sd": 0.12013220971863821
+        },
+        "normal_consistency": {
+          "mean": 0.8702550410559204,
+          "sd": 0.018867135591152155
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      },
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 2.061527516695227,
+          "sd": 0.635568735867453
+        },
+        "hd95_mm": {
+          "mean": 17.347481212157383,
+          "sd": 6.2319910956847355
+        },
+        "fscore_1mm": {
+          "mean": 0.7060952950485584,
+          "sd": 0.10516786111154636
+        },
+        "coverage_1mm": {
+          "mean": 0.8345794903741633,
+          "sd": 0.11663572312455314
+        },
+        "normal_consistency": {
+          "mean": 0.8289136231462265,
+          "sd": 0.018266603208365963
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "risk_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.090439619484116,
+          "sd": 0.44656991586200406
+        },
+        "hd95_mm": {
+          "mean": 4.615639428145825,
+          "sd": 2.5969017996844346
+        },
+        "fscore_1mm": {
+          "mean": 0.7414837646999859,
+          "sd": 0.10876599332534458
+        },
+        "coverage_1mm": {
+          "mean": 0.8160163352614325,
+          "sd": 0.12331412583103667
+        },
+        "normal_consistency": {
+          "mean": 0.8711237324012029,
+          "sd": 0.02058773798245807
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_capped_8_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.066458824712029,
+          "sd": 0.4286506512151064
+        },
+        "hd95_mm": {
+          "mean": 4.416564839039699,
+          "sd": 2.56417885186222
+        },
+        "fscore_1mm": {
+          "mean": 0.7434045344512247,
+          "sd": 0.10774281453255889
+        },
+        "coverage_1mm": {
+          "mean": 0.823054438543167,
+          "sd": 0.12105107144293065
+        },
+        "normal_consistency": {
+          "mean": 0.8715273081149352,
+          "sd": 0.020922414431949112
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_capped_8_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.2295542417475356,
+          "sd": 0.4195010514585688
+        },
+        "hd95_mm": {
+          "mean": 6.316902961378702,
+          "sd": 2.927716145788108
+        },
+        "fscore_1mm": {
+          "mean": 0.7405767987150391,
+          "sd": 0.10724542319593938
+        },
+        "coverage_1mm": {
+          "mean": 0.8272104702260129,
+          "sd": 0.12060492078756171
+        },
+        "normal_consistency": {
+          "mean": 0.8680642877304162,
+          "sd": 0.020297054175982182
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_set_transformer_binary": {
+        "chamfer_l1_mm": {
+          "mean": 1.0932359502968985,
+          "sd": 0.4787223697241385
+        },
+        "hd95_mm": {
+          "mean": 4.4355902596936065,
+          "sd": 2.662463121488971
+        },
+        "fscore_1mm": {
+          "mean": 0.7446004012437547,
+          "sd": 0.10869877671170511
+        },
+        "coverage_1mm": {
+          "mean": 0.810770164281109,
+          "sd": 0.11924382766775563
+        },
+        "normal_consistency": {
+          "mean": 0.8773893124441157,
+          "sd": 0.022050827125004925
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_binary_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.0640255146859767,
+          "sd": 0.4626203851424601
+        },
+        "hd95_mm": {
+          "mean": 4.2004170336078515,
+          "sd": 2.753870214137435
+        },
+        "fscore_1mm": {
+          "mean": 0.7475575797754688,
+          "sd": 0.10860023330809586
+        },
+        "coverage_1mm": {
+          "mean": 0.8210547075489121,
+          "sd": 0.11854698184045358
+        },
+        "normal_consistency": {
+          "mean": 0.8785074429787888,
+          "sd": 0.02211802601262158
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_binary_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.4456288505652817,
+          "sd": 0.5350878441256095
+        },
+        "hd95_mm": {
+          "mean": 10.438302574032521,
+          "sd": 5.1640467324055885
+        },
+        "fscore_1mm": {
+          "mean": 0.7381587312913201,
+          "sd": 0.107754236110908
+        },
+        "coverage_1mm": {
+          "mean": 0.827473464971329,
+          "sd": 0.11838253338350667
+        },
+        "normal_consistency": {
+          "mean": 0.869198803237407,
+          "sd": 0.021708603343436886
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.0786806932977708,
+          "sd": 0.4549763677208798
+        },
+        "hd95_mm": {
+          "mean": 5.476401159165233,
+          "sd": 4.574912996592532
+        },
+        "fscore_1mm": {
+          "mean": 0.74168912037394,
+          "sd": 0.10930945180481255
+        },
+        "coverage_1mm": {
+          "mean": 0.8108261583050469,
+          "sd": 0.12126208554324777
+        },
+        "normal_consistency": {
+          "mean": 0.8737516007721245,
+          "sd": 0.019420008654404852
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.826481829393105,
+          "sd": 0.5891055285721505
+        },
+        "hd95_mm": {
+          "mean": 13.949831441566314,
+          "sd": 5.801224216774456
+        },
+        "fscore_1mm": {
+          "mean": 0.7193634933396508,
+          "sd": 0.1104225933498531
+        },
+        "coverage_1mm": {
+          "mean": 0.7978468056707326,
+          "sd": 0.12410272169266687
+        },
+        "normal_consistency": {
+          "mean": 0.8590523110651528,
+          "sd": 0.016995416609658663
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.055574010499187,
+          "sd": 0.4480095341242342
+        },
+        "hd95_mm": {
+          "mean": 5.239989345155054,
+          "sd": 4.4922005645410925
+        },
+        "fscore_1mm": {
+          "mean": 0.744414555704702,
+          "sd": 0.10853440666612224
+        },
+        "coverage_1mm": {
+          "mean": 0.8201410631916356,
+          "sd": 0.11906223266195658
+        },
+        "normal_consistency": {
+          "mean": 0.8744695490675307,
+          "sd": 0.01960098000142737
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.826481829393105,
+          "sd": 0.5891055285721505
+        },
+        "hd95_mm": {
+          "mean": 13.949831441566314,
+          "sd": 5.801224216774456
+        },
+        "fscore_1mm": {
+          "mean": 0.7193634933396508,
+          "sd": 0.1104225933498531
+        },
+        "coverage_1mm": {
+          "mean": 0.7978468056707326,
+          "sd": 0.12410272169266687
+        },
+        "normal_consistency": {
+          "mean": 0.8590523110651528,
+          "sd": 0.016995416609658663
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 2.0480849845562696,
+          "sd": 0.6112195485610142
+        },
+        "hd95_mm": {
+          "mean": 17.123527223155612,
+          "sd": 6.136045564835506
+        },
+        "fscore_1mm": {
+          "mean": 0.7025146946421492,
+          "sd": 0.1067117246813384
+        },
+        "coverage_1mm": {
+          "mean": 0.8222712381963119,
+          "sd": 0.12135507708586919
+        },
+        "normal_consistency": {
+          "mean": 0.8387058098146142,
+          "sd": 0.016803951749273568
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.9397376710347682,
+          "sd": 0.7586881194364541
+        },
+        "hd95_mm": {
+          "mean": 13.56700780800071,
+          "sd": 6.430636782382815
+        },
+        "fscore_1mm": {
+          "mean": 0.711038746982265,
+          "sd": 0.1096162935629198
+        },
+        "coverage_1mm": {
+          "mean": 0.7797731748452489,
+          "sd": 0.11910210780619793
+        },
+        "normal_consistency": {
+          "mean": 0.8461813719441454,
+          "sd": 0.018214172469249532
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 2.0480849845562696,
+          "sd": 0.6112195485610142
+        },
+        "hd95_mm": {
+          "mean": 17.123527223155612,
+          "sd": 6.136045564835506
+        },
+        "fscore_1mm": {
+          "mean": 0.7025146946421492,
+          "sd": 0.1067117246813384
+        },
+        "coverage_1mm": {
+          "mean": 0.8222712381963119,
+          "sd": 0.12135507708586919
+        },
+        "normal_consistency": {
+          "mean": 0.8387058098146142,
+          "sd": 0.016803951749273568
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.9397376710347682,
+          "sd": 0.7586881194364541
+        },
+        "hd95_mm": {
+          "mean": 13.56700780800071,
+          "sd": 6.430636782382815
+        },
+        "fscore_1mm": {
+          "mean": 0.711038746982265,
+          "sd": 0.1096162935629198
+        },
+        "coverage_1mm": {
+          "mean": 0.7797731748452489,
+          "sd": 0.11910210780619793
+        },
+        "normal_consistency": {
+          "mean": 0.8461813719441454,
+          "sd": 0.018214172469249532
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.1837990705014423,
+          "sd": 0.48348734741306704
+        },
+        "hd95_mm": {
+          "mean": 6.341702081237215,
+          "sd": 5.050562303100461
+        },
+        "fscore_1mm": {
+          "mean": 0.7425607720277354,
+          "sd": 0.10929535220153794
+        },
+        "coverage_1mm": {
+          "mean": 0.8245506738948104,
+          "sd": 0.11963619836875398
+        },
+        "normal_consistency": {
+          "mean": 0.8717644057838807,
+          "sd": 0.019523202034266218
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "set_transformer": {
+        "chamfer_l1_mm": {
+          "mean": 1.391899271464008,
+          "sd": 0.5705077881073912
+        },
+        "hd95_mm": {
+          "mean": 9.277564891975098,
+          "sd": 5.163772620157475
+        },
+        "fscore_1mm": {
+          "mean": 0.7326885593828544,
+          "sd": 0.11090507340897035
+        },
+        "coverage_1mm": {
+          "mean": 0.8100018809444046,
+          "sd": 0.120127197027445
+        },
+        "normal_consistency": {
+          "mean": 0.870770454778864,
+          "sd": 0.01941726184609324
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      }
+    },
+    "surface": {
+      "pfad_selection": {
+        "chamfer_l1_mm": {
+          "mean": 1.310198471413644,
+          "sd": 0.571001405482794
+        },
+        "hd95_mm": {
+          "mean": 8.323624898408905,
+          "sd": 4.952368311479161
+        },
+        "fscore_1mm": {
+          "mean": 0.7592328083977603,
+          "sd": 0.10787530402005961
+        },
+        "coverage_1mm": {
+          "mean": 0.8137637667987585,
+          "sd": 0.10706432400972803
+        },
+        "normal_consistency": {
+          "mean": 0.8942335234355481,
+          "sd": 0.02015709934855614
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      },
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 1.92063515824878,
+          "sd": 0.6616692287579715
+        },
+        "hd95_mm": {
+          "mean": 14.991516593001995,
+          "sd": 6.134022206060158
+        },
+        "fscore_1mm": {
+          "mean": 0.7346798409846983,
+          "sd": 0.10278562823131296
+        },
+        "coverage_1mm": {
+          "mean": 0.8361652345314885,
+          "sd": 0.10324951843703134
+        },
+        "normal_consistency": {
+          "mean": 0.8564801454288353,
+          "sd": 0.02051930006968727
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "risk_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.071946280626771,
+          "sd": 0.4641703288274754
+        },
+        "hd95_mm": {
+          "mean": 4.451776700773374,
+          "sd": 2.454915587163135
+        },
+        "fscore_1mm": {
+          "mean": 0.7657676033949087,
+          "sd": 0.1052600522210264
+        },
+        "coverage_1mm": {
+          "mean": 0.8190914056614048,
+          "sd": 0.109822042131187
+        },
+        "normal_consistency": {
+          "mean": 0.8888511195540332,
+          "sd": 0.017562360238487427
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_capped_8_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.0551361364238718,
+          "sd": 0.4631272306064013
+        },
+        "hd95_mm": {
+          "mean": 4.101738216060519,
+          "sd": 2.457570393254348
+        },
+        "fscore_1mm": {
+          "mean": 0.765691862391982,
+          "sd": 0.10491704680382355
+        },
+        "coverage_1mm": {
+          "mean": 0.8228342304029479,
+          "sd": 0.10852494754170162
+        },
+        "normal_consistency": {
+          "mean": 0.8875923471553708,
+          "sd": 0.018030415999449347
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_capped_8_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.072559842343013,
+          "sd": 0.44835955304763253
+        },
+        "hd95_mm": {
+          "mean": 4.120801327695737,
+          "sd": 2.358163900593185
+        },
+        "fscore_1mm": {
+          "mean": 0.7654517180578553,
+          "sd": 0.10537795986204425
+        },
+        "coverage_1mm": {
+          "mean": 0.8226560465172589,
+          "sd": 0.10969879162888022
+        },
+        "normal_consistency": {
+          "mean": 0.8865957917844801,
+          "sd": 0.01759522063315673
+        },
+        "retained_fraction": {
+          "mean": 0.8642021401106463,
+          "sd": 0.041839504681081593
+        }
+      },
+      "risk_set_transformer_binary": {
+        "chamfer_l1_mm": {
+          "mean": 1.08574068634578,
+          "sd": 0.5133212038594407
+        },
+        "hd95_mm": {
+          "mean": 4.984709130178847,
+          "sd": 4.420689119089677
+        },
+        "fscore_1mm": {
+          "mean": 0.767320245713365,
+          "sd": 0.10597396763319761
+        },
+        "coverage_1mm": {
+          "mean": 0.8113700489894847,
+          "sd": 0.10615895835130867
+        },
+        "normal_consistency": {
+          "mean": 0.8917921504824321,
+          "sd": 0.018978487464879495
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_binary_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.0638832980406991,
+          "sd": 0.5134553071386049
+        },
+        "hd95_mm": {
+          "mean": 3.9427451416112222,
+          "sd": 2.674996340456246
+        },
+        "fscore_1mm": {
+          "mean": 0.7677568686345444,
+          "sd": 0.10496528614679698
+        },
+        "coverage_1mm": {
+          "mean": 0.8179823267654963,
+          "sd": 0.10522551317725677
+        },
+        "normal_consistency": {
+          "mean": 0.889320224512748,
+          "sd": 0.018906680569520495
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_binary_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.26114718938506,
+          "sd": 0.5804206928827377
+        },
+        "hd95_mm": {
+          "mean": 5.701264272944399,
+          "sd": 4.005177010508743
+        },
+        "fscore_1mm": {
+          "mean": 0.7604894586566227,
+          "sd": 0.10486508036335312
+        },
+        "coverage_1mm": {
+          "mean": 0.819316571795549,
+          "sd": 0.1048688416203264
+        },
+        "normal_consistency": {
+          "mean": 0.8807841492848586,
+          "sd": 0.019089197849439486
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "risk_set_transformer_capped_8": {
+        "chamfer_l1_mm": {
+          "mean": 1.0986252214660737,
+          "sd": 0.5149742054581169
+        },
+        "hd95_mm": {
+          "mean": 5.079470528816344,
+          "sd": 4.911847338134718
+        },
+        "fscore_1mm": {
+          "mean": 0.7646078907378463,
+          "sd": 0.10603207117355079
+        },
+        "coverage_1mm": {
+          "mean": 0.8129257944669585,
+          "sd": 0.10814836013656348
+        },
+        "normal_consistency": {
+          "mean": 0.8890521015425383,
+          "sd": 0.018812174693960754
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.72608007808611,
+          "sd": 0.6101696188188206
+        },
+        "hd95_mm": {
+          "mean": 12.181736100446779,
+          "sd": 5.165382360570568
+        },
+        "fscore_1mm": {
+          "mean": 0.7430342035918989,
+          "sd": 0.10681772587158078
+        },
+        "coverage_1mm": {
+          "mean": 0.7950076878983826,
+          "sd": 0.11015581974925968
+        },
+        "normal_consistency": {
+          "mean": 0.8733389086239345,
+          "sd": 0.023084575015573403
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.0736201244986527,
+          "sd": 0.5089587743191333
+        },
+        "hd95_mm": {
+          "mean": 4.78570130256442,
+          "sd": 4.784487751232309
+        },
+        "fscore_1mm": {
+          "mean": 0.7648990941119254,
+          "sd": 0.10544573097244524
+        },
+        "coverage_1mm": {
+          "mean": 0.8192545073876124,
+          "sd": 0.10587789577658904
+        },
+        "normal_consistency": {
+          "mean": 0.887651753099511,
+          "sd": 0.018774020330174952
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_plane_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.72608007808611,
+          "sd": 0.6101696188188206
+        },
+        "hd95_mm": {
+          "mean": 12.181736100446779,
+          "sd": 5.165382360570568
+        },
+        "fscore_1mm": {
+          "mean": 0.7430342035918989,
+          "sd": 0.10681772587158078
+        },
+        "coverage_1mm": {
+          "mean": 0.7950076878983826,
+          "sd": 0.11015581974925968
+        },
+        "normal_consistency": {
+          "mean": 0.8733389086239345,
+          "sd": 0.023084575015573403
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.879621147259082,
+          "sd": 0.6354133189304061
+        },
+        "hd95_mm": {
+          "mean": 14.268663063120375,
+          "sd": 6.156532749391871
+        },
+        "fscore_1mm": {
+          "mean": 0.7297552547171149,
+          "sd": 0.10470956582934693
+        },
+        "coverage_1mm": {
+          "mean": 0.8246001100148108,
+          "sd": 0.1088823949813014
+        },
+        "normal_consistency": {
+          "mean": 0.8553060575736247,
+          "sd": 0.021348619224074127
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_posterior_coverage_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.8158578417873343,
+          "sd": 0.7650183668204871
+        },
+        "hd95_mm": {
+          "mean": 12.13780504896854,
+          "sd": 5.66040881250787
+        },
+        "fscore_1mm": {
+          "mean": 0.7385142149435426,
+          "sd": 0.10678461240215975
+        },
+        "coverage_1mm": {
+          "mean": 0.7762762870823351,
+          "sd": 0.10548998148157937
+        },
+        "normal_consistency": {
+          "mean": 0.868277422591303,
+          "sd": 0.025540471728837222
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_random_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.879621147259082,
+          "sd": 0.6354133189304061
+        },
+        "hd95_mm": {
+          "mean": 14.268663063120375,
+          "sd": 6.156532749391871
+        },
+        "fscore_1mm": {
+          "mean": 0.7297552547171149,
+          "sd": 0.10470956582934693
+        },
+        "coverage_1mm": {
+          "mean": 0.8246001100148108,
+          "sd": 0.1088823949813014
+        },
+        "normal_consistency": {
+          "mean": 0.8553060575736247,
+          "sd": 0.021348619224074127
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.8158578417873343,
+          "sd": 0.7650183668204871
+        },
+        "hd95_mm": {
+          "mean": 12.13780504896854,
+          "sd": 5.66040881250787
+        },
+        "fscore_1mm": {
+          "mean": 0.7385142149435426,
+          "sd": 0.10678461240215975
+        },
+        "coverage_1mm": {
+          "mean": 0.7762762870823351,
+          "sd": 0.10548998148157937
+        },
+        "normal_consistency": {
+          "mean": 0.868277422591303,
+          "sd": 0.025540471728837222
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "risk_set_transformer_capped_8_uniform_coverage": {
+        "chamfer_l1_mm": {
+          "mean": 1.071675497516321,
+          "sd": 0.5114502952170404
+        },
+        "hd95_mm": {
+          "mean": 4.424145486920294,
+          "sd": 4.48873161612833
+        },
+        "fscore_1mm": {
+          "mean": 0.7648050128491333,
+          "sd": 0.10684426113259232
+        },
+        "coverage_1mm": {
+          "mean": 0.8190824181370948,
+          "sd": 0.10716050255131046
+        },
+        "normal_consistency": {
+          "mean": 0.8873473759560468,
+          "sd": 0.018983257955509817
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "set_transformer": {
+        "chamfer_l1_mm": {
+          "mean": 1.3136750344464154,
+          "sd": 0.55008006520681
+        },
+        "hd95_mm": {
+          "mean": 8.523718266388126,
+          "sd": 4.980554582362913
+        },
+        "fscore_1mm": {
+          "mean": 0.7585311671915836,
+          "sd": 0.10712331228269137
+        },
+        "coverage_1mm": {
+          "mean": 0.8122511753149472,
+          "sd": 0.10735911503105157
+        },
+        "normal_consistency": {
+          "mean": 0.8938347936690914,
+          "sd": 0.02062659965926355
+        },
+        "retained_fraction": {
+          "mean": 0.9000523462684492,
+          "sd": 3.084947098978647e-05
+        }
+      }
+    }
+  },
+  "paired_surface_effects": {
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_uniform_coverage": {
+      "mean_chamfer_reduction_mm": -0.0019446269823316098,
+      "sd_paired_reduction_mm": 0.04212162496514511,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.025772415508347166,
+        0.01592889970534397
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.9202880859375,
+      "standardized_paired_effect_dz": -0.046166950680102056,
+      "specimens_improved": 9,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary_posterior_coverage": {
+      "mean_chamfer_reduction_mm": -0.009736826457953342,
+      "sd_paired_reduction_mm": 0.06718401764338965,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.042584576894403044,
+        0.024796726438804678
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.594970703125,
+      "standardized_paired_effect_dz": -0.14492771941142413,
+      "specimens_improved": 6,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary_uniform_coverage": {
+      "mean_chamfer_reduction_mm": 0.18752706488640772,
+      "sd_paired_reduction_mm": 0.17435937172039592,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.10011960526956082,
+        0.275845904934879
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.00244140625,
+      "standardized_paired_effect_dz": 1.0755204210481304,
+      "specimens_improved": 11,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.01953125,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8_posterior_coverage": {
+      "mean_chamfer_reduction_mm": -0.01848398807478075,
+      "sd_paired_reduction_mm": 0.08121785481745289,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.060939911156725354,
+        0.021008655840986754
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.4100341796875,
+      "standardized_paired_effect_dz": -0.2275852780934166,
+      "specimens_improved": 6,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8_uniform_coverage": {
+      "mean_chamfer_reduction_mm": -0.001060282155639723,
+      "sd_paired_reduction_mm": 0.12504790775391197,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.06455172845020135,
+        0.061836067182913505
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.9761962890625,
+      "standardized_paired_effect_dz": -0.008479007563455642,
+      "specimens_improved": 8,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8": {
+      "mean_chamfer_reduction_mm": 0.025005096967420797,
+      "sd_paired_reduction_mm": 0.029750904971939912,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.010911252993643105,
+        0.040956611176734777
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0030517578125,
+      "standardized_paired_effect_dz": 0.8404818942820326,
+      "specimens_improved": 13,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.0213623046875,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary": {
+      "mean_chamfer_reduction_mm": 0.01212056184712697,
+      "sd_paired_reduction_mm": 0.07655648216707038,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.024049507641416657,
+        0.05260514658278643
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.56884765625,
+      "standardized_paired_effect_dz": 0.15832182336534328,
+      "specimens_improved": 6,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8": {
+      "mean_chamfer_reduction_mm": -0.0016738438718816465,
+      "sd_paired_reduction_mm": 0.0802883507413158,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        -0.04332472997136767,
+        0.037660410001244204
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.9388427734375,
+      "standardized_paired_effect_dz": -0.020847904539410333,
+      "specimens_improved": 8,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_sor_count_matched": {
+      "mean_chamfer_reduction_mm": 0.7422377172886815,
+      "sd_paired_reduction_mm": 0.34357534151528973,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.5682001256132885,
+        0.9159467478178792
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 2.1603346561925796,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_raw": {
+      "mean_chamfer_reduction_mm": 0.8470150337501273,
+      "sd_paired_reduction_mm": 0.242746190373393,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.7240548056667835,
+        0.9690672751067364
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 3.489303096568667,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_pfad_selection": {
+      "mean_chamfer_reduction_mm": 0.23657834691499127,
+      "sd_paired_reduction_mm": 0.12555602741236976,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.1720924679123095,
+        0.2990774631094265
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+      "standardized_paired_effect_dz": 1.8842452392825835,
+      "specimens_improved": 13,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.00244140625,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_set_transformer": {
+      "mean_chamfer_reduction_mm": 0.24005490994776285,
+      "sd_paired_reduction_mm": 0.12102454315378995,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.17675646854352195,
+        0.29953257128885935
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+      "standardized_paired_effect_dz": 1.9835225458584629,
+      "specimens_improved": 13,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.00244140625,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_plane_count_matched": {
+      "mean_chamfer_reduction_mm": 0.6524599535874579,
+      "sd_paired_reduction_mm": 0.25882010891170054,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.5208829593433244,
+        0.7826920016390709
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 2.520901317640864,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_random_count_matched": {
+      "mean_chamfer_reduction_mm": 0.8060010227604296,
+      "sd_paired_reduction_mm": 0.22741160795847004,
+      "bootstrap_specimen_percentile_95_interval_mm": [
+        0.6918846018836987,
+        0.92146282115261
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 3.5442387044183854,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    }
+  },
+  "official_pipeline_comparisons": {
+    "ultraboneudf_utility_spatial/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 6.024993277620108,
+        "sd_paired_reduction_mm": 6.727752572854468,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          2.795475513941987,
+          9.518468534274765
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 0.8955432311720418,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.13082252157383653,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.848756360759384,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.13082252157383653,
+        "sd_paired_coverage_gain": 0.03902477328500136,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.11121328208724313,
+          0.1504783381240751
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.352294211126561,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_utility_spatial/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.2003847937549433,
+        "sd_paired_reduction_mm": 0.24163304137357866,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.06937196028317381,
+          0.31288010525997484
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0108642578125,
+        "standardized_paired_effect_dz": 0.8292938441524511,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.021728515625,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.12306990765175192,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.15728729998125163,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.12306990765175192,
+        "sd_paired_coverage_gain": 0.0363528694223289,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.10457339518090626,
+          0.1412204761810845
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.3854248538674945,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_utility_spatial/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.17828579703933697,
+        "sd_paired_reduction_mm": 0.2224460861016204,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.055785718231712585,
+          0.2791900815668253
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.013671875,
+        "standardized_paired_effect_dz": 0.8014786871003449,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.021728515625,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.12375407233907065,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.14241149751916624,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.12375407233907065,
+        "sd_paired_coverage_gain": 0.03727990839294885,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.10492880713276857,
+          0.1424887531451512
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.3195916426253236,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_utility_spatial/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.7759428215944394,
+        "sd_paired_reduction_mm": 0.39140343352222345,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.578941754814347,
+          0.9719910241093432
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 1.9824629912204954,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.2313238922577305,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.4195276636750835,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.2313238922577305,
+        "sd_paired_coverage_gain": 0.14941944662652706,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.15439885904778775,
+          0.30624684761280146
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.5481511776437178,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_utility_spatial/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.6160883131209873,
+        "sd_paired_reduction_mm": 0.3098725012692854,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.4588139835791349,
+          0.7707006342544598
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 1.9881993742503608,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.22266666938341695,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.36461220137415873,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.22266666938341695,
+        "sd_paired_coverage_gain": 0.1442636248456237,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.1479423413855132,
+          0.2945147428977812
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.5434706400985851,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_utility_spatial/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "utility_spatial",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.5670460033120194,
+        "sd_paired_reduction_mm": 0.2822358969885852,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.4229525407594609,
+          0.7074107884981793
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.0091207722416438,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.22359946764576183,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.34561937599619585,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.22359946764576183,
+        "sd_paired_coverage_gain": 0.1436621823974217,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.14915895707858895,
+          0.2950592696310667
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.5564253856815609,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_raw/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 9.811088105177491,
+        "sd_paired_reduction_mm": 5.692306750461549,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          6.955302925886461,
+          12.669432350678436
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 1.7235698171715674,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.12494469380497518,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.9013643634864251,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.12494469380497518,
+        "sd_paired_coverage_gain": 0.036762903412555996,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.10690054606109504,
+          0.1438945220017785
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.398662298318407,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_raw/pfad_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "pfad_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.8620475160460311,
+        "sd_paired_reduction_mm": 0.3124805895965874,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.7086459403311832,
+          1.023322574711759
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.7587234047367066,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11279452533397127,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.4453489318049749,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11279452533397127,
+        "sd_paired_coverage_gain": 0.0320612256315271,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.09696115852930266,
+          0.1292134280024231
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.5180977368206365,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_raw/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.5978841643642578,
+        "sd_paired_reduction_mm": 0.3547680894679862,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          1.4163978810087179,
+          1.774328293513108
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 4.5040244931850015,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11141987549729555,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.5981215044368788,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11141987549729555,
+        "sd_paired_coverage_gain": 0.03228726320993453,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.09529964814957971,
+          0.12779541254598503
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.45089253222963,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_raw/set_transformer_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "set_transformer_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.8790697334469176,
+        "sd_paired_reduction_mm": 0.2985048516810117,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.7315213366208658,
+          1.0316988822253779
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.9449093657824674,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11359369949244334,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.45018400124830327,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11359369949244334,
+        "sd_paired_coverage_gain": 0.032450563407634,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0975357049199018,
+          0.13018410889328186
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.5005154784375923,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_raw/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.4018667162114296,
+        "sd_paired_reduction_mm": 0.24143640038993128,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.28055102894360956,
+          0.5251302956806008
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 1.6644827191028186,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.1114493427304157,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.2723621147431109,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.1114493427304157,
+        "sd_paired_coverage_gain": 0.033583287482593455,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.09482275060394375,
+          0.128586408919422
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.3185953813539246,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_set_transformer_selected/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 6.988783267738246,
+        "sd_paired_reduction_mm": 5.249314547578832,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          4.394210654448868,
+          9.696242046906578
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 1.3313706398031946,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.1211780919852007,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.8668362183995387,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.1211780919852007,
+        "sd_paired_coverage_gain": 0.02942002948579888,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.10625273044773867,
+          0.13586412555336488
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 4.11889770687326,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_set_transformer_selected/pfad_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "pfad_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.6221701705913503,
+        "sd_paired_reduction_mm": 0.290378870337125,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.47183043372898825,
+          0.765711273197
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.142615162973191,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11229611198974809,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.366890984335023,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11229611198974809,
+        "sd_paired_coverage_gain": 0.03110355383441641,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0966677621389194,
+          0.127984075174482
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.6103948953090774,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_set_transformer_selected/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.6669322377011803,
+        "sd_paired_reduction_mm": 0.30729715018520665,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.5074340776344797,
+          0.8179689088987758
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.17031702799464,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11118142600536388,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.383172751469691,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11118142600536388,
+        "sd_paired_coverage_gain": 0.030443068664822513,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0958753538378446,
+          0.12654347629455154
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.6521096880695185,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_set_transformer_selected/set_transformer_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "set_transformer_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.6434120948323777,
+        "sd_paired_reduction_mm": 0.29657783131561505,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.48990944441936374,
+          0.7894084617338755
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.169454446336096,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11222820227115474,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.37472336720801674,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11222820227115474,
+        "sd_paired_coverage_gain": 0.03135518533782759,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.09643351897626384,
+          0.12802581841977909
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.5792549481683382,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "ultraboneudf_set_transformer_selected/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.2999615186270513,
+        "sd_paired_reduction_mm": 0.17708269439035038,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.2087084772547207,
+          0.3889635494099779
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 1.6939064523483829,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.11185070804193582,
+      "specimens_with_higher_coverage": 14,
+      "relative_mean_chamfer_reduction": 0.21837909681470613,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.11185070804193582,
+        "sd_paired_coverage_gain": 0.031774647422412164,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.09587833348281995,
+          0.12786250168372781
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.520124285094104,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_raw/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 2.297407072074833,
+        "sd_paired_reduction_mm": 0.5844506790331518,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          2.003917126192721,
+          2.594034324826077
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.930882715159814,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.21247150785442823,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.6815154367220934,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.21247150785442823,
+        "sd_paired_coverage_gain": 0.14942134877064833,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.13607239917083422,
+          0.28703398227793353
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.4219621868127936,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_raw/pfad_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "pfad_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.1469936361605442,
+        "sd_paired_reduction_mm": 0.34898296995898564,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.9777107862084207,
+          1.3300751615424495
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.286675095622417,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.2015691635375719,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.5165209981496536,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.2015691635375719,
+        "sd_paired_coverage_gain": 0.14676340421382075,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.12611593264139567,
+          0.27429145167298363
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0006103515625,
+        "standardized_paired_effect_dz": 1.3734293274085154,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_raw/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.998282745495617,
+        "sd_paired_reduction_mm": 0.41769641375010724,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          1.786173905159652,
+          2.206210436577263
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 4.7840553083874875,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.20403024998394806,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.6505032320567299,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.20403024998394806,
+        "sd_paired_coverage_gain": 0.14762675779485065,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.12820142055657177,
+          0.2773403489662821
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.382068217385621,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_raw/set_transformer_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "set_transformer_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.1432202816938037,
+        "sd_paired_reduction_mm": 0.3128979831899196,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.9880676353815085,
+          1.3046381258534578
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.653651807016933,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.20290728614828413,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.5156980531843277,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.20290728614828413,
+        "sd_paired_coverage_gain": 0.1461463940826612,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.12775358606819978,
+          0.27534445677531477
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.00048828125,
+        "standardized_paired_effect_dz": 1.3883838012008607,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_raw/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "raw",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.6488526865330305,
+        "sd_paired_reduction_mm": 0.2615954102432675,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.5193024800977268,
+          0.783919682415362
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.480367243177691,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.20014311347912514,
+      "specimens_with_higher_coverage": 12,
+      "relative_mean_chamfer_reduction": 0.3766983620161744,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.20014311347912514,
+        "sd_paired_coverage_gain": 0.14569066805627892,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.12514868284827338,
+          0.27237173199103315
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0006103515625,
+        "standardized_paired_effect_dz": 1.3737538316579876,
+        "specimens_improved": 12,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_set_transformer_selected/full": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "full",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.1674289500164534,
+        "sd_paired_reduction_mm": 0.3240849881881055,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          1.002929524848263,
+          1.332014696611452
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.602230873275914,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.1782068921883951,
+      "specimens_with_higher_coverage": 13,
+      "relative_mean_chamfer_reduction": 0.5209296678472108,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.1782068921883951,
+        "sd_paired_coverage_gain": 0.10366254644663694,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.12266461987498703,
+          0.22715832465273061
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.7191058708955393,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_set_transformer_selected/pfad_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "pfad_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.9362729346223434,
+        "sd_paired_reduction_mm": 0.2920592526553118,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.7938328693025996,
+          1.089981169463511
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.205763645938423,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.17231152351112833,
+      "specimens_with_higher_coverage": 13,
+      "relative_mean_chamfer_reduction": 0.465832214491955,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.17231152351112833,
+        "sd_paired_coverage_gain": 0.09976102391460498,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.11843975180653289,
+          0.21868248581840669
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.7272429326570091,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_set_transformer_selected/raw_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "raw_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 1.0290340267981242,
+        "sd_paired_reduction_mm": 0.31998217293625436,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.8719254957355059,
+          1.1968681118475148
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.2159104907482594,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.17156233415955785,
+      "specimens_with_higher_coverage": 13,
+      "relative_mean_chamfer_reduction": 0.4893976625511545,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.17156233415955785,
+        "sd_paired_coverage_gain": 0.09972533573913765,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.11781941125152864,
+          0.21810812514862576
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.7203485241537015,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_set_transformer_selected/set_transformer_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "set_transformer_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.9670613968041861,
+        "sd_paired_reduction_mm": 0.30627107256208375,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.8162453534383206,
+          1.1272484656770299
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.1575342349975104,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.17212975892747623,
+      "specimens_with_higher_coverage": 13,
+      "relative_mean_chamfer_reduction": 0.4738913871218778,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.17212975892747623,
+        "sd_paired_coverage_gain": 0.09969296092198865,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.11834787135578843,
+          0.21856474361030634
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.7265989226879372,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    },
+    "funsr_set_transformer_selected/utility_gate": {
+      "candidate": "risk_set_transformer_capped_8_posterior_coverage",
+      "control": "utility_gate",
+      "fitting_input": "set_transformer_selected",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.5578148255668873,
+        "sd_paired_reduction_mm": 0.2704623820064643,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.42542452853549906,
+          0.6989502934703842
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.062448838277092,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.003173828125,
+        "holm_family_size": 26
+      },
+      "mean_coverage_change": 0.17123208348746885,
+      "specimens_with_higher_coverage": 13,
+      "relative_mean_chamfer_reduction": 0.3419166823320036,
+      "candidate_coordinates": "unchanged observations; legacy PFAD/ST gates retain their common bounded update",
+      "paired_coverage": {
+        "mean_coverage_gain": 0.17123208348746885,
+        "sd_paired_coverage_gain": 0.09874765159369465,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.11790685933573078,
+          0.2171006730370851
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.73403701985762,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0047607421875,
+        "holm_family_size": 26
+      }
+    }
+  },
+  "official_support_mechanism_comparisons": {
+    "ultraboneudf_raw": {
+      "same_completed_implicit_fit": true,
+      "candidate_gate": "utility_gate",
+      "control_gate": "set_transformer_gate",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.47720301723548786,
+        "sd_paired_reduction_mm": 0.28774398451984456,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.33913539598113424,
+          0.6294341165117653
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 1.658429169359671,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0009765625,
+        "holm_family_size": 4
+      },
+      "mean_coverage_change": 0.0021443567620276494,
+      "specimens_with_higher_coverage": 10,
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0021443567620276494,
+        "sd_paired_coverage_gain": 0.00284442699237587,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0007289137842771418,
+          0.003597779177431665
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0135498046875,
+        "standardized_paired_effect_dz": 0.7538800495760056,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.05419921875,
+        "holm_family_size": 4
+      }
+    },
+    "ultraboneudf_set_transformer_selected": {
+      "same_completed_implicit_fit": true,
+      "candidate_gate": "utility_gate",
+      "control_gate": "set_transformer_gate",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.3434505762053263,
+        "sd_paired_reduction_mm": 0.2371742080210271,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.22870787404189194,
+          0.4673322490857864
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 1.4480941206510831,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0009765625,
+        "holm_family_size": 4
+      },
+      "mean_coverage_change": 0.0003774942292189752,
+      "specimens_with_higher_coverage": 10,
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0003774942292189752,
+        "sd_paired_coverage_gain": 0.001483449789459858,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.0004573617771239675,
+          0.001010005117157854
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.3809814453125,
+        "standardized_paired_effect_dz": 0.25447051319237807,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.5458984375,
+        "holm_family_size": 4
+      }
+    },
+    "funsr_raw": {
+      "same_completed_implicit_fit": true,
+      "candidate_gate": "utility_gate",
+      "control_gate": "set_transformer_gate",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.49436759516077305,
+        "sd_paired_reduction_mm": 0.2346603965855476,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.3725399391665549,
+          0.6101995128550888
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 2.106736383105646,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0009765625,
+        "holm_family_size": 4
+      },
+      "mean_coverage_change": 0.002764172669159043,
+      "specimens_with_higher_coverage": 11,
+      "paired_coverage": {
+        "mean_coverage_gain": 0.002764172669159043,
+        "sd_paired_coverage_gain": 0.0037592206087269384,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0008497078085191683,
+          0.00464965085689682
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0159912109375,
+        "standardized_paired_effect_dz": 0.7353047232030182,
+        "specimens_improved": 11,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.05419921875,
+        "holm_family_size": 4
+      }
+    },
+    "funsr_set_transformer_selected": {
+      "same_completed_implicit_fit": true,
+      "candidate_gate": "utility_gate",
+      "control_gate": "set_transformer_gate",
+      "independent_unit": "specimen",
+      "n_specimens": 14,
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.4092465712372987,
+        "sd_paired_reduction_mm": 0.2174414494357468,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.30071598126180976,
+          0.5203088390799763
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+        "standardized_paired_effect_dz": 1.8821000885492607,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0009765625,
+        "holm_family_size": 4
+      },
+      "mean_coverage_change": 0.0008976754400073743,
+      "specimens_with_higher_coverage": 10,
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0008976754400073743,
+        "sd_paired_coverage_gain": 0.0028616069262001743,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.0006492772066158203,
+          0.0022410328717291706
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.27294921875,
+        "standardized_paired_effect_dz": 0.31369627735678063,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.5458984375,
+        "holm_family_size": 4
+      }
+    }
+  },
+  "paired_coverage_effects": {
+    "risk_set_transformer_capped_8_posterior_coverage_vs_raw": {
+      "mean_coverage_gain": -0.016910727143876012,
+      "sd_paired_coverage_gain": 0.014811509432753998,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.02479953365514037,
+        -0.00991527654006203
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.000244140625,
+      "standardized_paired_effect_dz": -1.1417288170832764,
+      "specimens_improved": 1,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.002685546875,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_pfad_selection": {
+      "mean_coverage_gain": 0.005490740588853698,
+      "sd_paired_coverage_gain": 0.011471428772206551,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.0007452463737090702,
+        0.010698083270973956
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.097412109375,
+      "standardized_paired_effect_dz": 0.47864487483519835,
+      "specimens_improved": 10,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.58447265625,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_set_transformer": {
+      "mean_coverage_gain": 0.007003332072665046,
+      "sd_paired_coverage_gain": 0.01165501057131697,
+      "bootstrap_specimen_percentile_95_interval": [
+        0.0007723160959540567,
+        0.012426102912828712
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0457763671875,
+      "standardized_paired_effect_dz": 0.6008859477056396,
+      "specimens_improved": 12,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.4119873046875,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8": {
+      "mean_coverage_gain": 0.006328712920653877,
+      "sd_paired_coverage_gain": 0.0033736762507402735,
+      "bootstrap_specimen_percentile_95_interval": [
+        0.004651078032698018,
+        0.008058509355876766
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 1.8759099718786563,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_uniform_coverage": {
+      "mean_coverage_gain": 0.00017208925051735515,
+      "sd_paired_coverage_gain": 0.002718553548952679,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.001253699732264979,
+        0.0014963322947076382
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.814453125,
+      "standardized_paired_effect_dz": 0.06330176964277655,
+      "specimens_improved": 8,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary_posterior_coverage": {
+      "mean_coverage_gain": 0.0012721806221160767,
+      "sd_paired_coverage_gain": 0.010596681004584071,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.003992914783865904,
+        0.006760563624808261
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.65966796875,
+      "standardized_paired_effect_dz": 0.12005463046077708,
+      "specimens_improved": 7,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8_posterior_coverage": {
+      "mean_coverage_gain": -0.0035797230153356324,
+      "sd_paired_coverage_gain": 0.005830457369985067,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.006753946147206296,
+        -0.0008351998718360482
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0262451171875,
+      "standardized_paired_effect_dz": -0.6139695032784025,
+      "specimens_improved": 3,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.262451171875,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_sor_count_matched": {
+      "mean_coverage_gain": 0.04297822030527716,
+      "sd_paired_coverage_gain": 0.017690041781896627,
+      "bootstrap_specimen_percentile_95_interval": [
+        0.03465724226855441,
+        0.05258234018947899
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 2.429514912127544,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_plane_count_matched": {
+      "mean_coverage_gain": 0.024246819489229608,
+      "sd_paired_coverage_gain": 0.011790371788210562,
+      "bootstrap_specimen_percentile_95_interval": [
+        0.018882803460880428,
+        0.030681542560810852
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+      "standardized_paired_effect_dz": 2.05649320689569,
+      "specimens_improved": 14,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.001708984375,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_capped_8_posterior_coverage_random_count_matched": {
+      "mean_coverage_gain": -0.005345602627198409,
+      "sd_paired_coverage_gain": 0.011102548206487548,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.011161415504592216,
+        4.647686721930972e-05
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0982666015625,
+      "standardized_paired_effect_dz": -0.48147529087735147,
+      "specimens_improved": 5,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.58447265625,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary_uniform_coverage": {
+      "mean_coverage_gain": -6.206440793660966e-05,
+      "sd_paired_coverage_gain": 0.011056466275453921,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.005986448059857738,
+        0.005241576750194815
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.9844970703125,
+      "standardized_paired_effect_dz": -0.005613403630995258,
+      "specimens_improved": 8,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8_uniform_coverage": {
+      "mean_coverage_gain": -0.0034015391296465963,
+      "sd_paired_coverage_gain": 0.006828670429691849,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.0070474135853330335,
+        -0.00012491951161285527
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.076904296875,
+      "standardized_paired_effect_dz": -0.4981261234773186,
+      "specimens_improved": 5,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.538330078125,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_set_transformer_binary": {
+      "mean_coverage_gain": 0.00788445839812745,
+      "sd_paired_coverage_gain": 0.01449531937107347,
+      "bootstrap_specimen_percentile_95_interval": [
+        0.0007847295764170626,
+        0.015440877053807497
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.0628662109375,
+      "standardized_paired_effect_dz": 0.5439313337146262,
+      "specimens_improved": 9,
+      "n_specimens": 14,
+      "holm_adjusted_p": 0.5029296875,
+      "holm_family_size": 14
+    },
+    "risk_set_transformer_capped_8_posterior_coverage_vs_risk_capped_8": {
+      "mean_coverage_gain": 0.00016310172620742636,
+      "sd_paired_coverage_gain": 0.006789772627129372,
+      "bootstrap_specimen_percentile_95_interval": [
+        -0.0033714259300468984,
+        0.003502264599227144
+      ],
+      "exact_paired_sign_flip_two_sided_p": 0.92578125,
+      "standardized_paired_effect_dz": 0.02402167718484907,
+      "specimens_improved": 7,
+      "n_specimens": 14,
+      "holm_adjusted_p": 1.0,
+      "holm_family_size": 14
+    }
+  }
+}

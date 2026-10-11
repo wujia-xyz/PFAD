@@ -1,122 +1,97 @@
-# PFAD
+# Geometric Utility Distillation
 
-**Privileged First-Arrival Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound**
+**Geometric Utility Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound**
 
-PFAD selects cortical surface support from tracked ultrasound sweeps. CT geometry supplies supervision on training specimens. At reconstruction, a compact student combines query context with evidence from other sweeps, ranks candidates within each record, and applies bounded depth correction before constructing an open surface.
+This repository provides the implementation, trained models and experimental results for geometric utility distillation. A bounded distance target transfers CT geometry into a Set Transformer during training. At inference, the model estimates observation utility from tracked ultrasound, and utility-weighted spatial coverage selects observations under sweep quotas to reconstruct an open bone surface.
 
-This repository accompanies the manuscript and provides the implementation, specimen splits, frozen policies, study results, and scripts for reproducing the experiments.
+![Geometric utility distillation](assets/geometric_utility_method.png)
 
-![PFAD overview](assets/pfad_overview.png)
+## Results
+
+The study evaluates 42 lower-limb cases from 14 UltraBones100k specimens and 15 Hip cases from five UltraBonesHip specimens, using leave-one-specimen-out evaluation. Surface Chamfer-L1 distance is reported in millimeters; lower is better.
+
+| Method | Lower limb | Hip |
+|---|---:|---:|
+| Raw observations | 1.921 | 8.267 |
+| Statistical outlier removal | 1.816 | 5.142 |
+| Plane ranking | 1.726 | 7.003 |
+| Random selection | 1.880 | 7.730 |
+| UltraBoneUDF | 1.252 | 4.883 |
+| FUNSR | 1.641 | 4.973 |
+| RoCoSDF | - | 8.101 |
+| **Geometric utility distillation** | **1.074** | **3.509** |
+
+Geometric selectors use the same per-sweep counts as our method. The official implicit reconstruction methods fit the same utility-selected observations. Case results, specimen summaries and paired statistics are available in [paper_results/hip](paper_results/hip) and [paper_results/lower_limb](paper_results/lower_limb), including target, loss, spatial-selection and tracking ablations.
 
 ## Installation
 
-Python 3.10 is recommended for the complete reconstruction and registration workflow. Install the PyTorch build appropriate for your CPU or GPU, then install PFAD from this directory:
+Use Python 3.10 or later. Install the PyTorch build for your device, then install the package:
 
 ```bash
 git clone https://github.com/wujia-xyz/PFAD.git
 cd PFAD
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -e '.[geometry,test]'
-python -m pytest -q
-pfad --help
+python -m pip install -e '.[geometry,hip]'
 ```
 
-The `geometry` extra supplies Open3D. The model and feature tests also work with `pip install -e '.[test]'`. See [the tested environments](docs/ENVIRONMENT.md) for the versions used in the study and release checks.
+On Windows, activate the environment with `.venv\Scripts\Activate.ps1`. Spatial selection uses a C++17 compiler on Linux or the configured WSL distribution on Windows. [Environment setup](docs/ENVIRONMENT.md) gives the study software versions and dependencies for the official reconstruction methods.
 
-## Run a released model
+## Data and pretrained models
 
-The study uses the lower-limb release of [UltraBones100k](https://github.com/luohwu/UltraBones100k). Its released response masks and tracking records are the inputs to PFAD. Download one specimen for a small example:
+Download [UltraBones100k](https://huggingface.co/datasets/luohwu/UltraBones100k) and [UltraBonesHip](https://huggingface.co/datasets/luohwu/UltraBonesHip), then follow [data preparation](docs/DATA.md) to generate ultrasound feature archives.
+
+The repository includes continuous-utility and hard-target models for all 19 outer folds, together with their geometric and spatial policies:
+
+| Cohort | Continuous utility | Hard target |
+|---|---|---|
+| Hip: five specimens | [checkpoints/hip_utility](checkpoints/hip_utility) | [checkpoints/hip_hard](checkpoints/hip_hard) |
+| Lower limb: 14 specimens | [checkpoints/lower_limb_utility](checkpoints/lower_limb_utility) | [checkpoints/lower_limb_hard](checkpoints/lower_limb_hard) |
+
+Each fold directory names the excluded specimen. Select that specimen's checkpoint for the reported held-out evaluation.
+
+## Reconstruct a bone surface
+
+With a prepared Hip feature archive, run:
 
 ```bash
-python scripts/prepare_ultrabones_subset.py --specimen specimen01 --anatomy foot
-python scripts/fetch_release.py models
-pfad anchor \
-  --dataset-root data/UltraBones100k \
-  --specimen specimen01 --anatomy foot \
-  --output outputs/specimen01_foot_features.npz
-python scripts/infer.py \
-  --features outputs/specimen01_foot_features.npz \
-  --fold specimen01 \
-  --output outputs/specimen01_foot_prediction.npz \
-  --mesh outputs/specimen01_foot.ply
+python scripts/infer_geometric_utility.py \
+  --features results/pfad_hip/features/specimen00_left_femur.npz \
+  --checkpoint checkpoints/hip_utility/specimen00/model.pt \
+  --policy checkpoints/hip_utility/specimen00/geometric_policy.json \
+  --spatial-policy checkpoints/hip_utility/specimen00/spatial_policy.json \
+  --output outputs/specimen00_left_femur_utility.npz \
+  --mesh outputs/specimen00_left_femur_utility.ply
 ```
 
-The `specimen01` model excludes specimen01 from fitting. Inference consumes the feature archive and the released model; it does not load a CT model. The saved `.ply` is an open surface in the tracked coordinate system, with distances in millimeters.
+The command predicts utility, selects observations and exports an open surface in the tracked coordinate system. Its inputs are the ultrasound feature archive, model and two policies. Use `--device cuda:0` for GPU prediction or the default CPU setting. On Windows, `--wsl-distribution` selects the distribution used by the spatial helper.
 
-For an existing dataset, pass its root to `pfad anchor`. The experiment runners also accept the `PFAD_DATA_ROOT` environment variable. [Data preparation](docs/DATA.md) describes the required files, provenance, and directory layout.
+For lower-limb inference, use a feature archive from `results/first_arrival_refinement/rebuild_v2/features/` and the matching fold under `checkpoints/lower_limb_utility/`.
 
-## Reproduce the paper
+## Training, comparisons and figures
 
-Run commands from the repository root. The full study contains 14 specimens and three anatomies, evaluated by leaving each specimen out of model fitting and policy selection.
+The [reproduction guide](docs/REPRODUCIBILITY.md) covers feature preparation, nested training, official UltraBoneUDF/FUNSR/RoCoSDF comparisons and tracking sensitivity. [Implementation details](docs/IMPLEMENTATION.md) describe the features, model, selection objective and theoretical bounds.
+
+Figures and comparison tables can be generated directly from the packaged measurements:
 
 ```bash
-# Prepare ultrasound features and separate CT teacher archives for all cases.
-python scripts/prepare_ultrabones_subset.py
-python scripts/reproduce.py prepare
-
-# Train outer models and select each policy using inner cross-validation.
-python scripts/reproduce.py train --device cuda
-
-# Reconstruct and evaluate frozen point sets and open surfaces.
-python scripts/reproduce.py evaluate
+python scripts/manuscript/tmi_heads_only/generate_geometric_selection_figures.py --saved
+python scripts/manuscript/tmi_heads_only/generate_tracking_sensitivity.py --saved
 ```
 
-The released original predictions support exact replay of the primary geometry results without retraining:
-
-```bash
-python scripts/fetch_release.py predictions
-python scripts/reproduce.py evaluate --specimen specimen01 --anatomy foot
-```
-
-The [reproducibility guide](docs/REPRODUCIBILITY.md) covers the learned comparator, acquisition sensitivity, registration, original predictions, and the distinction between primary predictions and saved PFAD refits.
-
-| Experiment | Entry point |
-|---|---|
-| Primary PFAD training and evaluation | `scripts/reproduce.py train` and `evaluate` |
-| Nested Set Transformer comparator | `scripts/reproduce.py comparator` |
-| Query-context ablations and additional seeds | `scripts/audits/pfad_tmi_revision/run_context_ablation.py` |
-| Sweep, frame, and pose sensitivity | `scripts/reproduce.py sensitivity` |
-| Retrospective rigid registration | `scripts/reproduce.py registration` |
-| Acquisition sensitivity figure | `scripts/reproduce.py plot` |
-| Stored point and surface comparison | `scripts/report_results.py` |
-
-Use `--dry-run` with `reproduce.py` to inspect the commands before execution. The complete training and sensitivity experiments require the complete prepared cohort; a small example does not produce a paper-wide aggregate.
-
-## Results and artifacts
-
-The repository includes specimen-level results and the full acquisition summary in [`paper_results/`](paper_results). Versioned [study artifacts](https://github.com/wujia-xyz/PFAD/releases/tag/v1.0.0) provide:
-
-- **Models:** 14 saved PFAD refits and 14 selected outer Set Transformer checkpoints, with their policies and fitting records.
-- **Original predictions:** the 42 frozen PFAD prediction archives used for the primary point and surface results.
-- **Results:** the complete case metrics for acquisition sensitivity and the completed primary and registration analyses.
-
-`scripts/fetch_release.py` checks the archive and extracted file hashes against the committed manifest. The data preparation script obtains the original dataset from its authors; dataset ZIPs are not stored in this repository.
-
-The two learned models have close observed mean geometry. PFAD has 15,203 parameters and the Set Transformer comparator has 181,379. Acquisition sensitivity is evaluated on point sets with models and policies held fixed. The registration experiment measures recovery of the released alignment under imposed perturbations. Consult the manuscript and result files for the comparison scope and statistical analysis.
-
-Detailed feature definitions, model dimensions, normalization, and numerical settings are documented in [IMPLEMENTATION.md](docs/IMPLEMENTATION.md).
-
-## Repository layout
+Outputs are written to `results/paper_figures/`. Add `--tables-only` to the first command to export `methods.csv` and `paired_effects.csv`.
 
 ```text
-src/pfad/                 Core reconstruction implementation and command line
-src/pfad_tcsvt/           Learned comparator and acquisition perturbations
-scripts/                 Data, training, inference, evaluation, and plotting
-configs/                 Frozen experimental protocols
-paper_results/           Specimen-level results, policies, and release hashes
-tests/                   Model, masking, perturbation, and aggregation checks
-third_party/             Attributed Set Transformer reference module
-docs/                    Data, implementation, and reproduction instructions
+checkpoints/       Continuous-utility and hard-target models with policies
+configs/pfad/      Training, selection and comparison configurations
+paper_results/     Case measurements, specimen statistics and support masks
+scripts/           Preparation, training, inference, evaluation and plotting
+src/               Reconstruction and learned-model implementation
+docs/              Data, environment and reproduction guides
 ```
 
-## Citation
+## Citation and licenses
 
-Use **Cite this repository** on GitHub or the supplied [`CITATION.cff`](CITATION.cff) to cite this version of the software. The accompanying manuscript is titled *Privileged First-Arrival Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound*. Publication metadata will be added when available.
+The accompanying manuscript is *Geometric Utility Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound*. Software citation metadata is provided in [CITATION.cff](CITATION.cff).
 
-## License and dependencies
-
-We use [UltraBones100k](https://github.com/luohwu/UltraBones100k), compare with an adapted [Set Transformer](https://github.com/juho-lee/set_transformer), and evaluate compatibility with [UltraBoneUDF](https://github.com/luohwu/UltraBoneUDF). Their authors retain the rights to their respective work. PFAD code is released under the [MIT License](LICENSE); dataset-derived material and third-party components are described in [NOTICE.md](NOTICE.md).
-
-For reproducibility questions, please use GitHub Issues.
+PFAD code is released under the [MIT License](LICENSE). [NOTICE.md](NOTICE.md) credits UltraBones100k, UltraBonesHip, Set Transformer, UltraBoneUDF, FUNSR and RoCoSDF and identifies the licenses for dataset-derived material and third-party components.

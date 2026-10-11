@@ -1,0 +1,72 @@
+{
+  "base_config": "configs/pfad/ultrabones_hip.json",
+  "policy_config": "configs/pfad/capped_geometric_risk.json",
+  "output_root": "results/pfad_hip/capped_posterior_coverage",
+  "methods": [
+    "risk_capped_2",
+    "risk_capped_8",
+    "risk_capped_8_mse",
+    "risk_set_transformer_capped_8"
+  ],
+  "primary_source": "risk_capped_8",
+  "additional_control_budgets": [
+    "risk_set_transformer_capped_8_posterior_coverage"
+  ],
+  "additional_comparisons": {
+    "risk_set_transformer_capped_8_posterior_coverage": [
+      "risk_set_transformer_capped_8",
+      "risk_set_transformer_capped_8_uniform_coverage",
+      "risk_set_transformer_geometric_policy_posterior_coverage",
+      "set_transformer_geometric_policy_posterior_coverage",
+      "risk_capped_8_posterior_coverage",
+      "raw",
+      "risk_set_transformer_capped_8_posterior_coverage_sor_count_matched",
+      "risk_set_transformer_capped_8_posterior_coverage_plane_count_matched",
+      "risk_set_transformer_capped_8_posterior_coverage_random_count_matched"
+    ]
+  },
+  "hypothesis": "Clipped continuous geometric utility with physical spatial coverage; same-loss architecture and MSE/tolerance controls isolate its contribution",
+  "voxel_mm": 1.0,
+  "radii_mm": [
+    1.0,
+    2.0,
+    4.0
+  ],
+  "confidence_weights": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "operators": [
+    "posterior",
+    "uniform"
+  ],
+  "uniform_ablation": "same radius and confidence weight selected for posterior coverage; omit the voxel posterior weights only",
+  "workers": 4,
+  "reference_neighbours": 16,
+  "runtime_distribution": "Ubuntu",
+  "engine": ".cache/pfad_posterior_coverage",
+  "engine_source": "scripts/pfad_posterior_coverage.cpp",
+  "inner_criterion": "same training-only macro point Chamfer as geometric policy; identity included",
+  "reuse_evaluation_root": "results/pfad_hip/capped_geometric_risk/evaluation",
+  "reuse_prediction_roots": {
+    "risk_binary_geometric_policy": "results/pfad_hip/geometric_policy/predictions/risk_binary_geometric_policy",
+    "set_transformer_geometric_policy": "results/pfad_hip/geometric_policy/predictions/set_transformer_geometric_policy",
+    "pfad_geometric_policy": "results/pfad_hip/geometric_policy/predictions/pfad_geometric_policy",
+    "risk_set_transformer_geometric_policy": "results/pfad_hip/geometric_policy/predictions/risk_set_transformer_geometric_policy",
+    "risk_binary_geometric_policy_sor_count_matched": "results/pfad_hip/geometric_policy/predictions/risk_binary_geometric_policy_sor_count_matched",
+    "risk_binary_geometric_policy_plane_count_matched": "results/pfad_hip/geometric_policy/predictions/risk_binary_geometric_policy_plane_count_matched",
+    "risk_binary_geometric_policy_random_count_matched": "results/pfad_hip/geometric_policy/predictions/risk_binary_geometric_policy_random_count_matched",
+    "risk_capped_2": "results/pfad_hip/capped_geometric_risk/predictions/risk_capped_2",
+    "risk_capped_8": "results/pfad_hip/capped_geometric_risk/predictions/risk_capped_8",
+    "risk_capped_8_mse": "results/pfad_hip/capped_geometric_risk/predictions/risk_capped_8_mse",
+    "risk_set_transformer_capped_8": "results/pfad_hip/capped_geometric_risk/predictions/risk_set_transformer_capped_8",
+    "risk_binary_geometric_policy_posterior_coverage": "results/pfad_hip/posterior_coverage/predictions/risk_binary_geometric_policy_posterior_coverage",
+    "set_transformer_geometric_policy_posterior_coverage": "results/pfad_hip/posterior_coverage/predictions/set_transformer_geometric_policy_posterior_coverage"
+  },
+  "coordinates": "unchanged ultrasound observations",
+  "new_model_training": false,
+  "test_CT_used_for_selection": false,
+  "reuse_graph_root": "results/pfad_hip/posterior_coverage/graphs",
+  "wait_for": "results/pfad_hip/capped_geometric_risk/evaluation/summary.json"
+}

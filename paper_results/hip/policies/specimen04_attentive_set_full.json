@@ -1,0 +1,386 @@
+{
+  "held_out": "specimen04",
+  "variant": "attentive_set",
+  "training_specimens": [
+    "specimen00",
+    "specimen01",
+    "specimen02",
+    "specimen03"
+  ],
+  "inner_split": "leave_one_training_specimen_out",
+  "criterion": "equal-weight anatomy F1 within specimen, then specimen mean",
+  "selected": {
+    "score": "factor",
+    "threshold": 0.25,
+    "minimum_record_retention": 0.25,
+    "specimen_macro_joint_f1": 0.65588547737078,
+    "mean_retained_fraction": 0.502372572793719
+  },
+  "candidates": [
+    {
+      "score": "anatomy",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.5662807809891568,
+      "mean_retained_fraction": 0.946630580662858
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.5657045707550684,
+      "mean_retained_fraction": 0.9475678829867212
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.5616414736534981,
+      "mean_retained_fraction": 0.9552462310051967
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5553504015012302,
+      "mean_retained_fraction": 0.97026529664446
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.569627640053625,
+      "mean_retained_fraction": 0.9353839477169119
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.5689598262127515,
+      "mean_retained_fraction": 0.9364551503727557
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.5644842936467601,
+      "mean_retained_fraction": 0.9453833376630275
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5574459644353701,
+      "mean_retained_fraction": 0.9632174831878366
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.5731950980017103,
+      "mean_retained_fraction": 0.9229849857294931
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.5724556841109968,
+      "mean_retained_fraction": 0.9241808542116634
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.5675456631037717,
+      "mean_retained_fraction": 0.9346702127232777
+    },
+    {
+      "score": "anatomy",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5592485043329841,
+      "mean_retained_fraction": 0.9561393647819837
+    },
+    {
+      "score": "surface",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6553418545958024,
+      "mean_retained_fraction": 0.5046116269741646
+    },
+    {
+      "score": "surface",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6533788187572412,
+      "mean_retained_fraction": 0.5817180701264405
+    },
+    {
+      "score": "surface",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6178941560913123,
+      "mean_retained_fraction": 0.7680874244103784
+    },
+    {
+      "score": "surface",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5801146732922452,
+      "mean_retained_fraction": 0.9052226788367239
+    },
+    {
+      "score": "surface",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6325819111241483,
+      "mean_retained_fraction": 0.4340027031436369
+    },
+    {
+      "score": "surface",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.646885052066203,
+      "mean_retained_fraction": 0.5523660641669844
+    },
+    {
+      "score": "surface",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6191835913334045,
+      "mean_retained_fraction": 0.7619526398259143
+    },
+    {
+      "score": "surface",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5807894651918302,
+      "mean_retained_fraction": 0.902452490439089
+    },
+    {
+      "score": "surface",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.5930813302716098,
+      "mean_retained_fraction": 0.3556284356798875
+    },
+    {
+      "score": "surface",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6425804843085008,
+      "mean_retained_fraction": 0.5246268218046372
+    },
+    {
+      "score": "surface",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6209425110968178,
+      "mean_retained_fraction": 0.7552280870046043
+    },
+    {
+      "score": "surface",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5813811077643356,
+      "mean_retained_fraction": 0.900401806308832
+    },
+    {
+      "score": "joint",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6545131079739203,
+      "mean_retained_fraction": 0.5022778095020273
+    },
+    {
+      "score": "joint",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6531627378270385,
+      "mean_retained_fraction": 0.5806507562482487
+    },
+    {
+      "score": "joint",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6178600615155568,
+      "mean_retained_fraction": 0.7676778306064155
+    },
+    {
+      "score": "joint",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5801476169025416,
+      "mean_retained_fraction": 0.9048860051418001
+    },
+    {
+      "score": "joint",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6319526699053932,
+      "mean_retained_fraction": 0.43248367774787155
+    },
+    {
+      "score": "joint",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6467414440755247,
+      "mean_retained_fraction": 0.551321739327845
+    },
+    {
+      "score": "joint",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6192343230341143,
+      "mean_retained_fraction": 0.761211414674993
+    },
+    {
+      "score": "joint",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5808121621945946,
+      "mean_retained_fraction": 0.902156543400809
+    },
+    {
+      "score": "joint",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.592474993751004,
+      "mean_retained_fraction": 0.3540599917940612
+    },
+    {
+      "score": "joint",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6421653650039588,
+      "mean_retained_fraction": 0.5233604122399477
+    },
+    {
+      "score": "joint",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6209510364082651,
+      "mean_retained_fraction": 0.7547250158268204
+    },
+    {
+      "score": "joint",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5813508144825561,
+      "mean_retained_fraction": 0.9003153106475784
+    },
+    {
+      "score": "factor",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.65588547737078,
+      "mean_retained_fraction": 0.502372572793719
+    },
+    {
+      "score": "factor",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6536618656121073,
+      "mean_retained_fraction": 0.5806010448233163
+    },
+    {
+      "score": "factor",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6177186444665029,
+      "mean_retained_fraction": 0.7679799836114222
+    },
+    {
+      "score": "factor",
+      "threshold": 0.25,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5799893651708156,
+      "mean_retained_fraction": 0.9051478193630831
+    },
+    {
+      "score": "factor",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6328654670455887,
+      "mean_retained_fraction": 0.432510502187734
+    },
+    {
+      "score": "factor",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6471945447231741,
+      "mean_retained_fraction": 0.5522883621629934
+    },
+    {
+      "score": "factor",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6189943627797847,
+      "mean_retained_fraction": 0.7618905801586472
+    },
+    {
+      "score": "factor",
+      "threshold": 0.5,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5806484797242457,
+      "mean_retained_fraction": 0.9024299938097046
+    },
+    {
+      "score": "factor",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.5931235880579538,
+      "mean_retained_fraction": 0.35465201489746145
+    },
+    {
+      "score": "factor",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6429179702143419,
+      "mean_retained_fraction": 0.524504641834705
+    },
+    {
+      "score": "factor",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6207537531879279,
+      "mean_retained_fraction": 0.7552032631376974
+    },
+    {
+      "score": "factor",
+      "threshold": 0.75,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5812360796008924,
+      "mean_retained_fraction": 0.9003971518337869
+    },
+    {
+      "score": "anatomy",
+      "threshold": null,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5662093590810399,
+      "mean_retained_fraction": 0.9001333486219303
+    },
+    {
+      "score": "surface",
+      "threshold": null,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5814856765930001,
+      "mean_retained_fraction": 0.9000994802494239
+    },
+    {
+      "score": "joint",
+      "threshold": null,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5814253088874866,
+      "mean_retained_fraction": 0.9000994802494239
+    },
+    {
+      "score": "factor",
+      "threshold": null,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.5813389688141798,
+      "mean_retained_fraction": 0.9000994802494239
+    }
+  ],
+  "test_CT_used_for_selection": false
+}

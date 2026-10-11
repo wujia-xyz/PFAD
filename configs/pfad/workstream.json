@@ -1,4 +1,47 @@
 {
-  "method": "PFAD",
-  "original_data": "data/UltraBones100k"
+  "method": "Geometric Utility Distillation",
+  "manuscript_title": "Geometric Utility Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound",
+  "public_repository": "https://github.com/wujia-xyz/PFAD",
+  "datasets": {
+    "lower_limb": {
+      "root": "data/UltraBones100k",
+      "specimens": 14,
+      "cases": 42
+    },
+    "hip": {
+      "root": "data/public/UltraBonesHip",
+      "specimens": 5,
+      "cases": 15
+    }
+  },
+  "inference_entry": "scripts/infer_geometric_utility.py",
+  "training_configs": [
+    "configs/pfad/capped_geometric_risk.json",
+    "configs/pfad/lower_limb_geometric_utility.json"
+  ],
+  "selection_configs": [
+    "configs/pfad/capped_posterior_coverage.json",
+    "configs/pfad/lower_limb_posterior_coverage.json"
+  ],
+  "official_comparison_configs": [
+    "configs/pfad/hip_utility_sota.json",
+    "configs/pfad/lower_limb_sota.json",
+    "configs/pfad/hip_rocosdf.json"
+  ],
+  "tracking_config": "configs/pfad/utility_tracking_sensitivity.json",
+  "checkpoints": [
+    "checkpoints/hip_utility",
+    "checkpoints/lower_limb_utility",
+    "checkpoints/hip_hard",
+    "checkpoints/lower_limb_hard"
+  ],
+  "results": [
+    "paper_results/hip",
+    "paper_results/lower_limb"
+  ],
+  "earlier_studies": {
+    "factorized_and_acquisition": "scripts/reproduce.py",
+    "registration": "configs/pfad/registration"
+  },
+  "documentation": "docs/REPRODUCIBILITY.md"
 }

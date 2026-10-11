@@ -1,2 +1,2 @@
-"""Privileged First-Arrival Distillation for tracked ultrasound."""
+"""Geometric utility distillation for tracked ultrasound reconstruction."""
 __version__ = "1.0.2"

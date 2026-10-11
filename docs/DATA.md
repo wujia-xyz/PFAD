@@ -1,13 +1,23 @@
 # Data preparation
 
-The study uses the 14 lower-limb specimens in UltraBones100k: foot, tibia, and fibula, with 42 specimen–anatomy cases and 135 acquisition records. Keep the dataset's specimen and record identifiers unchanged.
+## Cohorts
 
-The upstream dataset and download instructions are available at:
+| Dataset | Specimens | Anatomy cases | Anatomy groups | Local root |
+|---|---:|---:|---|---|
+| [UltraBones100k](https://huggingface.co/datasets/luohwu/UltraBones100k) | 14 | 42 | Foot, tibia, fibula | `data/UltraBones100k` |
+| [UltraBonesHip](https://huggingface.co/datasets/luohwu/UltraBonesHip) | 5 | 15 | Left femur, right femur, pelvis | `data/public/UltraBonesHip` |
 
-- https://github.com/luohwu/UltraBones100k
-- https://huggingface.co/datasets/luohwu/UltraBones100k
+The study uses the released bone-response predictions and calibration for the lower limb, and the released response checkpoint and calibration for Hip. Tracking maps the detected image responses into specimen coordinates. Training and evaluation additionally use the released CT surfaces. [NOTICE.md](../NOTICE.md) provides dataset attribution and licenses.
 
-The dataset is distributed by its authors under CC BY 4.0. Cite the UltraBones100k paper when using it. The PFAD preparation utility reads the specimen ZIPs from Hugging Face and extracts the tracking records, predicted masks, and CT bone meshes needed by this study. It does not download raw ultrasound images or unrelated reconstruction outputs.
+## UltraBones100k
+
+Download and extract the required masks, tracking records and CT meshes:
+
+```bash
+python scripts/prepare_ultrabones_subset.py --output-root data/UltraBones100k
+```
+
+Use repeated `--specimen` and `--anatomy` arguments to select a subset, for example `--specimen specimen01 --anatomy foot`. Preserve the released specimen, anatomy and record names. The preparation code discovers the available records for each case.
 
 ```text
 data/UltraBones100k/
@@ -24,21 +34,34 @@ data/UltraBones100k/
             <timestamp>_label_pred.png
 ```
 
-Record identifiers differ across specimens and anatomies. The software discovers them from the filesystem; do not rename them to make a specimen appear to have the same records as another.
+Generate acquisition features and training targets:
 
 ```bash
-python scripts/prepare_ultrabones_subset.py --output-root data/UltraBones100k
+python scripts/reproduce.py prepare --dataset-root data/UltraBones100k
 ```
 
-The preparation utility supports repeated `--specimen` and `--anatomy` arguments. The full upstream specimen archives are roughly 42 GB in total; the selected extraction stores only the required subset. Network transfer depends on remote ZIP access and caching.
+The output root is `results/first_arrival_refinement/rebuild_v2/`, with ultrasound features in `features/` and CT-derived targets in `teacher_labels/`. To use a dataset stored elsewhere, pass `--dataset-root` or set `PFAD_DATA_ROOT`.
 
-An existing copy can be used without moving it:
+## UltraBonesHip
+
+Download the [released dataset](https://huggingface.co/datasets/luohwu/UltraBonesHip) to `data/public/UltraBonesHip`. Preserve its `specimen00` through `specimen04` directories, CT segmentations, `poses.csv` files and `UltrasoundImages` folders.
+
+Install the official segmentation utilities:
 
 ```bash
-export PFAD_DATA_ROOT=/path/to/UltraBones100k
-python scripts/reproduce.py prepare --specimen specimen01 --anatomy foot
+git clone https://github.com/luohwu/NeuralBoneReg-implementation third_party/NeuralBoneReg
 ```
 
-`prepare` writes CT-free feature archives under `results/first_arrival_refinement/rebuild_v2/features/` and separate CT teacher archives under `teacher_labels/`. Each outer training run opens teacher archives only for its training specimens. Generating a teacher archive does not authorize its use as a held-out input.
+Place the [released response checkpoint](https://huggingface.co/luohwu/UltraBones100k_segmentation/resolve/main/epoch_30_leave_12_out.pth) at `cache/models/epoch_30_leave_12_out.pth`. The dataset root, checkpoint and acquisition grouping are configured in `configs/pfad/ultrabones_hip.json`.
 
-The primary input is the upstream released prediction, not a segmentation model retrained in this repository. The results therefore characterize the PFAD reconstruction stage on that released resource.
+```bash
+python scripts/run_pfad_hip.py prepare --device cuda:0
+```
+
+This command generates bone candidates and cross-sweep feature archives under `results/pfad_hip/features/`. It merges the released axial and coronal acquisitions into left-femur, right-femur and pelvis cases. Add `--specimen specimen00` to prepare one specimen.
+
+## Inference inputs and specimen splits
+
+Each feature archive contains tracked candidate positions, ray geometry, image confidence, sweep evidence and the requested anatomy. The standalone reconstruction command uses this archive with its model and policies, as shown in the [README](../README.md#reconstruct-a-bone-surface).
+
+All anatomies of the held-out specimen are excluded from model training and policy selection. Lower-limb inner validation uses three specimen groups; Hip inner validation holds out each of the four outer-training specimens in turn. Training targets and policy criteria use CT geometry from these training specimens. The checkpoint records its anatomy order and specimen split.

@@ -1,0 +1,72 @@
+{
+  "output_root": "results/pfad_utility_tracking_sensitivity",
+  "hypothesis": "Frozen continuous utility and spatial allocation retain useful support under independent sweep pose errors; compare a fully tuned hard-target Set Transformer and a hard-target field at identical continuous quotas and spatial settings.",
+  "levels": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "replicates": 3,
+  "hip_seed": 20261006,
+  "rotation_translation": "paired rotation angle in degrees and translation norm in mm; one fixed rigid error per sweep about its original query centroid",
+  "quota_policy": "freeze every sweep count at its clean model-selected value; SOR and matched hard fields use continuous-model counts",
+  "depth_and_image_confidence": "preserved",
+  "feature_policy": "recompute ultrasound source neighborhoods and query context from perturbed rays",
+  "reference": "original unperturbed visible CT interfaces, loaded only after predictions have been frozen",
+  "surface_sample_points": 50000,
+  "surface_sample_seed": 260831,
+  "models_retrained": false,
+  "policies_reselected": false,
+  "device": "cpu",
+  "workers": 2,
+  "threads_per_worker": 2,
+  "primary_method": "utility_spatial",
+  "controls": [
+    "sor_count_matched",
+    "hard_spatial",
+    "hard_matched"
+  ],
+  "cohorts": {
+    "hip": {
+      "base_config": "configs/pfad/ultrabones_hip.json",
+      "utility_model_config": "configs/pfad/capped_geometric_risk.json",
+      "utility_spatial_config": "configs/pfad/capped_posterior_coverage.json",
+      "hard_model_config": "configs/pfad/geometric_risk_nested_policy.json",
+      "utility_geometry_policy": "checkpoints/hip_utility/{specimen}/geometric_policy.json",
+      "hard_geometry_policy": "checkpoints/hip_hard/{specimen}/geometric_policy.json",
+      "utility_spatial_policy": "checkpoints/hip_utility/{specimen}/spatial_policy.json",
+      "hard_spatial_policy": "checkpoints/hip_hard/{specimen}/spatial_policy.json",
+      "utility_field_root": "paper_results/hip/geometric_utility/predictions",
+      "hard_field_root": "paper_results/hip/geometric_utility/hard_predictions",
+      "utility_mask_root": "paper_results/hip/geometric_utility/predictions",
+      "hard_mask_root": "paper_results/hip/geometric_utility/hard_predictions",
+      "clean_evaluation_root": "paper_results/hip/geometric_utility/case_metrics",
+      "clean_utility_method": "risk_set_transformer_capped_8_posterior_coverage",
+      "clean_hard_method": "risk_set_transformer_geometric_policy_posterior_coverage",
+      "utility_checkpoint_root": "checkpoints/hip_utility",
+      "hard_checkpoint_root": "checkpoints/hip_hard"
+    },
+    "lower_limb": {
+      "base_config": "configs/pfad/lower_limb_utility_base.json",
+      "utility_model_config": "configs/pfad/lower_limb_geometric_utility.json",
+      "utility_spatial_config": "configs/pfad/lower_limb_posterior_coverage.json",
+      "hard_model_config": "configs/pfad/lower_limb_geometric_utility.json",
+      "utility_geometry_policy": "checkpoints/lower_limb_utility/{specimen}/geometric_policy.json",
+      "hard_geometry_policy": "checkpoints/lower_limb_hard/{specimen}/geometric_policy.json",
+      "utility_spatial_policy": "checkpoints/lower_limb_utility/{specimen}/spatial_policy.json",
+      "hard_spatial_policy": "checkpoints/lower_limb_hard/{specimen}/spatial_policy.json",
+      "utility_field_root": "paper_results/lower_limb/geometric_utility/predictions",
+      "hard_field_root": "paper_results/lower_limb/geometric_utility/hard_predictions",
+      "utility_mask_root": "paper_results/lower_limb/geometric_utility/predictions",
+      "hard_mask_root": "paper_results/lower_limb/geometric_utility/hard_predictions",
+      "clean_evaluation_root": "paper_results/lower_limb/geometric_utility/case_metrics",
+      "clean_utility_method": "risk_set_transformer_capped_8_posterior_coverage",
+      "clean_hard_method": "risk_set_transformer_binary_posterior_coverage",
+      "raw_ray_root": "results/pfad_utility_tracking_sensitivity/lower_limb/raw_rays",
+      "utility_checkpoint_root": "checkpoints/lower_limb_utility",
+      "hard_checkpoint_root": "checkpoints/lower_limb_hard",
+      "pose_transform_root": "paper_results/lower_limb/tracking_transforms"
+    }
+  },
+  "statistical_family": "Per cohort and endpoint: nine pose contrasts (three levels by SOR, native hard, matched hard) plus the first clean matched-hard allocation contrast; stored pose resamples are retained."
+}

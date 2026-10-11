@@ -1,0 +1,846 @@
+{
+  "independent_unit": "specimen",
+  "n_independent": 14,
+  "replicates": 3,
+  "levels": [
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "quota_policy": "freeze every sweep count at its clean model-selected value; SOR and matched hard fields use continuous-model counts",
+  "model_fitted": false,
+  "policy_reselected": false,
+  "methods": {
+    "0.0": {
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 1.92063515824878,
+          "sd": 0.6616692287579715
+        },
+        "hd95_mm": {
+          "mean": 14.991516593001995,
+          "sd": 6.134022206060158
+        },
+        "fscore_1mm": {
+          "mean": 0.7346798409846983,
+          "sd": 0.10278562823131296
+        },
+        "coverage_1mm": {
+          "mean": 0.8361652345314885,
+          "sd": 0.10324951843703134
+        },
+        "normal_consistency": {
+          "mean": 0.8564801454288353,
+          "sd": 0.02051930006968727
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "utility_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.0736201244986527,
+          "sd": 0.5089587743191333
+        },
+        "hd95_mm": {
+          "mean": 4.78570130256442,
+          "sd": 4.784487751232309
+        },
+        "fscore_1mm": {
+          "mean": 0.7648990941119254,
+          "sd": 0.10544573097244524
+        },
+        "coverage_1mm": {
+          "mean": 0.8192545073876124,
+          "sd": 0.10587789577658904
+        },
+        "normal_consistency": {
+          "mean": 0.887651753099511,
+          "sd": 0.018774020330174952
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "hard_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.0638832980406991,
+          "sd": 0.5134553071386049
+        },
+        "hd95_mm": {
+          "mean": 3.9427451416112222,
+          "sd": 2.674996340456246
+        },
+        "fscore_1mm": {
+          "mean": 0.7677568686345444,
+          "sd": 0.10496528614679698
+        },
+        "coverage_1mm": {
+          "mean": 0.8179823267654963,
+          "sd": 0.10522551317725677
+        },
+        "normal_consistency": {
+          "mean": 0.889320224512748,
+          "sd": 0.018906680569520495
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.0483171274249445
+        }
+      },
+      "hard_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.0734361488301862,
+          "sd": 0.5309855262623723
+        },
+        "hd95_mm": {
+          "mean": 4.714649759179359,
+          "sd": 4.6552581331310074
+        },
+        "fscore_1mm": {
+          "mean": 0.7671737616841555,
+          "sd": 0.10657174600267943
+        },
+        "coverage_1mm": {
+          "mean": 0.8165281688115812,
+          "sd": 0.10821689605240312
+        },
+        "normal_consistency": {
+          "mean": 0.8896477937972301,
+          "sd": 0.019053783072597072
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      },
+      "sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.8158578417873343,
+          "sd": 0.7650183668204871
+        },
+        "hd95_mm": {
+          "mean": 12.13780504896854,
+          "sd": 5.66040881250787
+        },
+        "fscore_1mm": {
+          "mean": 0.7385142149435426,
+          "sd": 0.10678461240215975
+        },
+        "coverage_1mm": {
+          "mean": 0.7762762870823351,
+          "sd": 0.10548998148157937
+        },
+        "normal_consistency": {
+          "mean": 0.868277422591303,
+          "sd": 0.025540471728837222
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.0355953786329795
+        }
+      }
+    },
+    "0.5": {
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 1.9772104117790446,
+          "sd": 0.6478859283946711
+        },
+        "hd95_mm": {
+          "mean": 15.13154916497606,
+          "sd": 6.087403766508373
+        },
+        "fscore_1mm": {
+          "mean": 0.6955981409848647,
+          "sd": 0.08488413055651951
+        },
+        "coverage_1mm": {
+          "mean": 0.8372099954446988,
+          "sd": 0.08848128868348307
+        },
+        "normal_consistency": {
+          "mean": 0.8230297085028987,
+          "sd": 0.017701906878014033
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "utility_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.1323343049563823,
+          "sd": 0.491965233374017
+        },
+        "hd95_mm": {
+          "mean": 4.952529583852071,
+          "sd": 3.766256306713249
+        },
+        "fscore_1mm": {
+          "mean": 0.7267025103080773,
+          "sd": 0.08612954987675013
+        },
+        "coverage_1mm": {
+          "mean": 0.8184762571625291,
+          "sd": 0.09214629192255434
+        },
+        "normal_consistency": {
+          "mean": 0.8497569258534508,
+          "sd": 0.01734683908898423
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "hard_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.1254388553883057,
+          "sd": 0.49837306811015086
+        },
+        "hd95_mm": {
+          "mean": 4.461913028109012,
+          "sd": 2.9423490967074426
+        },
+        "fscore_1mm": {
+          "mean": 0.7300000015438778,
+          "sd": 0.08611337386184888
+        },
+        "coverage_1mm": {
+          "mean": 0.8176401232082634,
+          "sd": 0.09207399759773696
+        },
+        "normal_consistency": {
+          "mean": 0.8513661321659579,
+          "sd": 0.017172419471408892
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.04831712742494451
+        }
+      },
+      "hard_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.135257729408154,
+          "sd": 0.5122994381200502
+        },
+        "hd95_mm": {
+          "mean": 4.786978568991623,
+          "sd": 3.8059014289646704
+        },
+        "fscore_1mm": {
+          "mean": 0.7303683448987373,
+          "sd": 0.08677080725900282
+        },
+        "coverage_1mm": {
+          "mean": 0.8175316781437848,
+          "sd": 0.09335832127482918
+        },
+        "normal_consistency": {
+          "mean": 0.8514013405205787,
+          "sd": 0.017719884412397153
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.8534892268591971,
+          "sd": 0.7440089821573513
+        },
+        "hd95_mm": {
+          "mean": 12.113655414816776,
+          "sd": 5.538338072980658
+        },
+        "fscore_1mm": {
+          "mean": 0.7047267145392463,
+          "sd": 0.08805073504430974
+        },
+        "coverage_1mm": {
+          "mean": 0.7758704945509477,
+          "sd": 0.09193985997896541
+        },
+        "normal_consistency": {
+          "mean": 0.8336333632108757,
+          "sd": 0.02171867954042116
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      }
+    },
+    "1.0": {
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 2.135047666570823,
+          "sd": 0.635766331621063
+        },
+        "hd95_mm": {
+          "mean": 15.403703088048347,
+          "sd": 6.002081884154344
+        },
+        "fscore_1mm": {
+          "mean": 0.6001461213575524,
+          "sd": 0.058708072887675794
+        },
+        "coverage_1mm": {
+          "mean": 0.7840479086894175,
+          "sd": 0.06983120035092834
+        },
+        "normal_consistency": {
+          "mean": 0.8018750050230381,
+          "sd": 0.013873660977162416
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "utility_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.2910075588959733,
+          "sd": 0.47455501980603665
+        },
+        "hd95_mm": {
+          "mean": 5.5408685238076725,
+          "sd": 3.625160187944958
+        },
+        "fscore_1mm": {
+          "mean": 0.6334050786162523,
+          "sd": 0.05852522250527803
+        },
+        "coverage_1mm": {
+          "mean": 0.768960782513161,
+          "sd": 0.07452691547374217
+        },
+        "normal_consistency": {
+          "mean": 0.826998030603271,
+          "sd": 0.013685889766469223
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "hard_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.3025983908015537,
+          "sd": 0.48008250665141927
+        },
+        "hd95_mm": {
+          "mean": 5.114271036191538,
+          "sd": 2.5127327280172125
+        },
+        "fscore_1mm": {
+          "mean": 0.6367440944467917,
+          "sd": 0.060726935531456076
+        },
+        "coverage_1mm": {
+          "mean": 0.766261984015778,
+          "sd": 0.07611770719409201
+        },
+        "normal_consistency": {
+          "mean": 0.8268093933750965,
+          "sd": 0.013502607573462874
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.04831712742494451
+        }
+      },
+      "hard_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.3125301907189477,
+          "sd": 0.48940282521537876
+        },
+        "hd95_mm": {
+          "mean": 5.317330640602637,
+          "sd": 3.1621226488971463
+        },
+        "fscore_1mm": {
+          "mean": 0.6367510451492445,
+          "sd": 0.06026201863456414
+        },
+        "coverage_1mm": {
+          "mean": 0.7662349991206643,
+          "sd": 0.0765391868426411
+        },
+        "normal_consistency": {
+          "mean": 0.8271392430520736,
+          "sd": 0.013686775945521819
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 2.017835395352391,
+          "sd": 0.7342280267320872
+        },
+        "hd95_mm": {
+          "mean": 12.49199047653064,
+          "sd": 5.437689942953323
+        },
+        "fscore_1mm": {
+          "mean": 0.6143027156146079,
+          "sd": 0.06337457048870862
+        },
+        "coverage_1mm": {
+          "mean": 0.7264578954505075,
+          "sd": 0.07611887093244984
+        },
+        "normal_consistency": {
+          "mean": 0.8128040097764627,
+          "sd": 0.016259220036797764
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      }
+    },
+    "2.0": {
+      "raw": {
+        "chamfer_l1_mm": {
+          "mean": 2.5637575898183917,
+          "sd": 0.6324866101460566
+        },
+        "hd95_mm": {
+          "mean": 16.153294152602676,
+          "sd": 5.804720341316035
+        },
+        "fscore_1mm": {
+          "mean": 0.4292864100715685,
+          "sd": 0.041831722397469996
+        },
+        "coverage_1mm": {
+          "mean": 0.6337394947963813,
+          "sd": 0.06608249437752207
+        },
+        "normal_consistency": {
+          "mean": 0.795442088352055,
+          "sd": 0.011979097896805268
+        },
+        "retained_fraction": {
+          "mean": 1.0,
+          "sd": 0.0
+        }
+      },
+      "utility_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.7305077390310688,
+          "sd": 0.4625527145972417
+        },
+        "hd95_mm": {
+          "mean": 6.70145326253477,
+          "sd": 2.8300750061614197
+        },
+        "fscore_1mm": {
+          "mean": 0.45969755439386223,
+          "sd": 0.04132739453500937
+        },
+        "coverage_1mm": {
+          "mean": 0.6261847073321288,
+          "sd": 0.0705558613398496
+        },
+        "normal_consistency": {
+          "mean": 0.8192474027340891,
+          "sd": 0.01325619824593675
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "hard_spatial": {
+        "chamfer_l1_mm": {
+          "mean": 1.8016876321346902,
+          "sd": 0.47478517109758395
+        },
+        "hd95_mm": {
+          "mean": 7.233507127911591,
+          "sd": 2.6569205385179417
+        },
+        "fscore_1mm": {
+          "mean": 0.461018562742127,
+          "sd": 0.04296724312290472
+        },
+        "coverage_1mm": {
+          "mean": 0.619922326599345,
+          "sd": 0.06999468092242167
+        },
+        "normal_consistency": {
+          "mean": 0.8155367027661775,
+          "sd": 0.013324912865720615
+        },
+        "retained_fraction": {
+          "mean": 0.8371732368626443,
+          "sd": 0.04831712742494451
+        }
+      },
+      "hard_matched": {
+        "chamfer_l1_mm": {
+          "mean": 1.812778071465786,
+          "sd": 0.4715374164232339
+        },
+        "hd95_mm": {
+          "mean": 7.474051831413221,
+          "sd": 2.7429766963386766
+        },
+        "fscore_1mm": {
+          "mean": 0.4603851173715748,
+          "sd": 0.041175385365431645
+        },
+        "coverage_1mm": {
+          "mean": 0.6203688140390008,
+          "sd": 0.07031537245937634
+        },
+        "normal_consistency": {
+          "mean": 0.815557217901375,
+          "sd": 0.01266265480094745
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      },
+      "sor_count_matched": {
+        "chamfer_l1_mm": {
+          "mean": 2.4842251631413554,
+          "sd": 0.7364088127495911
+        },
+        "hd95_mm": {
+          "mean": 13.75260022873417,
+          "sd": 5.444139336911128
+        },
+        "fscore_1mm": {
+          "mean": 0.4401753939659991,
+          "sd": 0.047524534038745465
+        },
+        "coverage_1mm": {
+          "mean": 0.5845900684527365,
+          "sd": 0.07242326362551892
+        },
+        "normal_consistency": {
+          "mean": 0.8073924278985585,
+          "sd": 0.013722675667890039
+        },
+        "retained_fraction": {
+          "mean": 0.8482214688420201,
+          "sd": 0.035595378632979485
+        }
+      }
+    }
+  },
+  "paired_effects": {
+    "0.5/sor_count_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.7211549219028149,
+        "sd_paired_reduction_mm": 0.32413699499327325,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.5572576509468811,
+          0.8835552345849594
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.224846077559832,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.04260576261158142,
+        "sd_paired_coverage_gain": 0.014709852662210279,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.03532253269716615,
+          0.05033277519276765
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.8964098818634634,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      }
+    },
+    "0.5/hard_spatial": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": -0.006895449568076616,
+        "sd_paired_reduction_mm": 0.06004415234645309,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          -0.035441774250709955,
+          0.024610990822923545
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.6771240234375,
+        "standardized_paired_effect_dz": -0.11483965213281826,
+        "specimens_improved": 6,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0008361339542657783,
+        "sd_paired_coverage_gain": 0.011699379830345682,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.005140699253016741,
+          0.006748380423161653
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.7908935546875,
+        "standardized_paired_effect_dz": 0.07146822877713793,
+        "specimens_improved": 7,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      }
+    },
+    "0.5/hard_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.002923424451771755,
+        "sd_paired_reduction_mm": 0.06145828593144072,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          -0.028149789022500277,
+          0.03400441309048807
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.8656005859375,
+        "standardized_paired_effect_dz": 0.04756762098820909,
+        "specimens_improved": 8,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0009445790187442531,
+        "sd_paired_coverage_gain": 0.007398227071497282,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.0031047278044087187,
+          0.0043040754975176895
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.6688232421875,
+        "standardized_paired_effect_dz": 0.12767640268617567,
+        "specimens_improved": 8,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      }
+    },
+    "1.0/sor_count_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.7268278364564177,
+        "sd_paired_reduction_mm": 0.3291647639050125,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.5634100627557068,
+          0.8946087086383188
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.2080973304486484,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.04250288706265353,
+        "sd_paired_coverage_gain": 0.010393928967372202,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.03731048815922639,
+          0.047824132821138364
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 4.089203148883856,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      }
+    },
+    "1.0/hard_spatial": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.01159083190558057,
+        "sd_paired_reduction_mm": 0.05828344299174832,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          -0.01692434037046982,
+          0.041898107271389366
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.48681640625,
+        "standardized_paired_effect_dz": 0.19887006172956498,
+        "specimens_improved": 7,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0026987984973828754,
+        "sd_paired_coverage_gain": 0.01374233197535423,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.004158869310123232,
+          0.009776950879998154
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.4776611328125,
+        "standardized_paired_effect_dz": 0.1963857736971392,
+        "specimens_improved": 8,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      }
+    },
+    "1.0/hard_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.02152263182297471,
+        "sd_paired_reduction_mm": 0.05049153922508901,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          -0.0039477824649945086,
+          0.046967573462361
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.1348876953125,
+        "standardized_paired_effect_dz": 0.4262621451690705,
+        "specimens_improved": 9,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.6744384765625,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.002725783392496731,
+        "sd_paired_coverage_gain": 0.00728218413571873,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.0007466366301580526,
+          0.006577467968506121
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.1927490234375,
+        "standardized_paired_effect_dz": 0.3743084961456697,
+        "specimens_improved": 8,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.77880859375,
+        "holm_family_size": 10
+      }
+    },
+    "2.0/sor_count_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.7537174241102865,
+        "sd_paired_reduction_mm": 0.35407432726191507,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.5830845058611415,
+          0.9394373759414428
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 2.1286983157995194,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.04159463887939224,
+        "sd_paired_coverage_gain": 0.0109772180848733,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.035896572647366676,
+          0.046880532284222697
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0001220703125,
+        "standardized_paired_effect_dz": 3.7891785111484677,
+        "specimens_improved": 14,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.001220703125,
+        "holm_family_size": 10
+      }
+    },
+    "2.0/hard_spatial": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.0711798931036212,
+        "sd_paired_reduction_mm": 0.07016837094611969,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.03584640937844762,
+          0.10683207604573944
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0029296875,
+        "standardized_paired_effect_dz": 1.0144156426016822,
+        "specimens_improved": 11,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.017578125,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.0062623807327836355,
+        "sd_paired_coverage_gain": 0.0123095158175092,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.00019395853712255785,
+          0.012634519936504647
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0821533203125,
+        "standardized_paired_effect_dz": 0.5087430590792168,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.492919921875,
+        "holm_family_size": 10
+      }
+    },
+    "2.0/hard_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": 0.08227033243471686,
+        "sd_paired_reduction_mm": 0.05229243101795587,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          0.05490136811066458,
+          0.10794177860113359
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.0003662109375,
+        "standardized_paired_effect_dz": 1.573274197301467,
+        "specimens_improved": 13,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.0025634765625,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.005815893293127932,
+        "sd_paired_coverage_gain": 0.007466501141646716,
+        "bootstrap_specimen_percentile_95_interval": [
+          0.0021149470991211755,
+          0.00964109827707995
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.01025390625,
+        "standardized_paired_effect_dz": 0.7789315480966033,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.07177734375,
+        "holm_family_size": 10
+      }
+    },
+    "0.0/hard_matched": {
+      "paired_chamfer": {
+        "mean_chamfer_reduction_mm": -0.00018397566846626142,
+        "sd_paired_reduction_mm": 0.07258576737697761,
+        "bootstrap_specimen_percentile_95_interval_mm": [
+          -0.03617918663010371,
+          0.03747701258250622
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.989501953125,
+        "standardized_paired_effect_dz": -0.0025345970031669584,
+        "specimens_improved": 5,
+        "n_specimens": 14,
+        "holm_adjusted_p": 1.0,
+        "holm_family_size": 10
+      },
+      "paired_coverage": {
+        "mean_coverage_gain": 0.002726338576031043,
+        "sd_paired_coverage_gain": 0.006776087814610658,
+        "bootstrap_specimen_percentile_95_interval": [
+          -0.0009071123622952903,
+          0.005889584563443201
+        ],
+        "exact_paired_sign_flip_two_sided_p": 0.15576171875,
+        "standardized_paired_effect_dz": 0.40234699588049744,
+        "specimens_improved": 10,
+        "n_specimens": 14,
+        "holm_adjusted_p": 0.77880859375,
+        "holm_family_size": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "n_independent": 14,
+  "independent_unit": "specimen",
+  "fitting_input_condition": "utility_spatial",
+  "reference_policy": "existing original-cohort target CT first intersections on all cached acquisition rays",
+  "methods": {
+    "full": {
+      "chamfer_l1_mm": {
+        "mean": 1.8495629460930922,
+        "sd": 0.4459272037733269
+      },
+      "hd95_mm": {
+        "mean": 9.665252029035363,
+        "sd": 3.971574610130468
+      },
+      "fscore_1mm": {
+        "mean": 0.4733495683243147,
+        "sd": 0.07078285932945284
+      },
+      "coverage_1mm": {
+        "mean": 0.5879306151298819,
+        "sd": 0.09762812658693537
+      },
+      "normal_consistency": {
+        "mean": 0.8307446418407054,
+        "sd": 0.026644404645565976
+      }
+    },
+    "raw_gate": {
+      "chamfer_l1_mm": {
+        "mean": 1.68970843761964,
+        "sd": 0.44541968669682996
+      },
+      "hd95_mm": {
+        "mean": 7.83223776316361,
+        "sd": 3.7755261116934724
+      },
+      "fscore_1mm": {
+        "mean": 0.4939905771611691,
+        "sd": 0.06146493850873529
+      },
+      "coverage_1mm": {
+        "mean": 0.5965878380041952,
+        "sd": 0.09270287671067295
+      },
+      "normal_consistency": {
+        "mean": 0.8531789070141904,
+        "sd": 0.03331414728986661
+      }
+    },
+    "utility_gate": {
+      "chamfer_l1_mm": {
+        "mean": 1.640666127810672,
+        "sd": 0.42597859638097063
+      },
+      "hd95_mm": {
+        "mean": 7.07713757111383,
+        "sd": 3.526937117986588
+      },
+      "fscore_1mm": {
+        "mean": 0.49630320818875245,
+        "sd": 0.061169660124495664
+      },
+      "coverage_1mm": {
+        "mean": 0.5956550397418504,
+        "sd": 0.09248717597907471
+      },
+      "normal_consistency": {
+        "mean": 0.8558634188468573,
+        "sd": 0.033759897835301096
+      }
+    }
+  }
+}

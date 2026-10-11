@@ -1,0 +1,192 @@
+{
+  "independent_unit": "specimen",
+  "n_independent": 5,
+  "n_cases": 15,
+  "methods": {
+    "axial": {
+      "chamfer_l1_mm": {
+        "mean": 5.545635757619729,
+        "sd": 2.8060899049967047
+      },
+      "hd95_mm": {
+        "mean": 26.361228304818383,
+        "sd": 6.232470712098627
+      },
+      "fscore_1mm": {
+        "mean": 0.326161402451585,
+        "sd": 0.10399873556751721
+      },
+      "coverage_1mm": {
+        "mean": 0.4264071418771963,
+        "sd": 0.14248626976567913
+      },
+      "normal_consistency": {
+        "mean": 0.820829153801976,
+        "sd": 0.06195309296801595
+      },
+      "accuracy_mean_mm": {
+        "mean": 6.530726039480728,
+        "sd": 4.092445499974708
+      },
+      "completeness_mean_mm": {
+        "mean": 4.560545475758729,
+        "sd": 1.7567724991512839
+      }
+    },
+    "axial_utility_gate": {
+      "chamfer_l1_mm": {
+        "mean": 5.170551846231877,
+        "sd": 2.4639723128705793
+      },
+      "hd95_mm": {
+        "mean": 24.575036383433307,
+        "sd": 7.82385666967886
+      },
+      "fscore_1mm": {
+        "mean": 0.33940758712867714,
+        "sd": 0.1060529953478865
+      },
+      "coverage_1mm": {
+        "mean": 0.4226648713372896,
+        "sd": 0.14293722827776204
+      },
+      "normal_consistency": {
+        "mean": 0.8412356814583074,
+        "sd": 0.056078003620210315
+      },
+      "accuracy_mean_mm": {
+        "mean": 5.6509801025555415,
+        "sd": 3.259487882248109
+      },
+      "completeness_mean_mm": {
+        "mean": 4.690123589908214,
+        "sd": 1.823544883834686
+      }
+    },
+    "coronal": {
+      "chamfer_l1_mm": {
+        "mean": 8.212400663274924,
+        "sd": 4.169593561510869
+      },
+      "hd95_mm": {
+        "mean": 37.75245412372378,
+        "sd": 12.09809091347548
+      },
+      "fscore_1mm": {
+        "mean": 0.24054072350641015,
+        "sd": 0.11642608229423891
+      },
+      "coverage_1mm": {
+        "mean": 0.2691363466509819,
+        "sd": 0.1226494783960734
+      },
+      "normal_consistency": {
+        "mean": 0.7831018144803563,
+        "sd": 0.0648427012464854
+      },
+      "accuracy_mean_mm": {
+        "mean": 7.292552534180521,
+        "sd": 3.5639719553806857
+      },
+      "completeness_mean_mm": {
+        "mean": 9.132248792369326,
+        "sd": 7.153934512433331
+      }
+    },
+    "coronal_utility_gate": {
+      "chamfer_l1_mm": {
+        "mean": 7.977874555236355,
+        "sd": 4.337337649028519
+      },
+      "hd95_mm": {
+        "mean": 37.597798452740456,
+        "sd": 12.317455039414032
+      },
+      "fscore_1mm": {
+        "mean": 0.25760501749379044,
+        "sd": 0.11630620679241
+      },
+      "coverage_1mm": {
+        "mean": 0.26253291323444083,
+        "sd": 0.1283531866939137
+      },
+      "normal_consistency": {
+        "mean": 0.814134667096643,
+        "sd": 0.050591826332335374
+      },
+      "accuracy_mean_mm": {
+        "mean": 6.521083865616367,
+        "sd": 3.7853974299327025
+      },
+      "completeness_mean_mm": {
+        "mean": 9.434665244856342,
+        "sd": 7.304216178184883
+      }
+    },
+    "csg_max": {
+      "chamfer_l1_mm": {
+        "mean": 7.699193659089781,
+        "sd": 4.488611553700144
+      },
+      "hd95_mm": {
+        "mean": 33.83545345355144,
+        "sd": 16.849211882082333
+      },
+      "fscore_1mm": {
+        "mean": 0.3212873511320061,
+        "sd": 0.14128151714773163
+      },
+      "coverage_1mm": {
+        "mean": 0.32287871127617873,
+        "sd": 0.13242776117346522
+      },
+      "normal_consistency": {
+        "mean": 0.8234415555963747,
+        "sd": 0.06087308425082881
+      },
+      "accuracy_mean_mm": {
+        "mean": 5.0953497278385,
+        "sd": 4.495041119608146
+      },
+      "completeness_mean_mm": {
+        "mean": 10.303037590341061,
+        "sd": 7.3127429099503924
+      }
+    },
+    "csg_max_utility_gate": {
+      "chamfer_l1_mm": {
+        "mean": 7.531571184656405,
+        "sd": 4.43636824046876
+      },
+      "hd95_mm": {
+        "mean": 33.5956548450322,
+        "sd": 17.002321279326587
+      },
+      "fscore_1mm": {
+        "mean": 0.3298881400231908,
+        "sd": 0.13901737224423974
+      },
+      "coverage_1mm": {
+        "mean": 0.32273224294698455,
+        "sd": 0.1331464925812802
+      },
+      "normal_consistency": {
+        "mean": 0.8374217714100507,
+        "sd": 0.05375493401831923
+      },
+      "accuracy_mean_mm": {
+        "mean": 4.731085556092462,
+        "sd": 4.055562764250228
+      },
+      "completeness_mean_mm": {
+        "mean": 10.332056813220348,
+        "sd": 7.315719570359386
+      }
+    }
+  },
+  "empty_surface_cases": {},
+  "fitting_input_protocol": "utility_spatial",
+  "new_fitting": false,
+  "CT_used_during_field_extraction": false,
+  "scope": "Frozen official directional and unrefined CSG-maximum field controls; released final refined results remain separate."
+}

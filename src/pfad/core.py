@@ -243,7 +243,7 @@ def load_record(
     tracking_path = record_root / "tracking.csv"
     prediction_root = record_root / "Labels_pred"
     mesh_path = specimen_root / "CT_bone_segmentations" / f"{anatomy}.stl"
-    for required in (tracking_path, prediction_root, mesh_path):
+    for required in (tracking_path, prediction_root):
         if not required.exists():
             raise FileNotFoundError(required)
 
@@ -558,6 +558,9 @@ SELECTOR_VARIANTS = (
 
 
 def build_sweep_selector(variant: str) -> nn.Module:
+    if variant == "set_transformer":
+        from pfad_tcsvt.models import SetTransformerSelector
+        return SetTransformerSelector()
     if variant == "sweep_set":
         return SweepSetSelector()
     if variant == "attentive_set":
@@ -639,6 +642,9 @@ def normalized_source_evidence(raw: np.ndarray) -> np.ndarray:
 
 def student_global_evidence(
     archive: np.lib.npyio.NpzFile,
+    *,
+    anatomy_free: bool = False,
+    anatomy_order: Sequence[str] | None = None,
 ) -> np.ndarray:
     required = (
         "counts",
@@ -680,7 +686,11 @@ def student_global_evidence(
     task_coordinates = np.clip((points - centre) / task_scale, -3.0, 3.0)
     anatomy = archive_scalar(archive, "anatomy")
     anatomy_one_hot = np.zeros((total, len(ANATOMIES)), dtype=np.float32)
-    anatomy_one_hot[:, ANATOMIES.index(anatomy)] = 1.0
+    if not anatomy_free:
+        order = tuple(anatomy_order or ANATOMIES)
+        if len(order) != len(ANATOMIES):
+            raise ValueError("this student expects three intended-anatomy categories")
+        anatomy_one_hot[:, order.index(anatomy)] = 1.0
     source_count = int(archive["source_evidence"].shape[1])
     matrix = np.column_stack(
         [
@@ -729,6 +739,9 @@ def load_student_case(
     feature_path: Path,
     max_sources: int,
     label_path: Path | None = None,
+    *,
+    anatomy_free: bool = False,
+    anatomy_order: Sequence[str] | None = None,
 ) -> dict[str, object]:
     with np.load(feature_path) as feature:
         if "source_evidence" not in feature.files:
@@ -749,7 +762,7 @@ def load_student_case(
             "anatomy": archive_scalar(feature, "anatomy"),
             "source": source,
             "mask": mask,
-            "global": student_global_evidence(feature),
+            "global": student_global_evidence(feature, anatomy_free=anatomy_free, anatomy_order=anatomy_order),
             "counts": feature["counts"].astype(np.int64),
         }
     if label_path is not None:

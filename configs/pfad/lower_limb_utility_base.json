@@ -1,0 +1,55 @@
+{
+  "cohort": "lower_limb",
+  "dataset_root": "data/UltraBones100k",
+  "output_root": "results/pfad_lower_limb_sota",
+  "feature_root": "results/first_arrival_refinement/rebuild_v2/features",
+  "teacher_root": "results/first_arrival_refinement/rebuild_v2/teacher_labels",
+  "reference_archive_root": "paper_results/lower_limb/reference",
+  "legacy_result_root": "results/first_arrival_refinement/rebuild_v2",
+  "pfad_predictions": "paper_results/lower_limb/legacy_predictions/pfad",
+  "set_transformer_predictions": "paper_results/lower_limb/legacy_predictions/set_transformer",
+  "specimens": [
+    "specimen01",
+    "specimen02",
+    "specimen03",
+    "specimen04",
+    "specimen05",
+    "specimen06",
+    "specimen07",
+    "specimen08",
+    "specimen09",
+    "specimen10",
+    "specimen11",
+    "specimen12",
+    "specimen13",
+    "specimen14"
+  ],
+  "anatomies": [
+    "foot",
+    "tibia",
+    "fibula"
+  ],
+  "inner_folds": 3,
+  "inner_assignment": "sorted outer training specimens modulo three; identical to the original source comparator protocol",
+  "policy_thresholds": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "policy_retention_floors": [
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "retained_fraction": 0.9,
+  "normal_neighbours": 24,
+  "surface_sample_points": 50000,
+  "seed": 17,
+  "reference_policy": "existing original-cohort target CT first intersections on all cached acquisition rays",
+  "current_coordinates": "unchanged ultrasound observations; no depth correction",
+  "legacy_comparator_coordinates": "original shared bounded 0.5-mm geometric update retained and stated separately",
+  "independent_unit": "specimen",
+  "in_vivo": false,
+  "baseline_evaluation_root": "paper_results/lower_limb/geometric_utility/case_metrics"
+}
