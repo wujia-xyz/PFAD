@@ -672,7 +672,7 @@ def supplementary_results() -> bool:
           "Raw, earlier-ST and continuous-utility fitting inputs are frozen ultrasound observations. "
           "Support conditions change the face-centroid gate of the same completed surface. "
           "A 2-mm support radius is shared by every gate. CT reference geometry enters the distance evaluation after reconstruction. "
-          "Means and standard deviations use the independent specimen groups: three anatomies are averaged equally within each group.",
+          "Means and standard deviations use the independent specimens: three anatomies are averaged equally within each specimen.",
           "",
           "UltraBoneUDF and FUNSR retain their released 30,000 and 15,000 iteration budgets. "
           "RoCoSDF retains its axial/coronal scan groups and three 10,000-iteration stages. "
@@ -701,7 +701,7 @@ def supplementary_results() -> bool:
                     if index<len(saved)-1:row+="*"
                     rows.append(row)
                 rows.append(r"\addlinespace")
-        caption=("Lower-limb official reconstruction: 14 released specimen groups and 42 anatomy cases." if cohort=="lower_limb" else
+        caption=("Lower-limb official reconstruction: 14 specimens and 42 anatomy cases." if cohort=="lower_limb" else
                  "Hip official reconstruction: five specimens and 15 anatomy cases.")
         text.extend(table(caption,rows))
     text.extend([r"\section{Frozen directional and fusion fields}",
@@ -867,7 +867,7 @@ def render_source(*, saved: bool = False, output_dir: Path | None = None) -> Non
         axis.spines[["top","right"]].set_visible(False)
         axis.grid(axis="y",alpha=.15)
     axes[0].set_ylabel("Surface Chamfer-L1 (mm)")
-    axes[0].set_title("(a) Fourteen paired specimen groups")
+    axes[0].set_title("(a) Fourteen paired specimens")
     axes[1].set_ylabel("Reference coverage at 1 mm (%)")
     axes[1].set_title("(b) Same specimen pairs")
     destination=output_dir or evaluation.parent/"figures"
