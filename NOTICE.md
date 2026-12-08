@@ -8,6 +8,10 @@ The original PFAD implementation, experiment adapters, and documentation are lic
 
 `src/pfad_tcsvt/models.py` adapts the Set Transformer attention implementation by Juho Lee and collaborators. The reference is https://github.com/juho-lee/set_transformer at commit `73432c640ac78140496d6738416c54d32c686d65`. Its MIT license is retained in `third_party/set_transformer/LICENSE`, and `modules.py` is included for the numerical fidelity check.
 
+## PointNet++
+
+`scripts/extended_evaluation/pointnet2_backend.py` adapts the PointNet++ semantic-segmentation model by Xu Yan (benny). The reference is https://github.com/yanx27/Pointnet_Pointnet2_pytorch at commit `eb64fe0b4c24055559cea26299cb485dcb43d8dd`. Its MIT license is retained in `third_party/pointnet2/LICENSE`, and `third_party/pointnet2/UPSTREAM.json` lists the adapted files.
+
 ## UltraBones100k and dataset-derived artifacts
 
 The dataset belongs to its original authors and is distributed under Creative Commons Attribution 4.0: https://github.com/luohwu/UltraBones100k and https://creativecommons.org/licenses/by/4.0/ .

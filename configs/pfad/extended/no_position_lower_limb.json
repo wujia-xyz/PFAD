@@ -1,0 +1,64 @@
+{
+  "methods": [
+    "risk_set_transformer_capped_8_nopos"
+  ],
+  "method_model": {
+    "risk_set_transformer_capped_8_nopos": "set_transformer"
+  },
+  "method_zero_context": {
+    "risk_set_transformer_capped_8_nopos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "target_distance_caps_mm": {
+    "risk_set_transformer_capped_8_nopos": 8.0
+  },
+  "method_epochs": {
+    "risk_set_transformer_capped_8_nopos": 24
+  },
+  "nested_policy": true,
+  "policy_criterion": "point_chamfer",
+  "distance_cap_mm": 256.0,
+  "binary_tolerance_mm": 2.0,
+  "epochs": 12,
+  "checkpoint_every_epochs": 4,
+  "batch_size": 8192,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 17,
+  "workers": 8,
+  "reference_neighbours": 16,
+  "teacher": "training-only clipped target CT distance divided by the fixed 8-mm cap",
+  "coordinates": "unchanged ultrasound observations",
+  "cohort": "lower_limb",
+  "output_root": "results/extended_evaluation/no_position/lower_limb",
+  "purpose": "Main method with query-context entries 1-6 (depth_fraction, column_fraction, frame_fraction, task_x, task_y, task_z) set to zero in training and inference; everything else identical",
+  "spatial": {
+    "voxel_mm": 1.0,
+    "radii_mm": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "confidence_weights": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "operators": [
+      "posterior"
+    ],
+    "workers": 4,
+    "reference_neighbours": 16,
+    "engine": ".cache/pfad_posterior_coverage",
+    "runtime_distribution": "Ubuntu",
+    "inner_criterion": "training-only specimen-macro point Chamfer; identity included",
+    "reuse_graph_root": "results/pfad_lower_limb_posterior_coverage/graphs",
+    "engine_source": "scripts/pfad_posterior_coverage.cpp"
+  }
+}

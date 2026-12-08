@@ -1,0 +1,30 @@
+{
+  "lower_limb": [
+    [
+      "results/extended_evaluation/cluster_selectors/lower_limb",
+      "dbscan_cluster",
+      "dbscan_cluster",
+      false
+    ],
+    [
+      "results/extended_evaluation/cluster_selectors/lower_limb",
+      "dbscan_largest_sor",
+      "dbscan_largest_sor",
+      false
+    ]
+  ],
+  "hip": [
+    [
+      "results/extended_evaluation/cluster_selectors/hip",
+      "dbscan_cluster",
+      "dbscan_cluster",
+      false
+    ],
+    [
+      "results/extended_evaluation/cluster_selectors/hip",
+      "dbscan_largest_sor",
+      "dbscan_largest_sor",
+      false
+    ]
+  ]
+}

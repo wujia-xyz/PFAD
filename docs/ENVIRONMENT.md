@@ -22,3 +22,5 @@ Install the appropriate PyTorch CPU or CUDA build before PFAD when controlling a
 For UltraBoneUDF fitting and meshing, follow the official project's installation instructions and use the reference version in [ULTRABONEUDF.md](ULTRABONEUDF.md).
 
 The Hip study used Python 3.13, PyTorch 2.11 with CUDA 12.8, Open3D 0.20, and segmentation-models-pytorch 0.3.3 for candidate processing, student training, and evaluation. Official implicit fitting ran under Python 3.10.20 and PyTorch 2.11 with CUDA 13.0 on an RTX4090. It additionally requires the official Chamfer-distance and DualMesh-UDF extensions. Build the CUDA extensions for the GPU used for fitting.
+
+The [extended evaluation](REPRODUCIBILITY.md#extended-evaluation) ran under Python 3.10.20 and PyTorch 2.11 with CUDA 13.0 on an RTX 5090. Its PointNet++ backend is pure PyTorch and needs no compiled extension.

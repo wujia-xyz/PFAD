@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/yanx27/Pointnet_Pointnet2_pytorch",
+  "commit": "eb64fe0b4c24055559cea26299cb485dcb43d8dd",
+  "retrieved_on": "2026-12-06",
+  "files": {
+    "models/pointnet2_utils.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/models/pointnet2_utils.py",
+      "sha256": "640891adff1c045bed111a4d461ce23b9ec815067cef447a9d04b3e64239f0dd"
+    },
+    "models/pointnet2_sem_seg.py": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/models/pointnet2_sem_seg.py",
+      "sha256": "3b73fd2a8b5f308a561449accc627396e9231903c13e6ff748aa31e71afbb129"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/yanx27/Pointnet_Pointnet2_pytorch/eb64fe0b4c24055559cea26299cb485dcb43d8dd/LICENSE",
+      "sha256": "e87db35978e80247634bddd15029c7b69ec0ac9f492a6954133dbe08c71e1372"
+    }
+  },
+  "adapted_in": "scripts/extended_evaluation/pointnet2_backend.py",
+  "license": "MIT"
+}

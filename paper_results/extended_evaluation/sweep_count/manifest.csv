@@ -1,0 +1,322 @@
+cohort,case,specimen,anatomy,S,k,subset,stem,record_indices,records,candidates,smallest_sweep_candidates
+lower_limb,specimen01_tibia,specimen01,tibia,6,2,0,specimen01_tibia__k2_s0,0 4,record07 record11,43190,20595
+lower_limb,specimen01_tibia,specimen01,tibia,6,2,1,specimen01_tibia__k2_s1,2 4,record09 record11,45647,22595
+lower_limb,specimen01_tibia,specimen01,tibia,6,2,2,specimen01_tibia__k2_s2,0 1,record07 record08,46856,20595
+lower_limb,specimen01_tibia,specimen01,tibia,6,3,0,specimen01_tibia__k3_s0,2 4 5,record09 record11 record12,71625,22595
+lower_limb,specimen01_tibia,specimen01,tibia,6,3,1,specimen01_tibia__k3_s1,1 2 5,record08 record09 record12,75291,23052
+lower_limb,specimen01_tibia,specimen01,tibia,6,3,2,specimen01_tibia__k3_s2,0 2 3,record07 record09 record10,68722,20595
+lower_limb,specimen01_tibia,specimen01,tibia,6,4,0,specimen01_tibia__k4_s0,0 1 3 5,record07 record08 record10 record12,97909,20595
+lower_limb,specimen01_tibia,specimen01,tibia,6,4,1,specimen01_tibia__k4_s1,0 2 3 5,record07 record09 record10 record12,94700,20595
+lower_limb,specimen01_tibia,specimen01,tibia,6,4,2,specimen01_tibia__k4_s2,0 2 3 4,record07 record09 record10 record11,91317,20595
+lower_limb,specimen01_fibula,specimen01,fibula,4,2,0,specimen01_fibula__k2_s0,0 2,record01 record03,31310,10709
+lower_limb,specimen01_fibula,specimen01,fibula,4,2,1,specimen01_fibula__k2_s1,2 3,record03 record04,36031,15430
+lower_limb,specimen01_fibula,specimen01,fibula,4,2,2,specimen01_fibula__k2_s2,1 3,record02 record04,28125,12695
+lower_limb,specimen01_fibula,specimen01,fibula,4,3,0,specimen01_fibula__k3_s0,0 1 3,record01 record02 record04,38834,10709
+lower_limb,specimen01_fibula,specimen01,fibula,4,3,1,specimen01_fibula__k3_s1,0 2 3,record01 record03 record04,46740,10709
+lower_limb,specimen01_fibula,specimen01,fibula,4,3,2,specimen01_fibula__k3_s2,1 2 3,record02 record03 record04,48726,12695
+lower_limb,specimen02_foot,specimen02,foot,3,2,0,specimen02_foot__k2_s0,1 2,record06 record07,16404,7102
+lower_limb,specimen02_foot,specimen02,foot,3,2,1,specimen02_foot__k2_s1,0 2,record05 record07,13765,6663
+lower_limb,specimen02_foot,specimen02,foot,3,2,2,specimen02_foot__k2_s2,0 1,record05 record06,15965,6663
+lower_limb,specimen02_tibia,specimen02,tibia,5,2,0,specimen02_tibia__k2_s0,3 4,record11 record12,31202,11243
+lower_limb,specimen02_tibia,specimen02,tibia,5,2,1,specimen02_tibia__k2_s1,1 4,record09 record12,36073,16114
+lower_limb,specimen02_tibia,specimen02,tibia,5,2,2,specimen02_tibia__k2_s2,2 3,record10 record11,27595,11243
+lower_limb,specimen02_tibia,specimen02,tibia,5,3,0,specimen02_tibia__k3_s0,0 2 4,record08 record10 record12,53808,16352
+lower_limb,specimen02_tibia,specimen02,tibia,5,3,1,specimen02_tibia__k3_s1,0 1 2,record08 record09 record10,49963,16114
+lower_limb,specimen02_tibia,specimen02,tibia,5,3,2,specimen02_tibia__k3_s2,0 2 3,record08 record10 record11,45092,11243
+lower_limb,specimen02_tibia,specimen02,tibia,5,4,0,specimen02_tibia__k4_s0,0 1 2 4,record08 record09 record10 record12,69922,16114
+lower_limb,specimen02_tibia,specimen02,tibia,5,4,1,specimen02_tibia__k4_s1,0 2 3 4,record08 record10 record11 record12,65051,11243
+lower_limb,specimen02_tibia,specimen02,tibia,5,4,2,specimen02_tibia__k4_s2,0 1 3 4,record08 record09 record11 record12,64813,11243
+lower_limb,specimen02_fibula,specimen02,fibula,4,2,0,specimen02_fibula__k2_s0,1 3,record02 record04,27504,13264
+lower_limb,specimen02_fibula,specimen02,fibula,4,2,1,specimen02_fibula__k2_s1,0 1,record01 record02,27659,13264
+lower_limb,specimen02_fibula,specimen02,fibula,4,2,2,specimen02_fibula__k2_s2,0 2,record01 record03,27963,13568
+lower_limb,specimen02_fibula,specimen02,fibula,4,3,0,specimen02_fibula__k3_s0,0 1 3,record01 record02 record04,41899,13264
+lower_limb,specimen02_fibula,specimen02,fibula,4,3,1,specimen02_fibula__k3_s1,0 2 3,record01 record03 record04,42203,13568
+lower_limb,specimen02_fibula,specimen02,fibula,4,3,2,specimen02_fibula__k3_s2,1 2 3,record02 record03 record04,41072,13264
+lower_limb,specimen03_foot,specimen03,foot,3,2,0,specimen03_foot__k2_s0,0 1,record08 record10,11850,3527
+lower_limb,specimen03_foot,specimen03,foot,3,2,1,specimen03_foot__k2_s1,1 2,record10 record11,8204,3527
+lower_limb,specimen03_foot,specimen03,foot,3,2,2,specimen03_foot__k2_s2,0 2,record08 record11,13000,4677
+lower_limb,specimen03_tibia,specimen03,tibia,4,2,0,specimen03_tibia__k2_s0,0 2,record04 record06,31027,14314
+lower_limb,specimen03_tibia,specimen03,tibia,4,2,1,specimen03_tibia__k2_s1,0 1,record04 record05,30732,14019
+lower_limb,specimen03_tibia,specimen03,tibia,4,2,2,specimen03_tibia__k2_s2,2 3,record06 record07,27418,13104
+lower_limb,specimen03_tibia,specimen03,tibia,4,3,0,specimen03_tibia__k3_s0,0 1 3,record04 record05 record07,43836,13104
+lower_limb,specimen03_tibia,specimen03,tibia,4,3,1,specimen03_tibia__k3_s1,1 2 3,record05 record06 record07,41437,13104
+lower_limb,specimen03_tibia,specimen03,tibia,4,3,2,specimen03_tibia__k3_s2,0 1 2,record04 record05 record06,45046,14019
+lower_limb,specimen03_fibula,specimen03,fibula,3,2,0,specimen03_fibula__k2_s0,0 1,record01 record02,25151,12339
+lower_limb,specimen03_fibula,specimen03,fibula,3,2,1,specimen03_fibula__k2_s1,0 2,record01 record03,25342,12339
+lower_limb,specimen03_fibula,specimen03,fibula,3,2,2,specimen03_fibula__k2_s2,1 2,record02 record03,25815,12812
+lower_limb,specimen04_foot,specimen04,foot,3,2,0,specimen04_foot__k2_s0,0 1,record05 record06,8521,4236
+lower_limb,specimen04_foot,specimen04,foot,3,2,1,specimen04_foot__k2_s1,1 2,record06 record07,10800,4236
+lower_limb,specimen04_foot,specimen04,foot,3,2,2,specimen04_foot__k2_s2,0 2,record05 record07,10849,4285
+lower_limb,specimen04_tibia,specimen04,tibia,4,2,0,specimen04_tibia__k2_s0,1 3,record02 record04,25057,12082
+lower_limb,specimen04_tibia,specimen04,tibia,4,2,1,specimen04_tibia__k2_s1,2 3,record03 record04,22528,10446
+lower_limb,specimen04_tibia,specimen04,tibia,4,2,2,specimen04_tibia__k2_s2,0 3,record01 record04,24196,12082
+lower_limb,specimen04_tibia,specimen04,tibia,4,3,0,specimen04_tibia__k3_s0,0 1 2,record01 record02 record03,35535,10446
+lower_limb,specimen04_tibia,specimen04,tibia,4,3,1,specimen04_tibia__k3_s1,0 2 3,record01 record03 record04,34642,10446
+lower_limb,specimen04_tibia,specimen04,tibia,4,3,2,specimen04_tibia__k3_s2,0 1 3,record01 record02 record04,37171,12082
+lower_limb,specimen04_fibula,specimen04,fibula,3,2,0,specimen04_fibula__k2_s0,0 1,record08 record09,32592,14518
+lower_limb,specimen04_fibula,specimen04,fibula,3,2,1,specimen04_fibula__k2_s1,1 2,record09 record10,28654,14136
+lower_limb,specimen04_fibula,specimen04,fibula,3,2,2,specimen04_fibula__k2_s2,0 2,record08 record10,32210,14136
+lower_limb,specimen05_foot,specimen05,foot,3,2,0,specimen05_foot__k2_s0,1 2,record05 record07,21324,8170
+lower_limb,specimen05_foot,specimen05,foot,3,2,1,specimen05_foot__k2_s1,0 1,record04 record05,19485,8170
+lower_limb,specimen05_foot,specimen05,foot,3,2,2,specimen05_foot__k2_s2,0 2,record04 record07,24469,11315
+lower_limb,specimen05_tibia,specimen05,tibia,3,2,0,specimen05_tibia__k2_s0,1 2,record09 record10,34360,15706
+lower_limb,specimen05_tibia,specimen05,tibia,3,2,1,specimen05_tibia__k2_s1,0 2,record08 record10,32610,15706
+lower_limb,specimen05_tibia,specimen05,tibia,3,2,2,specimen05_tibia__k2_s2,0 1,record08 record09,35558,16904
+lower_limb,specimen05_fibula,specimen05,fibula,3,2,0,specimen05_fibula__k2_s0,1 2,record02 record03,21496,10559
+lower_limb,specimen05_fibula,specimen05,fibula,3,2,1,specimen05_fibula__k2_s1,0 2,record01 record03,22150,10937
+lower_limb,specimen05_fibula,specimen05,fibula,3,2,2,specimen05_fibula__k2_s2,0 1,record01 record02,21772,10559
+lower_limb,specimen06_foot,specimen06,foot,3,2,0,specimen06_foot__k2_s0,0 2,record05 record07,20413,8992
+lower_limb,specimen06_foot,specimen06,foot,3,2,1,specimen06_foot__k2_s1,1 2,record06 record07,15846,6854
+lower_limb,specimen06_foot,specimen06,foot,3,2,2,specimen06_foot__k2_s2,0 1,record05 record06,18275,6854
+lower_limb,specimen06_tibia,specimen06,tibia,3,2,0,specimen06_tibia__k2_s0,0 1,record01 record02,37003,15621
+lower_limb,specimen06_tibia,specimen06,tibia,3,2,1,specimen06_tibia__k2_s1,0 2,record01 record03,40378,15621
+lower_limb,specimen06_tibia,specimen06,tibia,3,2,2,specimen06_tibia__k2_s2,1 2,record02 record03,46139,21382
+lower_limb,specimen06_fibula,specimen06,fibula,3,2,0,specimen06_fibula__k2_s0,0 2,record08 record10,16788,8362
+lower_limb,specimen06_fibula,specimen06,fibula,3,2,1,specimen06_fibula__k2_s1,1 2,record09 record10,16239,7813
+lower_limb,specimen06_fibula,specimen06,fibula,3,2,2,specimen06_fibula__k2_s2,0 1,record08 record09,16175,7813
+lower_limb,specimen07_foot,specimen07,foot,3,2,0,specimen07_foot__k2_s0,1 2,record06 record07,21566,10557
+lower_limb,specimen07_foot,specimen07,foot,3,2,1,specimen07_foot__k2_s1,0 2,record04 record07,21377,10368
+lower_limb,specimen07_foot,specimen07,foot,3,2,2,specimen07_foot__k2_s2,0 1,record04 record06,20925,10368
+lower_limb,specimen07_tibia,specimen07,tibia,3,2,0,specimen07_tibia__k2_s0,1 2,record02 record03,30187,14933
+lower_limb,specimen07_tibia,specimen07,tibia,3,2,1,specimen07_tibia__k2_s1,0 1,record01 record02,25411,10157
+lower_limb,specimen07_tibia,specimen07,tibia,3,2,2,specimen07_tibia__k2_s2,0 2,record01 record03,25090,10157
+lower_limb,specimen07_fibula,specimen07,fibula,3,2,0,specimen07_fibula__k2_s0,0 1,record08 record09,33181,16383
+lower_limb,specimen07_fibula,specimen07,fibula,3,2,1,specimen07_fibula__k2_s1,1 2,record09 record10,32715,15917
+lower_limb,specimen07_fibula,specimen07,fibula,3,2,2,specimen07_fibula__k2_s2,0 2,record08 record10,32300,15917
+lower_limb,specimen08_foot,specimen08,foot,3,2,0,specimen08_foot__k2_s0,0 1,record04 record05,21535,10098
+lower_limb,specimen08_foot,specimen08,foot,3,2,1,specimen08_foot__k2_s1,1 2,record05 record06,20136,8699
+lower_limb,specimen08_foot,specimen08,foot,3,2,2,specimen08_foot__k2_s2,0 2,record04 record06,18797,8699
+lower_limb,specimen08_tibia,specimen08,tibia,3,2,0,specimen08_tibia__k2_s0,0 1,record07 record08,46069,22561
+lower_limb,specimen08_tibia,specimen08,tibia,3,2,1,specimen08_tibia__k2_s1,0 2,record07 record09,46321,22561
+lower_limb,specimen08_tibia,specimen08,tibia,3,2,2,specimen08_tibia__k2_s2,1 2,record08 record09,47268,23508
+lower_limb,specimen08_fibula,specimen08,fibula,3,2,0,specimen08_fibula__k2_s0,0 1,record01 record02,22547,10600
+lower_limb,specimen08_fibula,specimen08,fibula,3,2,1,specimen08_fibula__k2_s1,1 2,record02 record03,23475,10600
+lower_limb,specimen08_fibula,specimen08,fibula,3,2,2,specimen08_fibula__k2_s2,0 2,record01 record03,24822,11947
+lower_limb,specimen09_foot,specimen09,foot,3,2,0,specimen09_foot__k2_s0,0 2,record04 record06,18996,7513
+lower_limb,specimen09_foot,specimen09,foot,3,2,1,specimen09_foot__k2_s1,1 2,record05 record06,18673,7190
+lower_limb,specimen09_foot,specimen09,foot,3,2,2,specimen09_foot__k2_s2,0 1,record04 record05,14703,7190
+lower_limb,specimen09_tibia,specimen09,tibia,3,2,0,specimen09_tibia__k2_s0,0 1,record07 record08,56525,26678
+lower_limb,specimen09_tibia,specimen09,tibia,3,2,1,specimen09_tibia__k2_s1,0 2,record07 record09,52709,26031
+lower_limb,specimen09_tibia,specimen09,tibia,3,2,2,specimen09_tibia__k2_s2,1 2,record08 record09,55878,26031
+lower_limb,specimen10_tibia,specimen10,tibia,3,2,0,specimen10_tibia__k2_s0,1 2,record08 record09,19410,9321
+lower_limb,specimen10_tibia,specimen10,tibia,3,2,1,specimen10_tibia__k2_s1,0 1,record07 record08,24951,9321
+lower_limb,specimen10_tibia,specimen10,tibia,3,2,2,specimen10_tibia__k2_s2,0 2,record07 record09,25719,10089
+lower_limb,specimen10_fibula,specimen10,fibula,3,2,0,specimen10_fibula__k2_s0,0 1,record01 record02,16490,6884
+lower_limb,specimen10_fibula,specimen10,fibula,3,2,1,specimen10_fibula__k2_s1,1 2,record02 record03,20541,9606
+lower_limb,specimen10_fibula,specimen10,fibula,3,2,2,specimen10_fibula__k2_s2,0 2,record01 record03,17819,6884
+lower_limb,specimen11_foot,specimen11,foot,3,2,0,specimen11_foot__k2_s0,0 1,record04 record05,5339,2260
+lower_limb,specimen11_foot,specimen11,foot,3,2,1,specimen11_foot__k2_s1,1 2,record05 record06,7109,2260
+lower_limb,specimen11_foot,specimen11,foot,3,2,2,specimen11_foot__k2_s2,0 2,record04 record06,7928,3079
+lower_limb,specimen11_tibia,specimen11,tibia,3,2,0,specimen11_tibia__k2_s0,1 2,record02 record03,15358,7266
+lower_limb,specimen11_tibia,specimen11,tibia,3,2,1,specimen11_tibia__k2_s1,0 1,record01 record02,15091,7266
+lower_limb,specimen11_tibia,specimen11,tibia,3,2,2,specimen11_tibia__k2_s2,0 2,record01 record03,15917,7825
+lower_limb,specimen11_fibula,specimen11,fibula,3,2,0,specimen11_fibula__k2_s0,0 1,record07 record08,16895,7621
+lower_limb,specimen11_fibula,specimen11,fibula,3,2,1,specimen11_fibula__k2_s1,1 2,record08 record09,15390,7621
+lower_limb,specimen11_fibula,specimen11,fibula,3,2,2,specimen11_fibula__k2_s2,0 2,record07 record09,17043,7769
+lower_limb,specimen12_foot,specimen12,foot,3,2,0,specimen12_foot__k2_s0,0 2,record04 record06,6140,2521
+lower_limb,specimen12_foot,specimen12,foot,3,2,1,specimen12_foot__k2_s1,0 1,record04 record05,5501,2521
+lower_limb,specimen12_foot,specimen12,foot,3,2,2,specimen12_foot__k2_s2,1 2,record05 record06,6599,2980
+lower_limb,specimen12_tibia,specimen12,tibia,3,2,0,specimen12_tibia__k2_s0,1 2,record08 record09,12357,4942
+lower_limb,specimen12_tibia,specimen12,tibia,3,2,1,specimen12_tibia__k2_s1,0 1,record07 record08,13424,6009
+lower_limb,specimen12_tibia,specimen12,tibia,3,2,2,specimen12_tibia__k2_s2,0 2,record07 record09,10951,4942
+lower_limb,specimen12_fibula,specimen12,fibula,3,2,0,specimen12_fibula__k2_s0,1 2,record02 record03,20802,9378
+lower_limb,specimen12_fibula,specimen12,fibula,3,2,1,specimen12_fibula__k2_s1,0 1,record01 record02,16209,6831
+lower_limb,specimen12_fibula,specimen12,fibula,3,2,2,specimen12_fibula__k2_s2,0 2,record01 record03,18255,6831
+lower_limb,specimen13_foot,specimen13,foot,4,2,0,specimen13_foot__k2_s0,0 3,record04 record07,4723,1657
+lower_limb,specimen13_foot,specimen13,foot,4,2,1,specimen13_foot__k2_s1,0 1,record04 record05,3416,1657
+lower_limb,specimen13_foot,specimen13,foot,4,2,2,specimen13_foot__k2_s2,1 2,record05 record06,3332,1573
+lower_limb,specimen13_foot,specimen13,foot,4,3,0,specimen13_foot__k3_s0,0 1 2,record04 record05 record06,4989,1573
+lower_limb,specimen13_foot,specimen13,foot,4,3,1,specimen13_foot__k3_s1,0 1 3,record04 record05 record07,6482,1657
+lower_limb,specimen13_foot,specimen13,foot,4,3,2,specimen13_foot__k3_s2,0 2 3,record04 record06 record07,6296,1573
+lower_limb,specimen13_tibia,specimen13,tibia,3,2,0,specimen13_tibia__k2_s0,0 1,record08 record09,27891,9144
+lower_limb,specimen13_tibia,specimen13,tibia,3,2,1,specimen13_tibia__k2_s1,1 2,record09 record10,24119,9144
+lower_limb,specimen13_tibia,specimen13,tibia,3,2,2,specimen13_tibia__k2_s2,0 2,record08 record10,33722,14975
+lower_limb,specimen13_fibula,specimen13,fibula,3,2,0,specimen13_fibula__k2_s0,1 2,record02 record03,26291,12186
+lower_limb,specimen13_fibula,specimen13,fibula,3,2,1,specimen13_fibula__k2_s1,0 1,record01 record02,23599,11413
+lower_limb,specimen13_fibula,specimen13,fibula,3,2,2,specimen13_fibula__k2_s2,0 2,record01 record03,25518,11413
+lower_limb,specimen14_foot,specimen14,foot,4,2,0,specimen14_foot__k2_s0,1 3,record06 record08,23975,9231
+lower_limb,specimen14_foot,specimen14,foot,4,2,1,specimen14_foot__k2_s1,2 3,record07 record08,27866,13122
+lower_limb,specimen14_foot,specimen14,foot,4,2,2,specimen14_foot__k2_s2,0 3,record05 record08,25973,11229
+lower_limb,specimen14_foot,specimen14,foot,4,3,0,specimen14_foot__k3_s0,1 2 3,record06 record07 record08,37097,9231
+lower_limb,specimen14_foot,specimen14,foot,4,3,1,specimen14_foot__k3_s1,0 2 3,record05 record07 record08,39095,11229
+lower_limb,specimen14_foot,specimen14,foot,4,3,2,specimen14_foot__k3_s2,0 1 2,record05 record06 record07,33582,9231
+lower_limb,specimen14_tibia,specimen14,tibia,3,2,0,specimen14_tibia__k2_s0,0 2,record02 record04,44102,21043
+lower_limb,specimen14_tibia,specimen14,tibia,3,2,1,specimen14_tibia__k2_s1,0 1,record02 record03,43245,21043
+lower_limb,specimen14_tibia,specimen14,tibia,3,2,2,specimen14_tibia__k2_s2,1 2,record03 record04,45261,22202
+lower_limb,specimen14_fibula,specimen14,fibula,4,2,0,specimen14_fibula__k2_s0,0 2,record09 record11,17725,7423
+lower_limb,specimen14_fibula,specimen14,fibula,4,2,1,specimen14_fibula__k2_s1,0 3,record09 record12,17742,7440
+lower_limb,specimen14_fibula,specimen14,fibula,4,2,2,specimen14_fibula__k2_s2,2 3,record11 record12,14863,7423
+lower_limb,specimen14_fibula,specimen14,fibula,4,3,0,specimen14_fibula__k3_s0,0 1 2,record09 record10 record11,24906,7181
+lower_limb,specimen14_fibula,specimen14,fibula,4,3,1,specimen14_fibula__k3_s1,1 2 3,record10 record11 record12,22044,7181
+lower_limb,specimen14_fibula,specimen14,fibula,4,3,2,specimen14_fibula__k3_s2,0 1 3,record09 record10 record12,24923,7181
+hip,specimen00_left_femur,specimen00,left_femur,6,2,0,specimen00_left_femur__k2_s0,4 5,left_femur_coronal/record02 left_femur_coronal/record03,1541,96
+hip,specimen00_left_femur,specimen00,left_femur,6,2,1,specimen00_left_femur__k2_s1,0 5,left_femur_axial/record04 left_femur_coronal/record03,6752,96
+hip,specimen00_left_femur,specimen00,left_femur,6,2,2,specimen00_left_femur__k2_s2,3 5,left_femur_coronal/record01 left_femur_coronal/record03,498,96
+hip,specimen00_left_femur,specimen00,left_femur,6,3,0,specimen00_left_femur__k3_s0,0 2 4,left_femur_axial/record04 left_femur_axial/record06 left_femur_coronal/record02,16979,1445
+hip,specimen00_left_femur,specimen00,left_femur,6,3,1,specimen00_left_femur__k3_s1,0 1 4,left_femur_axial/record04 left_femur_axial/record05 left_femur_coronal/record02,16886,1445
+hip,specimen00_left_femur,specimen00,left_femur,6,3,2,specimen00_left_femur__k3_s2,1 2 4,left_femur_axial/record05 left_femur_axial/record06 left_femur_coronal/record02,19108,1445
+hip,specimen00_left_femur,specimen00,left_femur,6,4,0,specimen00_left_femur__k4_s0,1 3 4 5,left_femur_axial/record05 left_femur_coronal/record01 left_femur_coronal/record02 left_femur_coronal/record03,10728,96
+hip,specimen00_left_femur,specimen00,left_femur,6,4,1,specimen00_left_femur__k4_s1,0 1 3 5,left_femur_axial/record04 left_femur_axial/record05 left_femur_coronal/record01 left_femur_coronal/record03,15939,96
+hip,specimen00_left_femur,specimen00,left_femur,6,4,2,specimen00_left_femur__k4_s2,0 1 4 5,left_femur_axial/record04 left_femur_axial/record05 left_femur_coronal/record02 left_femur_coronal/record03,16982,96
+hip,specimen00_right_femur,specimen00,right_femur,6,2,0,specimen00_right_femur__k2_s0,0 4,right_femur_axial/record07 right_femur_coronal/record11,6420,738
+hip,specimen00_right_femur,specimen00,right_femur,6,2,1,specimen00_right_femur__k2_s1,1 4,right_femur_axial/record08 right_femur_coronal/record11,7167,738
+hip,specimen00_right_femur,specimen00,right_femur,6,2,2,specimen00_right_femur__k2_s2,1 5,right_femur_axial/record08 right_femur_coronal/record12,7639,1210
+hip,specimen00_right_femur,specimen00,right_femur,6,3,0,specimen00_right_femur__k3_s0,0 1 4,right_femur_axial/record07 right_femur_axial/record08 right_femur_coronal/record11,12849,738
+hip,specimen00_right_femur,specimen00,right_femur,6,3,1,specimen00_right_femur__k3_s1,0 1 2,right_femur_axial/record07 right_femur_axial/record08 right_femur_axial/record09,20189,5682
+hip,specimen00_right_femur,specimen00,right_femur,6,3,2,specimen00_right_femur__k3_s2,1 2 3,right_femur_axial/record08 right_femur_axial/record09 right_femur_coronal/record10,18601,4094
+hip,specimen00_right_femur,specimen00,right_femur,6,4,0,specimen00_right_femur__k4_s0,0 1 4 5,right_femur_axial/record07 right_femur_axial/record08 right_femur_coronal/record11 right_femur_coronal/record12,14059,738
+hip,specimen00_right_femur,specimen00,right_femur,6,4,1,specimen00_right_femur__k4_s1,1 3 4 5,right_femur_axial/record08 right_femur_coronal/record10 right_femur_coronal/record11 right_femur_coronal/record12,12471,738
+hip,specimen00_right_femur,specimen00,right_femur,6,4,2,specimen00_right_femur__k4_s2,0 2 4 5,right_femur_axial/record07 right_femur_axial/record09 right_femur_coronal/record11 right_femur_coronal/record12,15708,738
+hip,specimen00_pelvis,specimen00,pelvis,12,2,0,specimen00_pelvis__k2_s0,0 11,left_pelvis_axial/record04 right_pelvis_coronal/record12,15048,7203
+hip,specimen00_pelvis,specimen00,pelvis,12,2,1,specimen00_pelvis__k2_s1,0 8,left_pelvis_axial/record04 right_pelvis_axial/record09,12080,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,2,2,specimen00_pelvis__k2_s2,4 8,left_pelvis_coronal/record02 right_pelvis_axial/record09,14839,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,3,0,specimen00_pelvis__k3_s0,2 6 7,left_pelvis_axial/record06 right_pelvis_axial/record07 right_pelvis_axial/record08,20864,5340
+hip,specimen00_pelvis,specimen00,pelvis,12,3,1,specimen00_pelvis__k3_s1,5 9 10,left_pelvis_coronal/record03 right_pelvis_coronal/record10 right_pelvis_coronal/record11,27605,6485
+hip,specimen00_pelvis,specimen00,pelvis,12,3,2,specimen00_pelvis__k3_s2,4 5 10,left_pelvis_coronal/record02 left_pelvis_coronal/record03 right_pelvis_coronal/record11,31082,8202
+hip,specimen00_pelvis,specimen00,pelvis,12,4,0,specimen00_pelvis__k4_s0,2 3 9 10,left_pelvis_axial/record06 left_pelvis_coronal/record01 right_pelvis_coronal/record10 right_pelvis_coronal/record11,27476,5340
+hip,specimen00_pelvis,specimen00,pelvis,12,4,1,specimen00_pelvis__k4_s1,0 4 6 11,left_pelvis_axial/record04 left_pelvis_coronal/record02 right_pelvis_axial/record07 right_pelvis_coronal/record12,33029,7203
+hip,specimen00_pelvis,specimen00,pelvis,12,4,2,specimen00_pelvis__k4_s2,3 4 8 10,left_pelvis_coronal/record01 left_pelvis_coronal/record02 right_pelvis_axial/record09 right_pelvis_coronal/record11,30490,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,6,0,specimen00_pelvis__k6_s0,2 3 7 8 9 10,left_pelvis_axial/record06 left_pelvis_coronal/record01 right_pelvis_axial/record08 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11,39858,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,6,1,specimen00_pelvis__k6_s1,0 1 2 3 6 7,left_pelvis_axial/record04 left_pelvis_axial/record05 left_pelvis_axial/record06 left_pelvis_coronal/record01 right_pelvis_axial/record07 right_pelvis_axial/record08,42130,5340
+hip,specimen00_pelvis,specimen00,pelvis,12,6,2,specimen00_pelvis__k6_s2,0 1 4 5 8 10,left_pelvis_axial/record04 left_pelvis_axial/record05 left_pelvis_coronal/record02 left_pelvis_coronal/record03 right_pelvis_axial/record09 right_pelvis_coronal/record11,49776,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,8,0,specimen00_pelvis__k8_s0,2 4 5 6 8 9 10 11,left_pelvis_axial/record06 left_pelvis_coronal/record02 left_pelvis_coronal/record03 right_pelvis_axial/record07 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11 right_pelvis_coronal/record12,63648,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,8,1,specimen00_pelvis__k8_s1,1 3 5 6 8 9 10 11,left_pelvis_axial/record05 left_pelvis_coronal/record01 left_pelvis_coronal/record03 right_pelvis_axial/record07 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11 right_pelvis_coronal/record12,62409,4877
+hip,specimen00_pelvis,specimen00,pelvis,12,8,2,specimen00_pelvis__k8_s2,1 2 4 5 6 7 8 9,left_pelvis_axial/record05 left_pelvis_axial/record06 left_pelvis_coronal/record02 left_pelvis_coronal/record03 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_axial/record09 right_pelvis_coronal/record10,61720,4877
+hip,specimen01_left_femur,specimen01,left_femur,9,2,0,specimen01_left_femur__k2_s0,2 8,left_femur_axial/record14 left_femur_coronal/record18,12063,3412
+hip,specimen01_left_femur,specimen01,left_femur,9,2,1,specimen01_left_femur__k2_s1,0 4,left_femur_axial/record03 left_femur_coronal/record05,9994,2330
+hip,specimen01_left_femur,specimen01,left_femur,9,2,2,specimen01_left_femur__k2_s2,4 7,left_femur_coronal/record05 left_femur_coronal/record17,3980,1650
+hip,specimen01_left_femur,specimen01,left_femur,9,3,0,specimen01_left_femur__k3_s0,0 1 7,left_femur_axial/record03 left_femur_axial/record13 left_femur_coronal/record17,16404,1650
+hip,specimen01_left_femur,specimen01,left_femur,9,3,1,specimen01_left_femur__k3_s1,2 5 8,left_femur_axial/record14 left_femur_coronal/record06 left_femur_coronal/record18,13140,1077
+hip,specimen01_left_femur,specimen01,left_femur,9,3,2,specimen01_left_femur__k3_s2,1 3 8,left_femur_axial/record13 left_femur_axial/record15 left_femur_coronal/record18,17764,3412
+hip,specimen01_left_femur,specimen01,left_femur,9,4,0,specimen01_left_femur__k4_s0,0 2 4 5,left_femur_axial/record03 left_femur_axial/record14 left_femur_coronal/record05 left_femur_coronal/record06,19722,1077
+hip,specimen01_left_femur,specimen01,left_femur,9,4,1,specimen01_left_femur__k4_s1,2 3 7 8,left_femur_axial/record14 left_femur_axial/record15 left_femur_coronal/record17 left_femur_coronal/record18,20975,1650
+hip,specimen01_left_femur,specimen01,left_femur,9,4,2,specimen01_left_femur__k4_s2,0 1 3 7,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record15 left_femur_coronal/record17,23666,1650
+hip,specimen01_left_femur,specimen01,left_femur,9,6,0,specimen01_left_femur__k6_s0,0 1 2 4 6 8,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record14 left_femur_coronal/record05 left_femur_coronal/record16 left_femur_coronal/record18,30933,1786
+hip,specimen01_left_femur,specimen01,left_femur,9,6,1,specimen01_left_femur__k6_s1,0 1 3 4 6 8,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record15 left_femur_coronal/record05 left_femur_coronal/record16 left_femur_coronal/record18,29544,1786
+hip,specimen01_left_femur,specimen01,left_femur,9,6,2,specimen01_left_femur__k6_s2,0 1 3 4 5 7,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record15 left_femur_coronal/record05 left_femur_coronal/record06 left_femur_coronal/record17,27073,1077
+hip,specimen01_left_femur,specimen01,left_femur,9,8,0,specimen01_left_femur__k8_s0,1 2 3 4 5 6 7 8,left_femur_axial/record13 left_femur_axial/record14 left_femur_axial/record15 left_femur_coronal/record05 left_femur_coronal/record06 left_femur_coronal/record16 left_femur_coronal/record17 left_femur_coronal/record18,33258,1077
+hip,specimen01_left_femur,specimen01,left_femur,9,8,1,specimen01_left_femur__k8_s1,0 1 2 3 4 6 7 8,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record14 left_femur_axial/record15 left_femur_coronal/record05 left_femur_coronal/record16 left_femur_coronal/record17 left_femur_coronal/record18,39845,1650
+hip,specimen01_left_femur,specimen01,left_femur,9,8,2,specimen01_left_femur__k8_s2,0 1 2 3 4 5 6 7,left_femur_axial/record03 left_femur_axial/record13 left_femur_axial/record14 left_femur_axial/record15 left_femur_coronal/record05 left_femur_coronal/record06 left_femur_coronal/record16 left_femur_coronal/record17,37510,1077
+hip,specimen01_right_femur,specimen01,right_femur,6,2,0,specimen01_right_femur__k2_s0,0 4,right_femur_axial/record09 right_femur_coronal/record23,10764,3109
+hip,specimen01_right_femur,specimen01,right_femur,6,2,1,specimen01_right_femur__k2_s1,2 4,right_femur_axial/record20 right_femur_coronal/record23,7868,3109
+hip,specimen01_right_femur,specimen01,right_femur,6,2,2,specimen01_right_femur__k2_s2,0 1,right_femur_axial/record09 right_femur_axial/record19,14521,6866
+hip,specimen01_right_femur,specimen01,right_femur,6,3,0,specimen01_right_femur__k3_s0,2 4 5,right_femur_axial/record20 right_femur_coronal/record23 right_femur_coronal/record24,11839,3109
+hip,specimen01_right_femur,specimen01,right_femur,6,3,1,specimen01_right_femur__k3_s1,1 2 5,right_femur_axial/record19 right_femur_axial/record20 right_femur_coronal/record24,15596,3971
+hip,specimen01_right_femur,specimen01,right_femur,6,3,2,specimen01_right_femur__k3_s2,0 2 3,right_femur_axial/record09 right_femur_axial/record20 right_femur_axial/record21,18905,4759
+hip,specimen01_right_femur,specimen01,right_femur,6,4,0,specimen01_right_femur__k4_s0,0 1 3 5,right_femur_axial/record09 right_femur_axial/record19 right_femur_axial/record21 right_femur_coronal/record24,24983,3971
+hip,specimen01_right_femur,specimen01,right_femur,6,4,1,specimen01_right_femur__k4_s1,0 2 3 5,right_femur_axial/record09 right_femur_axial/record20 right_femur_axial/record21 right_femur_coronal/record24,22876,3971
+hip,specimen01_right_femur,specimen01,right_femur,6,4,2,specimen01_right_femur__k4_s2,0 2 3 4,right_femur_axial/record09 right_femur_axial/record20 right_femur_axial/record21 right_femur_coronal/record23,22014,3109
+hip,specimen01_pelvis,specimen01,pelvis,23,2,0,specimen01_pelvis__k2_s0,6 15,left_pelvis_coronal/record04 right_pelvis_axial/record20,23341,5883
+hip,specimen01_pelvis,specimen01,pelvis,23,2,1,specimen01_pelvis__k2_s1,12 20,right_pelvis_axial/record07 right_pelvis_coronal/record22,22028,8132
+hip,specimen01_pelvis,specimen01,pelvis,23,2,2,specimen01_pelvis__k2_s2,5 12,left_pelvis_axial/record15 right_pelvis_axial/record07,15054,6922
+hip,specimen01_pelvis,specimen01,pelvis,23,3,0,specimen01_pelvis__k3_s0,7 9 10,left_pelvis_coronal/record05 left_pelvis_coronal/record16 left_pelvis_coronal/record17,45581,14894
+hip,specimen01_pelvis,specimen01,pelvis,23,3,1,specimen01_pelvis__k3_s1,10 17 21,left_pelvis_coronal/record17 right_pelvis_coronal/record10 right_pelvis_coronal/record23,28502,1657
+hip,specimen01_pelvis,specimen01,pelvis,23,3,2,specimen01_pelvis__k3_s2,17 19 20,right_pelvis_coronal/record10 right_pelvis_coronal/record12 right_pelvis_coronal/record22,17653,1657
+hip,specimen01_pelvis,specimen01,pelvis,23,4,0,specimen01_pelvis__k4_s0,0 6 12 21,left_pelvis_axial/record01 left_pelvis_coronal/record04 right_pelvis_axial/record07 right_pelvis_coronal/record23,43137,5651
+hip,specimen01_pelvis,specimen01,pelvis,23,4,1,specimen01_pelvis__k4_s1,5 7 16 22,left_pelvis_axial/record15 left_pelvis_coronal/record05 right_pelvis_axial/record21 right_pelvis_coronal/record24,42442,6728
+hip,specimen01_pelvis,specimen01,pelvis,23,4,2,specimen01_pelvis__k4_s2,9 10 11 19,left_pelvis_coronal/record16 left_pelvis_coronal/record17 left_pelvis_coronal/record18 right_pelvis_coronal/record12,45862,2100
+hip,specimen01_pelvis,specimen01,pelvis,23,6,0,specimen01_pelvis__k6_s0,1 4 10 12 16 17,left_pelvis_axial/record02 left_pelvis_axial/record14 left_pelvis_coronal/record17 right_pelvis_axial/record07 right_pelvis_axial/record21 right_pelvis_coronal/record10,46046,1657
+hip,specimen01_pelvis,specimen01,pelvis,23,6,1,specimen01_pelvis__k6_s1,1 4 6 8 14 19,left_pelvis_axial/record02 left_pelvis_axial/record14 left_pelvis_coronal/record04 left_pelvis_coronal/record06 right_pelvis_axial/record19 right_pelvis_coronal/record12,59537,2100
+hip,specimen01_pelvis,specimen01,pelvis,23,6,2,specimen01_pelvis__k6_s2,1 9 10 12 18 20,left_pelvis_axial/record02 left_pelvis_coronal/record16 left_pelvis_coronal/record17 right_pelvis_axial/record07 right_pelvis_coronal/record11 right_pelvis_coronal/record22,62688,3755
+hip,specimen01_pelvis,specimen01,pelvis,23,8,0,specimen01_pelvis__k8_s0,1 3 4 5 8 9 15 22,left_pelvis_axial/record02 left_pelvis_axial/record13 left_pelvis_axial/record14 left_pelvis_axial/record15 left_pelvis_coronal/record06 left_pelvis_coronal/record16 right_pelvis_axial/record20 right_pelvis_coronal/record24,79056,5503
+hip,specimen01_pelvis,specimen01,pelvis,23,8,1,specimen01_pelvis__k8_s1,1 4 5 6 9 10 19 22,left_pelvis_axial/record02 left_pelvis_axial/record14 left_pelvis_axial/record15 left_pelvis_coronal/record04 left_pelvis_coronal/record16 left_pelvis_coronal/record17 right_pelvis_coronal/record12 right_pelvis_coronal/record24,83957,2100
+hip,specimen01_pelvis,specimen01,pelvis,23,8,2,specimen01_pelvis__k8_s2,0 1 4 6 14 15 17 19,left_pelvis_axial/record01 left_pelvis_axial/record02 left_pelvis_axial/record14 left_pelvis_coronal/record04 right_pelvis_axial/record19 right_pelvis_axial/record20 right_pelvis_coronal/record10 right_pelvis_coronal/record12,54508,1657
+hip,specimen02_left_femur,specimen02,left_femur,6,2,0,specimen02_left_femur__k2_s0,3 5,left_femur_coronal/record06 left_femur_coronal/record10,4238,2070
+hip,specimen02_left_femur,specimen02,left_femur,6,2,1,specimen02_left_femur__k2_s1,4 5,left_femur_coronal/record08 left_femur_coronal/record10,4357,2168
+hip,specimen02_left_femur,specimen02,left_femur,6,2,2,specimen02_left_femur__k2_s2,2 4,left_femur_axial/record12 left_femur_coronal/record08,8089,2189
+hip,specimen02_left_femur,specimen02,left_femur,6,3,0,specimen02_left_femur__k3_s0,1 2 5,left_femur_axial/record11 left_femur_axial/record12 left_femur_coronal/record10,15585,2168
+hip,specimen02_left_femur,specimen02,left_femur,6,3,1,specimen02_left_femur__k3_s1,0 1 3,left_femur_axial/record09 left_femur_axial/record11 left_femur_coronal/record06,17008,2070
+hip,specimen02_left_femur,specimen02,left_femur,6,3,2,specimen02_left_femur__k3_s2,3 4 5,left_femur_coronal/record06 left_femur_coronal/record08 left_femur_coronal/record10,6427,2070
+hip,specimen02_left_femur,specimen02,left_femur,6,4,0,specimen02_left_femur__k4_s0,0 1 4 5,left_femur_axial/record09 left_femur_axial/record11 left_femur_coronal/record08 left_femur_coronal/record10,19295,2168
+hip,specimen02_left_femur,specimen02,left_femur,6,4,1,specimen02_left_femur__k4_s1,1 2 3 4,left_femur_axial/record11 left_femur_axial/record12 left_femur_coronal/record06 left_femur_coronal/record08,17676,2070
+hip,specimen02_left_femur,specimen02,left_femur,6,4,2,specimen02_left_femur__k4_s2,2 3 4 5,left_femur_axial/record12 left_femur_coronal/record06 left_femur_coronal/record08 left_femur_coronal/record10,12327,2070
+hip,specimen02_right_femur,specimen02,right_femur,5,2,0,specimen02_right_femur__k2_s0,3 4,right_femur_coronal/record04 right_femur_coronal/record05,4778,1849
+hip,specimen02_right_femur,specimen02,right_femur,5,2,1,specimen02_right_femur__k2_s1,1 4,right_femur_axial/record02 right_femur_coronal/record05,9363,2929
+hip,specimen02_right_femur,specimen02,right_femur,5,2,2,specimen02_right_femur__k2_s2,2 3,right_femur_axial/record03 right_femur_coronal/record04,7443,1849
+hip,specimen02_right_femur,specimen02,right_femur,5,3,0,specimen02_right_femur__k3_s0,0 2 4,right_femur_axial/record01 right_femur_axial/record03 right_femur_coronal/record05,16301,2929
+hip,specimen02_right_femur,specimen02,right_femur,5,3,1,specimen02_right_femur__k3_s1,0 1 2,right_femur_axial/record01 right_femur_axial/record02 right_femur_axial/record03,19806,5594
+hip,specimen02_right_femur,specimen02,right_femur,5,3,2,specimen02_right_femur__k3_s2,0 2 3,right_femur_axial/record01 right_femur_axial/record03 right_femur_coronal/record04,15221,1849
+hip,specimen02_right_femur,specimen02,right_femur,5,4,0,specimen02_right_femur__k4_s0,0 1 2 4,right_femur_axial/record01 right_femur_axial/record02 right_femur_axial/record03 right_femur_coronal/record05,22735,2929
+hip,specimen02_right_femur,specimen02,right_femur,5,4,1,specimen02_right_femur__k4_s1,0 2 3 4,right_femur_axial/record01 right_femur_axial/record03 right_femur_coronal/record04 right_femur_coronal/record05,18150,1849
+hip,specimen02_right_femur,specimen02,right_femur,5,4,2,specimen02_right_femur__k4_s2,0 1 3 4,right_femur_axial/record01 right_femur_axial/record02 right_femur_coronal/record04 right_femur_coronal/record05,18990,1849
+hip,specimen02_pelvis,specimen02,pelvis,11,2,0,specimen02_pelvis__k2_s0,3 5,left_pelvis_coronal/record06 left_pelvis_coronal/record10,14830,6602
+hip,specimen02_pelvis,specimen02,pelvis,11,2,1,specimen02_pelvis__k2_s1,3 10,left_pelvis_coronal/record06 right_pelvis_coronal/record05,14676,6448
+hip,specimen02_pelvis,specimen02,pelvis,11,2,2,specimen02_pelvis__k2_s2,3 4,left_pelvis_coronal/record06 left_pelvis_coronal/record08,15970,7742
+hip,specimen02_pelvis,specimen02,pelvis,11,3,0,specimen02_pelvis__k3_s0,2 4 6,left_pelvis_axial/record12 left_pelvis_coronal/record08 right_pelvis_axial/record01,16062,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,3,1,specimen02_pelvis__k3_s1,3 5 9,left_pelvis_coronal/record06 left_pelvis_coronal/record10 right_pelvis_coronal/record04,22618,6602
+hip,specimen02_pelvis,specimen02,pelvis,11,3,2,specimen02_pelvis__k3_s2,3 6 8,left_pelvis_coronal/record06 right_pelvis_axial/record01 right_pelvis_axial/record03,16253,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,4,0,specimen02_pelvis__k4_s0,2 3 5 8,left_pelvis_axial/record12 left_pelvis_coronal/record06 left_pelvis_coronal/record10 right_pelvis_axial/record03,24359,4617
+hip,specimen02_pelvis,specimen02,pelvis,11,4,1,specimen02_pelvis__k4_s1,0 3 6 8,left_pelvis_axial/record09 left_pelvis_coronal/record06 right_pelvis_axial/record01 right_pelvis_axial/record03,21473,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,4,2,specimen02_pelvis__k4_s2,1 4 6 8,left_pelvis_axial/record11 left_pelvis_coronal/record08 right_pelvis_axial/record01 right_pelvis_axial/record03,21728,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,6,0,specimen02_pelvis__k6_s0,5 6 7 8 9 10,left_pelvis_coronal/record10 right_pelvis_axial/record01 right_pelvis_axial/record02 right_pelvis_axial/record03 right_pelvis_coronal/record04 right_pelvis_coronal/record05,33761,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,6,1,specimen02_pelvis__k6_s1,1 2 6 7 8 10,left_pelvis_axial/record11 left_pelvis_axial/record12 right_pelvis_axial/record01 right_pelvis_axial/record02 right_pelvis_axial/record03 right_pelvis_coronal/record05,30244,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,6,2,specimen02_pelvis__k6_s2,0 1 2 3 5 6,left_pelvis_axial/record09 left_pelvis_axial/record11 left_pelvis_axial/record12 left_pelvis_coronal/record06 left_pelvis_coronal/record10 right_pelvis_axial/record01,34331,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,8,0,specimen02_pelvis__k8_s0,0 1 4 5 6 7 8 9,left_pelvis_axial/record09 left_pelvis_axial/record11 left_pelvis_coronal/record08 left_pelvis_coronal/record10 right_pelvis_axial/record01 right_pelvis_axial/record02 right_pelvis_axial/record03 right_pelvis_coronal/record04,46236,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,8,1,specimen02_pelvis__k8_s1,0 2 4 5 6 7 8 10,left_pelvis_axial/record09 left_pelvis_axial/record12 left_pelvis_coronal/record08 left_pelvis_coronal/record10 right_pelvis_axial/record01 right_pelvis_axial/record02 right_pelvis_axial/record03 right_pelvis_coronal/record05,43847,3408
+hip,specimen02_pelvis,specimen02,pelvis,11,8,2,specimen02_pelvis__k8_s2,1 2 3 5 6 7 9 10,left_pelvis_axial/record11 left_pelvis_axial/record12 left_pelvis_coronal/record06 left_pelvis_coronal/record10 right_pelvis_axial/record01 right_pelvis_axial/record02 right_pelvis_coronal/record04 right_pelvis_coronal/record05,48245,3408
+hip,specimen03_left_femur,specimen03,left_femur,6,2,0,specimen03_left_femur__k2_s0,0 3,left_femur_axial/record01 left_femur_coronal/record04,4727,824
+hip,specimen03_left_femur,specimen03,left_femur,6,2,1,specimen03_left_femur__k2_s1,1 3,left_femur_axial/record02 left_femur_coronal/record04,6591,824
+hip,specimen03_left_femur,specimen03,left_femur,6,2,2,specimen03_left_femur__k2_s2,2 3,left_femur_axial/record03 left_femur_coronal/record04,7708,824
+hip,specimen03_left_femur,specimen03,left_femur,6,3,0,specimen03_left_femur__k3_s0,2 3 4,left_femur_axial/record03 left_femur_coronal/record04 left_femur_coronal/record05,7745,37
+hip,specimen03_left_femur,specimen03,left_femur,6,3,1,specimen03_left_femur__k3_s1,1 3 5,left_femur_axial/record02 left_femur_coronal/record04 left_femur_coronal/record06,8447,824
+hip,specimen03_left_femur,specimen03,left_femur,6,3,2,specimen03_left_femur__k3_s2,0 1 5,left_femur_axial/record01 left_femur_axial/record02 left_femur_coronal/record06,11526,1856
+hip,specimen03_left_femur,specimen03,left_femur,6,4,0,specimen03_left_femur__k4_s0,1 2 4 5,left_femur_axial/record02 left_femur_axial/record03 left_femur_coronal/record05 left_femur_coronal/record06,14544,37
+hip,specimen03_left_femur,specimen03,left_femur,6,4,1,specimen03_left_femur__k4_s1,0 1 2 3,left_femur_axial/record01 left_femur_axial/record02 left_femur_axial/record03 left_femur_coronal/record04,17378,824
+hip,specimen03_left_femur,specimen03,left_femur,6,4,2,specimen03_left_femur__k4_s2,2 3 4 5,left_femur_axial/record03 left_femur_coronal/record04 left_femur_coronal/record05 left_femur_coronal/record06,9601,37
+hip,specimen03_right_femur,specimen03,right_femur,6,2,0,specimen03_right_femur__k2_s0,0 4,right_femur_axial/record07 right_femur_coronal/record11,7281,1227
+hip,specimen03_right_femur,specimen03,right_femur,6,2,1,specimen03_right_femur__k2_s1,0 2,right_femur_axial/record07 right_femur_axial/record09,7898,1844
+hip,specimen03_right_femur,specimen03,right_femur,6,2,2,specimen03_right_femur__k2_s2,1 2,right_femur_axial/record08 right_femur_axial/record09,9457,1844
+hip,specimen03_right_femur,specimen03,right_femur,6,3,0,specimen03_right_femur__k3_s0,1 2 5,right_femur_axial/record08 right_femur_axial/record09 right_femur_coronal/record12,10468,1011
+hip,specimen03_right_femur,specimen03,right_femur,6,3,1,specimen03_right_femur__k3_s1,2 4 5,right_femur_axial/record09 right_femur_coronal/record11 right_femur_coronal/record12,4082,1011
+hip,specimen03_right_femur,specimen03,right_femur,6,3,2,specimen03_right_femur__k3_s2,1 4 5,right_femur_axial/record08 right_femur_coronal/record11 right_femur_coronal/record12,9851,1011
+hip,specimen03_right_femur,specimen03,right_femur,6,4,0,specimen03_right_femur__k4_s0,0 1 3 4,right_femur_axial/record07 right_femur_axial/record08 right_femur_coronal/record10 right_femur_coronal/record11,17003,1227
+hip,specimen03_right_femur,specimen03,right_femur,6,4,1,specimen03_right_femur__k4_s1,2 3 4 5,right_femur_axial/record09 right_femur_coronal/record10 right_femur_coronal/record11 right_femur_coronal/record12,6191,1011
+hip,specimen03_right_femur,specimen03,right_femur,6,4,2,specimen03_right_femur__k4_s2,0 2 3 5,right_femur_axial/record07 right_femur_axial/record09 right_femur_coronal/record10 right_femur_coronal/record12,11018,1011
+hip,specimen03_pelvis,specimen03,pelvis,12,2,0,specimen03_pelvis__k2_s0,5 6,left_pelvis_coronal/record06 right_pelvis_axial/record07,8766,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,2,1,specimen03_pelvis__k2_s1,4 9,left_pelvis_coronal/record05 right_pelvis_coronal/record10,13482,4938
+hip,specimen03_pelvis,specimen03,pelvis,12,2,2,specimen03_pelvis__k2_s2,6 11,right_pelvis_axial/record07 right_pelvis_coronal/record12,9282,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,3,0,specimen03_pelvis__k3_s0,1 2 11,left_pelvis_axial/record02 left_pelvis_axial/record03 right_pelvis_coronal/record12,15189,3640
+hip,specimen03_pelvis,specimen03,pelvis,12,3,1,specimen03_pelvis__k3_s1,3 6 7,left_pelvis_coronal/record04 right_pelvis_axial/record07 right_pelvis_axial/record08,25131,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,3,2,specimen03_pelvis__k3_s2,2 6 11,left_pelvis_axial/record03 right_pelvis_axial/record07 right_pelvis_coronal/record12,15128,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,4,0,specimen03_pelvis__k4_s0,4 5 8 9,left_pelvis_coronal/record05 left_pelvis_coronal/record06 right_pelvis_axial/record09 right_pelvis_coronal/record10,21719,3050
+hip,specimen03_pelvis,specimen03,pelvis,12,4,1,specimen03_pelvis__k4_s1,5 6 9 11,left_pelvis_coronal/record06 right_pelvis_axial/record07 right_pelvis_coronal/record10 right_pelvis_coronal/record12,19407,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,4,2,specimen03_pelvis__k4_s2,5 6 7 8,left_pelvis_coronal/record06 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_axial/record09,16163,3050
+hip,specimen03_pelvis,specimen03,pelvis,12,6,0,specimen03_pelvis__k6_s0,2 3 5 7 9 11,left_pelvis_axial/record03 left_pelvis_coronal/record04 left_pelvis_coronal/record06 right_pelvis_axial/record08 right_pelvis_coronal/record10 right_pelvis_coronal/record12,43226,4347
+hip,specimen03_pelvis,specimen03,pelvis,12,6,1,specimen03_pelvis__k6_s1,0 3 4 6 7 8,left_pelvis_axial/record01 left_pelvis_coronal/record04 left_pelvis_coronal/record05 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_axial/record09,39255,2530
+hip,specimen03_pelvis,specimen03,pelvis,12,6,2,specimen03_pelvis__k6_s2,2 3 4 8 10 11,left_pelvis_axial/record03 left_pelvis_coronal/record04 left_pelvis_coronal/record05 right_pelvis_axial/record09 right_pelvis_coronal/record11 right_pelvis_coronal/record12,47972,3050
+hip,specimen03_pelvis,specimen03,pelvis,12,8,0,specimen03_pelvis__k8_s0,1 2 4 6 7 9 10 11,left_pelvis_axial/record02 left_pelvis_axial/record03 left_pelvis_coronal/record05 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_coronal/record10 right_pelvis_coronal/record11 right_pelvis_coronal/record12,44221,3579
+hip,specimen03_pelvis,specimen03,pelvis,12,8,1,specimen03_pelvis__k8_s1,0 1 2 3 6 7 8 9,left_pelvis_axial/record01 left_pelvis_axial/record02 left_pelvis_axial/record03 left_pelvis_coronal/record04 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_axial/record09 right_pelvis_coronal/record10,45135,2530
+hip,specimen03_pelvis,specimen03,pelvis,12,8,2,specimen03_pelvis__k8_s2,0 1 4 5 6 7 9 10,left_pelvis_axial/record01 left_pelvis_axial/record02 left_pelvis_coronal/record05 left_pelvis_coronal/record06 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_coronal/record10 right_pelvis_coronal/record11,40389,2530
+hip,specimen04_left_femur,specimen04,left_femur,6,2,0,specimen04_left_femur__k2_s0,0 3,left_femur_axial/record01 left_femur_coronal/record04,5434,972
+hip,specimen04_left_femur,specimen04,left_femur,6,2,1,specimen04_left_femur__k2_s1,1 3,left_femur_axial/record02 left_femur_coronal/record04,12933,972
+hip,specimen04_left_femur,specimen04,left_femur,6,2,2,specimen04_left_femur__k2_s2,2 5,left_femur_axial/record03 left_femur_coronal/record06,11470,502
+hip,specimen04_left_femur,specimen04,left_femur,6,3,0,specimen04_left_femur__k3_s0,1 4 5,left_femur_axial/record02 left_femur_coronal/record05 left_femur_coronal/record06,15001,502
+hip,specimen04_left_femur,specimen04,left_femur,6,3,1,specimen04_left_femur__k3_s1,0 1 2,left_femur_axial/record01 left_femur_axial/record02 left_femur_axial/record03,27391,4462
+hip,specimen04_left_femur,specimen04,left_femur,6,3,2,specimen04_left_femur__k3_s2,0 1 5,left_femur_axial/record01 left_femur_axial/record02 left_femur_coronal/record06,16925,502
+hip,specimen04_left_femur,specimen04,left_femur,6,4,0,specimen04_left_femur__k4_s0,0 1 2 4,left_femur_axial/record01 left_femur_axial/record02 left_femur_axial/record03 left_femur_coronal/record05,29929,2538
+hip,specimen04_left_femur,specimen04,left_femur,6,4,1,specimen04_left_femur__k4_s1,2 3 4 5,left_femur_axial/record03 left_femur_coronal/record04 left_femur_coronal/record05 left_femur_coronal/record06,14980,502
+hip,specimen04_left_femur,specimen04,left_femur,6,4,2,specimen04_left_femur__k4_s2,0 1 3 4,left_femur_axial/record01 left_femur_axial/record02 left_femur_coronal/record04 left_femur_coronal/record05,19933,972
+hip,specimen04_right_femur,specimen04,right_femur,6,2,0,specimen04_right_femur__k2_s0,2 5,right_femur_axial/record09 right_femur_coronal/record12,9345,2887
+hip,specimen04_right_femur,specimen04,right_femur,6,2,1,specimen04_right_femur__k2_s1,3 4,right_femur_coronal/record10 right_femur_coronal/record11,4742,1915
+hip,specimen04_right_femur,specimen04,right_femur,6,2,2,specimen04_right_femur__k2_s2,0 5,right_femur_axial/record07 right_femur_coronal/record12,10451,2887
+hip,specimen04_right_femur,specimen04,right_femur,6,3,0,specimen04_right_femur__k3_s0,1 2 3,right_femur_axial/record08 right_femur_axial/record09 right_femur_coronal/record10,18450,2827
+hip,specimen04_right_femur,specimen04,right_femur,6,3,1,specimen04_right_femur__k3_s1,0 3 5,right_femur_axial/record07 right_femur_coronal/record10 right_femur_coronal/record12,13278,2827
+hip,specimen04_right_femur,specimen04,right_femur,6,3,2,specimen04_right_femur__k3_s2,0 3 4,right_femur_axial/record07 right_femur_coronal/record10 right_femur_coronal/record11,12306,1915
+hip,specimen04_right_femur,specimen04,right_femur,6,4,0,specimen04_right_femur__k4_s0,0 1 2 4,right_femur_axial/record07 right_femur_axial/record08 right_femur_axial/record09 right_femur_coronal/record11,25102,1915
+hip,specimen04_right_femur,specimen04,right_femur,6,4,1,specimen04_right_femur__k4_s1,1 3 4 5,right_femur_axial/record08 right_femur_coronal/record10 right_femur_coronal/record11 right_femur_coronal/record12,16794,1915
+hip,specimen04_right_femur,specimen04,right_femur,6,4,2,specimen04_right_femur__k4_s2,1 2 3 5,right_femur_axial/record08 right_femur_axial/record09 right_femur_coronal/record10 right_femur_coronal/record12,21337,2827
+hip,specimen04_pelvis,specimen04,pelvis,12,2,0,specimen04_pelvis__k2_s0,3 4,left_pelvis_coronal/record04 left_pelvis_coronal/record05,25426,11015
+hip,specimen04_pelvis,specimen04,pelvis,12,2,1,specimen04_pelvis__k2_s1,4 5,left_pelvis_coronal/record05 left_pelvis_coronal/record06,19846,5435
+hip,specimen04_pelvis,specimen04,pelvis,12,2,2,specimen04_pelvis__k2_s2,3 9,left_pelvis_coronal/record04 right_pelvis_coronal/record10,25093,11015
+hip,specimen04_pelvis,specimen04,pelvis,12,3,0,specimen04_pelvis__k3_s0,4 6 9,left_pelvis_coronal/record05 right_pelvis_axial/record07 right_pelvis_coronal/record10,34760,6271
+hip,specimen04_pelvis,specimen04,pelvis,12,3,1,specimen04_pelvis__k3_s1,1 2 9,left_pelvis_axial/record02 left_pelvis_axial/record03 right_pelvis_coronal/record10,19841,2063
+hip,specimen04_pelvis,specimen04,pelvis,12,3,2,specimen04_pelvis__k3_s2,0 5 10,left_pelvis_axial/record01 left_pelvis_coronal/record06 right_pelvis_coronal/record11,15270,1211
+hip,specimen04_pelvis,specimen04,pelvis,12,4,0,specimen04_pelvis__k4_s0,0 2 8 10,left_pelvis_axial/record01 left_pelvis_axial/record03 right_pelvis_axial/record09 right_pelvis_coronal/record11,14618,1083
+hip,specimen04_pelvis,specimen04,pelvis,12,4,1,specimen04_pelvis__k4_s1,4 5 9 10,left_pelvis_coronal/record05 left_pelvis_coronal/record06 right_pelvis_coronal/record10 right_pelvis_coronal/record11,42548,5435
+hip,specimen04_pelvis,specimen04,pelvis,12,4,2,specimen04_pelvis__k4_s2,1 5 7 8,left_pelvis_axial/record02 left_pelvis_coronal/record06 right_pelvis_axial/record08 right_pelvis_axial/record09,11137,1083
+hip,specimen04_pelvis,specimen04,pelvis,12,6,0,specimen04_pelvis__k6_s0,2 6 7 8 9 10,left_pelvis_axial/record03 right_pelvis_axial/record07 right_pelvis_axial/record08 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11,36312,1083
+hip,specimen04_pelvis,specimen04,pelvis,12,6,1,specimen04_pelvis__k6_s1,0 1 3 5 7 9,left_pelvis_axial/record01 left_pelvis_axial/record02 left_pelvis_coronal/record04 left_pelvis_coronal/record06 right_pelvis_axial/record08 right_pelvis_coronal/record10,36358,1211
+hip,specimen04_pelvis,specimen04,pelvis,12,6,2,specimen04_pelvis__k6_s2,1 2 3 4 6 7,left_pelvis_axial/record02 left_pelvis_axial/record03 left_pelvis_coronal/record04 left_pelvis_coronal/record05 right_pelvis_axial/record07 right_pelvis_axial/record08,40016,2063
+hip,specimen04_pelvis,specimen04,pelvis,12,8,0,specimen04_pelvis__k8_s0,0 2 3 4 5 6 8 10,left_pelvis_axial/record01 left_pelvis_axial/record03 left_pelvis_coronal/record04 left_pelvis_coronal/record05 left_pelvis_coronal/record06 right_pelvis_axial/record07 right_pelvis_axial/record09 right_pelvis_coronal/record11,51750,1083
+hip,specimen04_pelvis,specimen04,pelvis,12,8,1,specimen04_pelvis__k8_s1,0 1 3 4 8 9 10 11,left_pelvis_axial/record01 left_pelvis_axial/record02 left_pelvis_coronal/record04 left_pelvis_coronal/record05 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11 right_pelvis_coronal/record12,62364,1083
+hip,specimen04_pelvis,specimen04,pelvis,12,8,2,specimen04_pelvis__k8_s2,1 3 4 5 7 8 9 10,left_pelvis_axial/record02 left_pelvis_coronal/record04 left_pelvis_coronal/record05 left_pelvis_coronal/record06 right_pelvis_axial/record08 right_pelvis_axial/record09 right_pelvis_coronal/record10 right_pelvis_coronal/record11,59265,1083

@@ -1,0 +1,30 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cpu": [
+    "CPU(s):                                  16",
+    "Model name:                              Intel(R) Core(TM) Ultra 9 285K",
+    "Thread(s) per core:                      1",
+    "Core(s) per socket:                      16"
+  ],
+  "torch": "2.11.0+cu130",
+  "python": "3.10.20",
+  "parameters": {
+    "main_set_transformer": 181249,
+    "mlp_context": 11137,
+    "pointnet2": 966753
+  },
+  "detector": {
+    "record": "data/public/UltraBonesHip/specimen00/ultrasound_records/left_femur_axial/record04",
+    "frames_timed": 200,
+    "warmup_frames": 10,
+    "model": "FPN",
+    "smp_version": "0.3.3",
+    "parameters": 23149121,
+    "per_frame_batch1_ms_mean": 4.194065234987647,
+    "per_frame_batch1_ms_median": 3.864551996230148,
+    "per_frame_batch1_ms_min": 2.9863340023439378,
+    "per_frame_batch1_ms_max": 8.959983999375254,
+    "per_frame_batch32_ms": 3.6003455650643446,
+    "preprocess_read_resize_ms_per_frame": 66.72013327617952
+  }
+}

@@ -16,12 +16,16 @@ The study evaluates 42 lower-limb cases from 14 UltraBones100k specimens and 15 
 | Statistical outlier removal | 1.816 | 5.142 |
 | Plane ranking | 1.726 | 7.003 |
 | Random selection | 1.880 | 7.730 |
+| DBSCAN, retained clusters | 1.436 | 5.919 |
+| DBSCAN, largest cluster + SOR | 4.115 | 24.914 |
+| MLP on query context | 1.132 | 5.054 |
+| PointNet++ | **1.052** | 4.160 |
 | UltraBoneUDF | 1.252 | 4.883 |
 | FUNSR | 1.641 | 4.973 |
 | RoCoSDF | - | 8.101 |
-| **Geometric utility distillation** | **1.074** | **3.509** |
+| **Geometric utility distillation** | 1.074 | **3.509** |
 
-Geometric selectors use the same per-sweep counts as our method. The official implicit reconstruction methods fit the same utility-selected observations. Case results, specimen summaries and paired statistics are available in [paper_results/hip](paper_results/hip) and [paper_results/lower_limb](paper_results/lower_limb), including target, loss, spatial-selection and tracking ablations.
+SOR, plane ranking and random selection use the same per-sweep counts as our method, and the DBSCAN selectors set their own counts. The MLP and PointNet++ share the target, loss, policy selection and spatial allocation of our method. PointNet++ is comparable on the lower limb, where the paired difference in Chamfer-L1 distance has a 95% interval that includes zero. On Hip, our method has the lowest mean, by a margin that five specimens do not resolve. The official implicit reconstruction methods fit the same utility-selected observations. Case results, specimen summaries and paired statistics are available in [paper_results/hip](paper_results/hip) and [paper_results/lower_limb](paper_results/lower_limb), including target, loss, spatial-selection and tracking ablations. [paper_results/extended_evaluation](paper_results/extended_evaluation) holds the cluster selectors, learned point classifiers, positional ablation, off-target removal, runtime, sweep-count and failure-case results.
 
 ## Installation
 
@@ -70,7 +74,7 @@ For lower-limb inference, use a feature archive from `results/first_arrival_refi
 
 ## Training, comparisons and figures
 
-The [reproduction guide](docs/REPRODUCIBILITY.md) covers feature preparation, nested training, official UltraBoneUDF/FUNSR/RoCoSDF comparisons and tracking sensitivity. [Implementation details](docs/IMPLEMENTATION.md) describe the features, model, selection objective and theoretical bounds.
+The [reproduction guide](docs/REPRODUCIBILITY.md) covers feature preparation, nested training, official UltraBoneUDF/FUNSR/RoCoSDF comparisons, tracking sensitivity and the [extended evaluation](docs/REPRODUCIBILITY.md#extended-evaluation). [Implementation details](docs/IMPLEMENTATION.md) describe the features, model, selection objective and theoretical bounds.
 
 Figures and comparison tables can be generated directly from the packaged measurements:
 
@@ -94,4 +98,4 @@ docs/              Data, environment and reproduction guides
 
 The accompanying manuscript is *Geometric Utility Distillation for CT-Free Bone Surface Reconstruction From Tracked Ultrasound*. Software citation metadata is provided in [CITATION.cff](CITATION.cff).
 
-PFAD code is released under the [MIT License](LICENSE). [NOTICE.md](NOTICE.md) credits UltraBones100k, UltraBonesHip, Set Transformer, UltraBoneUDF, FUNSR and RoCoSDF and identifies the licenses for dataset-derived material and third-party components.
+PFAD code is released under the [MIT License](LICENSE). [NOTICE.md](NOTICE.md) credits UltraBones100k, UltraBonesHip, Set Transformer, PointNet++, UltraBoneUDF, FUNSR and RoCoSDF and identifies the licenses for dataset-derived material and third-party components.

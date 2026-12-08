@@ -1,0 +1,30 @@
+{
+  "lower_limb": [
+    [
+      "results/extended_evaluation/no_position/lower_limb",
+      "risk_set_transformer_capped_8_nopos",
+      "nopos_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/no_position/lower_limb",
+      "risk_set_transformer_capped_8_nopos_posterior_coverage",
+      "nopos_final",
+      false
+    ]
+  ],
+  "hip": [
+    [
+      "results/extended_evaluation/no_position/hip",
+      "risk_set_transformer_capped_8_nopos",
+      "nopos_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/no_position/hip",
+      "risk_set_transformer_capped_8_nopos_posterior_coverage",
+      "nopos_final",
+      false
+    ]
+  ]
+}

@@ -103,6 +103,73 @@ python scripts/manuscript/tmi_heads_only/generate_utility_surface_figures.py --c
 python scripts/manuscript/tmi_heads_only/generate_utility_surface_figures.py --rocosdf-fields
 ```
 
+## Extended evaluation
+
+The scripts in `scripts/extended_evaluation/` add cluster-based selectors, learned point classifiers, a positional ablation and post hoc analyses. They read the configurations and `results/` outputs of the lower-limb and Hip runs above without changing them, and write to `results/extended_evaluation/`. Set `PFAD_DATA_ROOT` when UltraBones100k is not under `data/UltraBones100k`.
+
+```bash
+# Cluster-based selectors: DBSCAN with retained clusters (radius and size fraction selected on the
+# training specimens) and the NeuralBoneReg preprocessing (largest DBSCAN cluster, then SOR).
+python scripts/extended_evaluation/cluster_selectors.py --cohort lower_limb
+python scripts/extended_evaluation/cluster_selectors.py --cohort hip
+
+# Context MLP, PointNet++ and the Set Transformer without positional context: nested training,
+# policy selection, spatial allocation and evaluation with the protocol of the main method.
+for name in mlp_context pointnet2 no_position; do
+  for cohort in lower_limb hip; do
+    python scripts/extended_evaluation/learned_scorers.py all \
+      --config configs/pfad/extended/${name}_${cohort}.json --device cuda:0
+  done
+done
+
+# Case, specimen and paired summaries against the released method.
+for study in cluster_selectors learned_classifiers no_position; do
+  python scripts/extended_evaluation/summarize.py --spec configs/pfad/extended/summary_${study}.json \
+    --out results/extended_evaluation/summaries/${study}
+done
+```
+
+The context MLP receives the 19 query-context entries without cross-sweep descriptors. PointNet++ receives the centered candidate positions with the response confidence, beam direction and requested anatomy. Its farthest-point sampling starts at a random point, so repeated inference differs slightly; the packaged predictions are the evaluated run. The positional ablation sets the six positional entries of the query context to zero in training and inference.
+
+```bash
+# Off-target and near-surface rates of every selector, post hoc against the training-label distances.
+python scripts/extended_evaluation/off_target_rates.py
+# Per-fold policies of the released models and support conditions of the implicit fits.
+python scripts/extended_evaluation/frozen_policies.py
+# Acquisition statistics from the tracking files and runtime per case.
+python scripts/extended_evaluation/acquisition.py
+python scripts/extended_evaluation/runtime.py --cpu --baselines
+# Sweep-count sensitivity: fixed subset draw, then frozen models and policies on every subset.
+export PFAD_RAW_RAYS=<raw_rays folder of scripts/audits/pfad_tcsvt/generate_acquisition_features.py>
+python scripts/extended_evaluation/sweep_count.py manifest
+python scripts/extended_evaluation/sweep_count.py run
+python scripts/extended_evaluation/sweep_count.py summarize
+# Failure cases: the foot and pelvis cases with the largest and the median surface Chamfer-L1.
+python scripts/extended_evaluation/failure_cases.py
+```
+
+The runtime script times cross-sweep evidence, input assembly, inference, quota and spatial selection and meshing from the candidates of each case, and the Hip response detector per frame. The detector timing needs the NeuralBoneReg code in `third_party/NeuralBoneReg`. The packaged timings come from one pass with `--cpu --baselines` on an RTX 5090; `timing.csv` keeps the GPU path of our method, and every final selection equals the packaged one.
+
+Packaged results are in `paper_results/extended_evaluation/`:
+
+| Folder | Contents |
+|---|---|
+| `cluster_selectors/` | Case, specimen and paired tables, selection masks and the per-fold DBSCAN policies |
+| `learned_classifiers/` | Case, specimen and paired tables; network outputs and final selections of the context MLP and PointNet++ |
+| `no_position/` | Case, specimen and paired tables; network outputs and final selections without positional context |
+| `off_target/` | Off-target removal, near-surface retention and off-target share per case, anatomy and cohort |
+| `frozen_policies/` | Per-fold policies of the released models; complete and gated surfaces of the implicit fits |
+| `runtime/` | Runtime per case, acquisition statistics, parameter counts and detector timing |
+| `sweep_count/` | Subset draw, subset results and the summary by number of sweeps |
+| `failure_cases/` | Error breakdown of the failure cases per case and sweep |
+
+The prediction archives use the format of `geometric_utility/predictions`: `probability` is the network output, utility is one minus it, and `selection_keep` is the final selection. The paired tables report the Chamfer-L1 distance of each method minus that of the released method, so positive values favor the released method, with 95% specimen-bootstrap intervals and, on the lower limb, exact two-sided sign-flip p values. They contain single comparisons without Holm adjustment. The summaries can be recomputed from the packaged case tables:
+
+```bash
+python scripts/extended_evaluation/summarize.py --spec configs/pfad/extended/summary_learned_classifiers.json \
+  --from-cases paper_results/extended_evaluation/learned_classifiers/cases.csv --out results/extended_evaluation/check
+```
+
 ## Statistical aggregation
 
 Results average realizations within anatomy where applicable, then anatomies within each specimen. Paired Chamfer-L1 effects, specimen-bootstrap intervals and exact two-sided sign-flip tests use the 14 lower-limb or five Hip specimen means. Holm adjustment is applied within each cohort and comparison family. Saved summaries contain the reported effects, intervals, improvement counts and adjusted p values.

@@ -1,0 +1,55 @@
+{
+  "methods": [
+    "mlp_context"
+  ],
+  "method_model": {
+    "mlp_context": "mlp_context"
+  },
+  "method_zero_context": {},
+  "target_distance_caps_mm": {
+    "mlp_context": 8.0
+  },
+  "method_epochs": {
+    "mlp_context": 24
+  },
+  "nested_policy": true,
+  "policy_criterion": "point_chamfer",
+  "distance_cap_mm": 256.0,
+  "binary_tolerance_mm": 2.0,
+  "epochs": 12,
+  "checkpoint_every_epochs": 4,
+  "batch_size": 8192,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 17,
+  "workers": 8,
+  "reference_neighbours": 16,
+  "teacher": "training-only clipped target CT distance divided by the fixed 8-mm cap",
+  "coordinates": "unchanged ultrasound observations",
+  "cohort": "lower_limb",
+  "output_root": "results/extended_evaluation/mlp_context/lower_limb",
+  "purpose": "19-d query context only (same normalisation); head 19-128-64-1 mirroring the main output head (Linear, LayerNorm, ReLU, Dropout 0.08, Linear, ReLU, Linear); no per-sweep descriptors",
+  "spatial": {
+    "voxel_mm": 1.0,
+    "radii_mm": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "confidence_weights": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "operators": [
+      "posterior"
+    ],
+    "workers": 4,
+    "reference_neighbours": 16,
+    "engine": ".cache/pfad_posterior_coverage",
+    "runtime_distribution": "Ubuntu",
+    "inner_criterion": "training-only specimen-macro point Chamfer; identity included",
+    "reuse_graph_root": "results/pfad_lower_limb_posterior_coverage/graphs",
+    "engine_source": "scripts/pfad_posterior_coverage.cpp"
+  }
+}

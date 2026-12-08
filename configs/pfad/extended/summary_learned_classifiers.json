@@ -1,0 +1,54 @@
+{
+  "lower_limb": [
+    [
+      "results/extended_evaluation/mlp_context/lower_limb",
+      "mlp_context",
+      "mlp_context_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/mlp_context/lower_limb",
+      "mlp_context_posterior_coverage",
+      "mlp_context_final",
+      false
+    ],
+    [
+      "results/extended_evaluation/pointnet2/lower_limb",
+      "pointnet2",
+      "pointnet2_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/pointnet2/lower_limb",
+      "pointnet2_posterior_coverage",
+      "pointnet2_final",
+      false
+    ]
+  ],
+  "hip": [
+    [
+      "results/extended_evaluation/mlp_context/hip",
+      "mlp_context",
+      "mlp_context_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/mlp_context/hip",
+      "mlp_context_posterior_coverage",
+      "mlp_context_final",
+      false
+    ],
+    [
+      "results/extended_evaluation/pointnet2/hip",
+      "pointnet2",
+      "pointnet2_ranking",
+      true
+    ],
+    [
+      "results/extended_evaluation/pointnet2/hip",
+      "pointnet2_posterior_coverage",
+      "pointnet2_final",
+      false
+    ]
+  ]
+}
