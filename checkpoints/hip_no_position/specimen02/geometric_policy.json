@@ -1,0 +1,182 @@
+{
+  "held_out": "specimen02",
+  "training_specimens": [
+    "specimen00",
+    "specimen01",
+    "specimen03",
+    "specimen04"
+  ],
+  "method": "risk_set_transformer_capped_8_nopos",
+  "selected": {
+    "threshold": 0.75,
+    "minimum_record_retention": 0.25,
+    "specimen_macro_joint_f1": 0.6519191957906517,
+    "mean_retained_fraction": 0.3859387574409152,
+    "score": "validity",
+    "point_chamfer_mm": 3.84709492202405,
+    "accuracy_mm": 4.61674224336942,
+    "completeness_mm": 3.0774476006786773,
+    "joint_f1": 0.6519191957906517,
+    "retained_fraction": 0.3859387574409152
+  },
+  "candidates": [
+    {
+      "threshold": 0.25,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.701496028308831,
+      "mean_retained_fraction": 0.5537823309357569,
+      "score": "validity",
+      "point_chamfer_mm": 4.09648319795108,
+      "accuracy_mm": 5.715745439132054,
+      "completeness_mm": 2.4772209567701053,
+      "joint_f1": 0.701496028308831,
+      "retained_fraction": 0.5537823309357569
+    },
+    {
+      "threshold": 0.25,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.7097716318684343,
+      "mean_retained_fraction": 0.6055584862658796,
+      "score": "validity",
+      "point_chamfer_mm": 4.4332467228185175,
+      "accuracy_mm": 6.687040438254674,
+      "completeness_mm": 2.1794530073823615,
+      "joint_f1": 0.7097716318684343,
+      "retained_fraction": 0.6055584862658796
+    },
+    {
+      "threshold": 0.25,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6893136408615969,
+      "mean_retained_fraction": 0.7571785795076819,
+      "score": "validity",
+      "point_chamfer_mm": 5.708258433971692,
+      "accuracy_mm": 9.53045947353045,
+      "completeness_mm": 1.886057394412932,
+      "joint_f1": 0.6893136408615969,
+      "retained_fraction": 0.7571785795076819
+    },
+    {
+      "threshold": 0.25,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.6578899344429597,
+      "mean_retained_fraction": 0.9054996801312529,
+      "score": "validity",
+      "point_chamfer_mm": 7.101110746845294,
+      "accuracy_mm": 12.393307983875275,
+      "completeness_mm": 1.8089135098153128,
+      "joint_f1": 0.6578899344429597,
+      "retained_fraction": 0.9054996801312529
+    },
+    {
+      "threshold": 0.5,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6875495359493174,
+      "mean_retained_fraction": 0.48464348155756004,
+      "score": "validity",
+      "point_chamfer_mm": 3.931312183177157,
+      "accuracy_mm": 5.156142880519231,
+      "completeness_mm": 2.706481485835083,
+      "joint_f1": 0.6875495359493174,
+      "retained_fraction": 0.48464348155756004
+    },
+    {
+      "threshold": 0.5,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.7030288875170326,
+      "mean_retained_fraction": 0.5657080475812254,
+      "score": "validity",
+      "point_chamfer_mm": 4.342752784031576,
+      "accuracy_mm": 6.426168570915858,
+      "completeness_mm": 2.2593369971472925,
+      "joint_f1": 0.7030288875170326,
+      "retained_fraction": 0.5657080475812254
+    },
+    {
+      "threshold": 0.5,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6885516585211805,
+      "mean_retained_fraction": 0.7530875460862116,
+      "score": "validity",
+      "point_chamfer_mm": 5.7036115806432965,
+      "accuracy_mm": 9.515296945969263,
+      "completeness_mm": 1.8919262153173293,
+      "joint_f1": 0.6885516585211805,
+      "retained_fraction": 0.7530875460862116
+    },
+    {
+      "threshold": 0.5,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.6578681562256965,
+      "mean_retained_fraction": 0.9053968788271155,
+      "score": "validity",
+      "point_chamfer_mm": 7.101604412220421,
+      "accuracy_mm": 12.39385618766149,
+      "completeness_mm": 1.8093526367793533,
+      "joint_f1": 0.6578681562256965,
+      "retained_fraction": 0.9053968788271155
+    },
+    {
+      "threshold": 0.75,
+      "minimum_record_retention": 0.25,
+      "specimen_macro_joint_f1": 0.6519191957906517,
+      "mean_retained_fraction": 0.3859387574409152,
+      "score": "validity",
+      "point_chamfer_mm": 3.84709492202405,
+      "accuracy_mm": 4.61674224336942,
+      "completeness_mm": 3.0774476006786773,
+      "joint_f1": 0.6519191957906517,
+      "retained_fraction": 0.3859387574409152
+    },
+    {
+      "threshold": 0.75,
+      "minimum_record_retention": 0.5,
+      "specimen_macro_joint_f1": 0.6870560798849251,
+      "mean_retained_fraction": 0.5179629614021463,
+      "score": "validity",
+      "point_chamfer_mm": 4.312399347414473,
+      "accuracy_mm": 6.267842531204224,
+      "completeness_mm": 2.3569561636247225,
+      "joint_f1": 0.6870560798849251,
+      "retained_fraction": 0.5179629614021463
+    },
+    {
+      "threshold": 0.75,
+      "minimum_record_retention": 0.75,
+      "specimen_macro_joint_f1": 0.6874058176501691,
+      "mean_retained_fraction": 0.7508107116677024,
+      "score": "validity",
+      "point_chamfer_mm": 5.7078325639187115,
+      "accuracy_mm": 9.519950926303864,
+      "completeness_mm": 1.8957142015335604,
+      "joint_f1": 0.6874058176501691,
+      "retained_fraction": 0.7508107116677024
+    },
+    {
+      "threshold": 0.75,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.657872530237173,
+      "mean_retained_fraction": 0.9053882302532652,
+      "score": "validity",
+      "point_chamfer_mm": 7.101638466340803,
+      "accuracy_mm": 12.393924295902252,
+      "completeness_mm": 1.8093526367793533,
+      "joint_f1": 0.657872530237173,
+      "retained_fraction": 0.9053882302532652
+    },
+    {
+      "threshold": null,
+      "minimum_record_retention": 0.9,
+      "specimen_macro_joint_f1": 0.6578747174868878,
+      "mean_retained_fraction": 0.9053839059663402,
+      "score": "validity",
+      "point_chamfer_mm": 7.101655870897077,
+      "accuracy_mm": 12.393959105014801,
+      "completeness_mm": 1.8093526367793533,
+      "joint_f1": 0.6578747174868878,
+      "retained_fraction": 0.9053839059663402
+    }
+  ],
+  "criterion": "inner specimen macro point Chamfer",
+  "test_CT_used_for_selection": false
+}

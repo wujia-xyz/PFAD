@@ -1,0 +1,123 @@
+{
+  "held_out": "specimen12",
+  "training_specimens": [
+    "specimen01",
+    "specimen02",
+    "specimen03",
+    "specimen04",
+    "specimen05",
+    "specimen06",
+    "specimen07",
+    "specimen08",
+    "specimen09",
+    "specimen10",
+    "specimen11",
+    "specimen13",
+    "specimen14"
+  ],
+  "source_method": "risk_set_transformer_capped_8_nopos",
+  "selected": {
+    "radius_mm": 4.0,
+    "confidence_weight": 4.0,
+    "point_chamfer_mm": 1.4370197005871759,
+    "accuracy_mm": 2.0284923429672537,
+    "completeness_mm": 0.8455470582070987,
+    "joint_f1": 0.8730349645105917,
+    "retained_fraction": 0.8270470096275864
+  },
+  "candidates": [
+    {
+      "radius_mm": 0.0,
+      "confidence_weight": 0.0,
+      "point_chamfer_mm": 1.4456831171613653,
+      "accuracy_mm": 1.993113969381039,
+      "completeness_mm": 0.8982522649416907,
+      "joint_f1": 0.8756198004292671,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 1.0,
+      "confidence_weight": 0.25,
+      "point_chamfer_mm": 1.5178951735281168,
+      "accuracy_mm": 2.245412040215272,
+      "completeness_mm": 0.7903783068409617,
+      "joint_f1": 0.8632896048038412,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 1.0,
+      "confidence_weight": 1.0,
+      "point_chamfer_mm": 1.4731590478344203,
+      "accuracy_mm": 2.1337559116192355,
+      "completeness_mm": 0.8125621840496058,
+      "joint_f1": 0.868083335536281,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 1.0,
+      "confidence_weight": 4.0,
+      "point_chamfer_mm": 1.4458913561482503,
+      "accuracy_mm": 2.046190844896512,
+      "completeness_mm": 0.8455918673999878,
+      "joint_f1": 0.8720319066781107,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 2.0,
+      "confidence_weight": 0.25,
+      "point_chamfer_mm": 1.503670538077904,
+      "accuracy_mm": 2.2164400617281594,
+      "completeness_mm": 0.7909010144276488,
+      "joint_f1": 0.8645653841152614,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 2.0,
+      "confidence_weight": 1.0,
+      "point_chamfer_mm": 1.4612868499043294,
+      "accuracy_mm": 2.111020254783141,
+      "completeness_mm": 0.8115534450255176,
+      "joint_f1": 0.8690140421160556,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 2.0,
+      "confidence_weight": 4.0,
+      "point_chamfer_mm": 1.441744290508358,
+      "accuracy_mm": 2.0397604130781612,
+      "completeness_mm": 0.8437281679385544,
+      "joint_f1": 0.8722930604249493,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 4.0,
+      "confidence_weight": 0.25,
+      "point_chamfer_mm": 1.4819630947196778,
+      "accuracy_mm": 2.171765312934533,
+      "completeness_mm": 0.7921608765048218,
+      "joint_f1": 0.8663442171652324,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 4.0,
+      "confidence_weight": 1.0,
+      "point_chamfer_mm": 1.447090878012747,
+      "accuracy_mm": 2.079809296589631,
+      "completeness_mm": 0.814372459435862,
+      "joint_f1": 0.8702843085589108,
+      "retained_fraction": 0.8270470096275864
+    },
+    {
+      "radius_mm": 4.0,
+      "confidence_weight": 4.0,
+      "point_chamfer_mm": 1.4370197005871759,
+      "accuracy_mm": 2.0284923429672537,
+      "completeness_mm": 0.8455470582070987,
+      "joint_f1": 0.8730349645105917,
+      "retained_fraction": 0.8270470096275864
+    }
+  ],
+  "criterion": "training-only specimen-macro point Chamfer; identity included",
+  "point_counts": "exact prior count separately in every sweep",
+  "test_CT_used_for_selection": false
+}

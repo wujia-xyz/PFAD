@@ -54,6 +54,13 @@ The repository includes continuous-utility and hard-target models for all 19 out
 
 Each fold directory names the excluded specimen. Select that specimen's checkpoint for the reported held-out evaluation.
 
+The learned baselines of the [extended evaluation](docs/REPRODUCIBILITY.md#extended-evaluation) are included for the same folds:
+
+| Cohort | Context MLP | PointNet++ | Without positional context |
+|---|---|---|---|
+| Hip | [checkpoints/hip_mlp_context](checkpoints/hip_mlp_context) | [checkpoints/hip_pointnet2](checkpoints/hip_pointnet2) | [checkpoints/hip_no_position](checkpoints/hip_no_position) |
+| Lower limb | [checkpoints/lower_limb_mlp_context](checkpoints/lower_limb_mlp_context) | [checkpoints/lower_limb_pointnet2](checkpoints/lower_limb_pointnet2) | [checkpoints/lower_limb_no_position](checkpoints/lower_limb_no_position) |
+
 ## Reconstruct a bone surface
 
 With a prepared Hip feature archive, run:
@@ -86,7 +93,7 @@ python scripts/manuscript/tmi_heads_only/generate_tracking_sensitivity.py --save
 Outputs are written to `results/paper_figures/`. Add `--tables-only` to the first command to export `methods.csv` and `paired_effects.csv`.
 
 ```text
-checkpoints/       Continuous-utility and hard-target models with policies
+checkpoints/       Trained models of every outer fold with their policies
 configs/pfad/      Training, selection and comparison configurations
 paper_results/     Case measurements, specimen statistics and support masks
 scripts/           Preparation, training, inference, evaluation and plotting

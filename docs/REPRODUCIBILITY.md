@@ -10,7 +10,7 @@ The student learns the bounded target `min(distance_to_training_CT, 8 mm) / 8 mm
 
 ## Pretrained inference
 
-Continuous-utility and hard-target checkpoints and policies are included under `checkpoints/{hip,lower_limb}_{utility,hard}/`. The [single-case example](../README.md#reconstruct-a-bone-surface) produces selected observations and an acquisition-topology mesh from a prepared feature archive.
+Continuous-utility and hard-target checkpoints and policies are included under `checkpoints/{hip,lower_limb}_{utility,hard}/`. The models of the [extended evaluation](#extended-evaluation) are under `checkpoints/{hip,lower_limb}_{mlp_context,pointnet2,no_position}/`. The [single-case example](../README.md#reconstruct-a-bone-surface) produces selected observations and an acquisition-topology mesh from a prepared feature archive.
 
 Each checkpoint stores the trained parameters, model settings, anatomy order and excluded specimen. Geometric policies specify score thresholds and sweep-count floors; spatial policies specify the coverage radius and utility coefficient.
 
@@ -129,7 +129,18 @@ for study in cluster_selectors learned_classifiers no_position; do
 done
 ```
 
-The context MLP receives the 19 query-context entries without cross-sweep descriptors. PointNet++ receives the centered candidate positions with the response confidence, beam direction and requested anatomy. Its farthest-point sampling starts at a random point, so repeated inference differs slightly; the packaged predictions are the evaluated run. The positional ablation sets the six positional entries of the query context to zero in training and inference.
+The context MLP receives the 19 query-context entries without cross-sweep descriptors. PointNet++ receives the centered candidate positions with the response confidence, beam direction and requested anatomy. Its farthest-point sampling starts at a random point drawn from the torch random state, so repeated inference differs. In two further runs, the per-case correlation with the packaged network outputs had a median of 0.996 on the lower limb and at least 0.987 on the Hip (minimum 0.93), and the final selections agreed on a median of 99% and 95% of the candidates (minimum 94% and 89%). The packaged predictions are the evaluated run. The positional ablation sets the six positional entries of the query context to zero in training and inference.
+
+The trained models and policies of every outer fold are included under `checkpoints/{hip,lower_limb}_{mlp_context,pointnet2,no_position}/`. To evaluate them without training, copy them into the output folders first; the driver then skips the inner and outer training and the policy search:
+
+```bash
+python scripts/extended_evaluation/restore_checkpoints.py --config configs/pfad/extended/mlp_context_hip.json
+python scripts/extended_evaluation/learned_scorers.py all --config configs/pfad/extended/mlp_context_hip.json --device cuda:0
+```
+
+On an RTX 5090, the restored context MLP and positional ablation reproduce the packaged network outputs and final selections exactly; PointNet++ reproduces them within the run-to-run variation above. The packaged tables were computed from the packaged predictions.
+
+Each `model.pt` stores the parameters, the configuration, the training specimens, the anatomy order and the training loss per epoch, and loads with `torch.load(path, weights_only=True)`. The parameters fit `ContextMLP` in `learned_scorers.py`, `PointNet2SemSeg` in `pointnet2_backend.py`, and for the positional ablation the model returned by `learned_scorers.build_model`.
 
 ```bash
 # Off-target and near-surface rates of every selector, post hoc against the training-label distances.
